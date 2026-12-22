@@ -11,11 +11,12 @@ A = 'video/public/assets/char_v3/'; CW, CH = 900, 704
 # head-match limit for the blink step, where the pose's head sits a little off the closed-eye drawing (results viewed and accepted)
 # poses whose closed-eye drawing does not fit the pose's head; they play without a blink until the drawing is redone
 NO_BLINK = set()
-NO_GLASSES = {'non', 'may'}   # decided 2026-12-22: these two wear no glasses
+CAST = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'video', 'src', 'v3', 'characters.json'), encoding='utf-8')).items() if not k.startswith('_') and v.get('drawn', True)}
+NO_GLASSES = {k for k, v in CAST.items() if not v.get('glasses')}   # Non and May: decided 2026-12-22
 # frames whose mouths become the talking mouths; frame 0 is a relaxed smile, wrong on a surprised face
 MOUTH_SRC = {'surprise': ['1', '2', '4'], 'realize': ['1', '2', '4']}
 NEW_POSES = ('surprise', 'cheer', 'hips', 'wave', 'realize')   # each has its own closed-eye drawing; results viewed at this limit and accepted
-BLINK_LIMIT = {**{(w, a): 25 for w in ('non', 'ton', 'fa', 'may') for a in NEW_POSES}, ('ton', 'explain'): 21, ('ton', 'explainL'): 21, ('ton', 'point'): 21, ('ton', 'thumbs'): 25, ('ton', 'think'): 25, ('non', 'explainL'): 25, ('non', 'point'): 25, ('non', 'thumbs'): 25, ('may', 'point'): 25}   # non: no-glasses redraw 2026-12-22, viewed and accepted
+BLINK_LIMIT = {**{(w, a): 25 for w in CAST for a in NEW_POSES}, ('ton', 'explain'): 21, ('ton', 'explainL'): 21, ('ton', 'point'): 21, ('ton', 'thumbs'): 25, ('ton', 'think'): 25, ('non', 'explainL'): 25, ('non', 'point'): 25, ('non', 'thumbs'): 25, ('may', 'point'): 25}   # non: no-glasses redraw 2026-12-22, viewed and accepted
 def run(who, action, level=None, tag='', also=''):
     d, t = f'{A}{action}_{who}{tag}', f'{A}talk_{action}_{who}{tag}'
     slice_sheet.run(f'{A}{who}_{action}_sheet.png', d, CW, CH)

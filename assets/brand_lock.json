@@ -1,12 +1,11 @@
 {
 "_note": "Brand lock: written only by the owner with tools/brand_lock.py update. Do not edit by hand.",
 "files": {
-"assets/voices.json": "fe335ddc99b9df2f7aeecb64bd35f8b52852853754d5bfa07bdea9eb54298428",
 "tools/cap_colour.py": "f0355dbe4a9dce750ac2037cfeb198f77b9f1c7fa7d610d00902e2a9c06bdef9",
 "tools/tts.py": "7ccbf73e3d212c453f7c4ffcacf85cf291aa0b4bb2f3bbd79af8310487a400ec",
 "video/src/hero3d/Hero3D.tsx": "522a58da2b493415661ca28c9e259b2547a23463dc802c9d8ec0cbb8e157b162",
 "video/src/hero3d/parts.tsx": "f65fcbafba145f503e0a96d413159be81392522f7bc4f4c02b60a7e407bc7890",
-"video/src/v3/StoryV3.tsx": "fd1b75e22551137d42a3936cd6a4d3eddb28dbdcc21820d90fe0760ad19c5fec",
+"video/src/v3/StoryV3.tsx": "61dcfe1913b0c67eeaae902dff204ec66ea25cb16180e47d7bd9dadc3675a06e",
 "video/src/Speaker.tsx": "09757aa412e85e59eaa96e35b101a3d128b95cb79925c78c5af33e7b65aec7bf",
 "video/src/theme.ts": "9d2c656ed4c2014fb9d5eb7ca0fb7a7db592bf59fd269cfbacf42e28801b3a27",
 "video/src/fonts.ts": "9c063b3a2c368e238674f721f99662f3ca6e40ecdc7062f089f266001785837b",
@@ -1132,6 +1131,91 @@
 "video/public/assets/bg/workbench.jpg": "a06ae243d2437ab0c017caa9faacfd7d7af77ff8ff61e2c7b8425b418a9f56cb"
 },
 "keys": {
+"assets/voices.json:model": "eleven_v4",
+"assets/voices.json:language": "th",
+"assets/voices.json:seed": 7,
+"assets/voices.json:characters/narrator": {
+"thai_name": "ผู้บรรยาย",
+"role": "เสียงบรรยายหลัก",
+"voice_id": "16IOQW0Wlqik3YBPbUye",
+"voice_name": "APAT Kaizen Narrator (clone)",
+"source": "account clone",
+"seed": 7
+},
+"assets/voices.json:characters/non": {
+"thai_name": "นนท์",
+"role": "น้องใหม่ หมวกส้ม",
+"voice_id": "uI1epevl1X6hqrxEciKt",
+"voice_name": "Kirin - Natural Thai Male",
+"library_voice_id": "uI1epevl1X6hqrxEciKt",
+"source": "shared library (not saved)",
+"seed": 7
+},
+"assets/voices.json:characters/ton": {
+"thai_name": "พี่ต้น",
+"role": "หัวหน้า หมวกขาว",
+"voice_id": "weRAVUYgqjjfUEEu5BsB",
+"voice_name": "Patinya - Calm Thai Narrator & Explainer",
+"library_voice_id": "weRAVUYgqjjfUEEu5BsB",
+"source": "shared library (not saved)",
+"seed": 7
+},
+"assets/voices.json:characters/may": {
+"thai_name": "เมย์",
+"role": "ฝ่ายวางแผน Office",
+"voice_id": "0DvLL27RgqOF54UAnhGx",
+"voice_name": "Mira - Natural Young Thai Female",
+"library_voice_id": "0DvLL27RgqOF54UAnhGx",
+"source": "shared library (not saved)",
+"seed": 7
+},
+"assets/voices.json:characters/fa": {
+"thai_name": "พี่ฟ้า",
+"role": "QC อาวุโส",
+"voice_id": "8NwLQzLG93MiNxGxKyvC",
+"voice_name": "Nikita - Polished Thai Broadcaster.",
+"library_voice_id": "8NwLQzLG93MiNxGxKyvC",
+"source": "shared library (not saved)",
+"seed": 7
+},
+"video/src/v3/characters.json:narrator": {
+"name": "ผู้บรรยาย",
+"color": "text",
+"order": 0,
+"drawn": false
+},
+"video/src/v3/characters.json:non": {
+"name": "นนท์",
+"color": "lime",
+"order": 10,
+"glasses": false,
+"cap": true,
+"role": "น้องใหม่ฝ่ายผลิต ตาไว กระตือรือร้น ถามเก่ง"
+},
+"video/src/v3/characters.json:ton": {
+"name": "พี่ต้น",
+"color": "orange",
+"order": 40,
+"glasses": true,
+"cap": true,
+"role": "หัวหน้างาน ใจเย็น สอนเก่ง ไม่หวงวิชา"
+},
+"video/src/v3/characters.json:may": {
+"name": "เมย์",
+"color": "mint",
+"order": 20,
+"glasses": false,
+"cap": false,
+"role": "ฝ่ายวางแผน Office ทำงานกับข้อมูล"
+},
+"video/src/v3/characters.json:fa": {
+"name": "พี่ฟ้า",
+"color": "sky",
+"order": 30,
+"glasses": true,
+"cap": true,
+"role": "QC อาวุโส ละเอียด ใจดี"
+},
 "assets/cast_v3.json:levels": {
 "L1": "yellow",
 "L2": "blue",
@@ -1142,12 +1226,10 @@
 "L7": "gold",
 "L8+": "white"
 },
-"assets/cast_v3.json:default": {
-"non": 1,
-"ton": 6,
-"fa": 4,
-"may": 4
-},
+"assets/cast_v3.json:default/non": 1,
+"assets/cast_v3.json:default/ton": 6,
+"assets/cast_v3.json:default/may": 4,
+"assets/cast_v3.json:default/fa": 4,
 "assets/cast_v3.json:clips/start": {
 "non": 1,
 "ton": 6,

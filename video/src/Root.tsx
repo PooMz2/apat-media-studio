@@ -12,6 +12,7 @@ import {theme} from './theme';
 import type {VideoSpec} from './types';
 import {Video} from './Video';
 import {Model3DPreview} from './Model3DPreview';
+import {BgPreview} from './BgPreview';
 
 declare const require: {
   context: (dir: string, deep: boolean, re: RegExp) => {keys: () => string[]; (key: string): unknown};
@@ -49,6 +50,7 @@ export const Root: React.FC = () => (
     <Composition id="PoseTest" component={PoseTest} width={1080} height={1920} fps={theme.canvas.fps} durationInFrames={3480} />
     <Composition id="SpeakerTest" component={SpeakerTest} width={1080} height={1920} fps={theme.canvas.fps} durationInFrames={2760} />
     <Composition id="WalkTest" component={WalkTest} width={1080} height={1920} fps={theme.canvas.fps} durationInFrames={720} />
+    <Composition id="bg-preview" component={BgPreview} width={1080} height={1920} fps={theme.canvas.fps} durationInFrames={1} defaultProps={{bg: 'office', who: ['non', 'ton']}} />
     <Composition id="model3d-preview" component={Model3DPreview} width={1080} height={800} fps={theme.canvas.fps} durationInFrames={180} defaultProps={{model: 'bulb', bg: 'office.jpg'}} />
     <Composition id="VeoTest" component={VeoTest} width={1080} height={1920} fps={theme.canvas.fps} durationInFrames={720} />
     {entries.map(({file, spec, problems}) => {

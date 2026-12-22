@@ -5,13 +5,12 @@ the renderer's motion and camera, the clip style and the writing briefs.
   check   (default) list every locked file that changed or disappeared, and every locked setting that differs
   update  OWNER ONLY: accept the current files as the new locked state (writes assets/brand_lock.json)
 
-New files (a new pose, a new background, a new clip's cast entry, a new pronunciation) are allowed: only what is
+New files and entries (a new pose, background, character, clip or pronunciation) are allowed: only what is
 already locked must stay as it is. check_v3.py runs `check`, so a changed lock blocks delivery.
 usage: brand_lock.py [check|update]      exit code 1 when check fails"""
 import glob, hashlib, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); LOCK = os.path.join(ROOT, 'assets', 'brand_lock.json')
 FILES = [  # glob patterns, relative to the project folder
-    'assets/voices.json',                       # which voice each character speaks with
     'tools/cap_colour.py',                      # cap colour per employee level (notice 028/2566)
     'tools/tts.py',                             # voice model and settings
     'video/src/hero3d/Hero3D.tsx', 'video/src/hero3d/parts.tsx',  # 3D look: lights, materials, framing (new models may be added to models.tsx)
@@ -21,8 +20,11 @@ FILES = [  # glob patterns, relative to the project folder
     'assets/brand/*', 'video/public/assets/brand/*', 'video/public/fonts/*',
     'video/public/assets/char_v3/**/*.png', 'video/public/assets/bg/*.jpg',
 ]
-KEYS = {  # json file -> top-level keys (or key paths) whose values are locked; other keys may be added freely
-    'assets/cast_v3.json': [['levels'], ['default'], ['clips', 'start'], ['clips', 'growth'], ['clips', 'leader'], ['clips', 'upskill'], ['clips', 'kaizen']],
+OWNER_CAST = ['narrator', 'non', 'ton', 'may', 'fa']   # the owner's characters; new ones may be added beside them
+KEYS = {  # json file -> key paths whose values are locked; other keys (a new character, clip or word) may be added freely
+    'assets/voices.json': [['model'], ['language'], ['seed']] + [['characters', w] for w in OWNER_CAST],   # voice of each character
+    'video/src/v3/characters.json': [[w] for w in OWNER_CAST],   # name, tag colour, place, glasses, cap, personality
+    'assets/cast_v3.json': [['levels']] + [['default', w] for w in OWNER_CAST if w != 'narrator'] + [['clips', 'start'], ['clips', 'growth'], ['clips', 'leader'], ['clips', 'upskill'], ['clips', 'kaizen']],
     'assets/pronounce.json': [['APAT'], ['Kaizen'], ['KAIZEN'], ['Smart Growth'], ['SMART GROWTH']],
 }
 def sha(p):

@@ -1,0 +1,8 @@
+{
+ "_note": "The v3 cast. order: place from left to right on screen (so nobody swaps sides). color: a theme colour name or #hex for the name tag. glasses/cap: how the character is drawn. The existing characters are brand-locked (tools/brand_lock.py); new characters may be added with /apat-new-character.",
+ "narrator": {"name": "ผู้บรรยาย", "color": "text", "order": 0, "drawn": false},
+ "non": {"name": "นนท์", "color": "lime", "order": 10, "glasses": false, "cap": true, "role": "น้องใหม่ฝ่ายผลิต ตาไว กระตือรือร้น ถามเก่ง"},
+ "may": {"name": "เมย์", "color": "mint", "order": 20, "glasses": false, "cap": false, "role": "ฝ่ายวางแผน Office ทำงานกับข้อมูล"},
+ "fa": {"name": "พี่ฟ้า", "color": "sky", "order": 30, "glasses": true, "cap": true, "role": "QC อาวุโส ละเอียด ใจดี"},
+ "ton": {"name": "พี่ต้น", "color": "orange", "order": 40, "glasses": true, "cap": true, "role": "หัวหน้างาน ใจเย็น สอนเก่ง ไม่หวงวิชา"}
+}

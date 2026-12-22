@@ -1,6 +1,6 @@
 """Validate scripts_v3/*.json and render one readable review file. usage: script_review.py [ids...]"""
 import json, sys, os
-N={'narrator':'ผู้บรรยาย','non':'นนท์','ton':'พี่ต้น','may':'เมย์','fa':'พี่ฟ้า'}
+N={k:v['name'] for k,v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','video','src','v3','characters.json'),encoding='utf-8')).items() if not k.startswith('_')}
 ids=sys.argv[1:] or [k for k in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'assets','clips_v3.json'))) if not k.startswith('_')]
 out=[]
 for i in ids:

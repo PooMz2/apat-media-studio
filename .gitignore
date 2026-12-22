@@ -15,3 +15,4 @@ three-demo/out/
 *.mov
 *.webm
 AGENTS.md
+.cache/

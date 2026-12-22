@@ -1,7 +1,8 @@
 """Checks to run before a v3 clip goes out. Each one caught a real fault once.
   rules   no Thai numerals in scripts, staging or on-screen text; every tool that calls OpenRouter goes through the audio-only guard
   art     every frame of a pose set has the same cap colour, and a blink frame differs from its open-eye frame only at the eyes
-  props   every staged prop is an existing picture (src) or a known three.js model (model3d in video/src/hero3d/models.tsx)
+  props   every staged prop is an existing picture (src) or a known three.js model (model3d in video/src/hero3d/models.tsx);
+          every background exists; every speaker and skin is a registered character (characters.json) whose frames are built
   pauses  no pause of PAUSE_LIMIT seconds or more inside a spoken line
   brand   the owner's locked choices (voices, cap colours, art, logo, music, style) are unchanged (tools/brand_lock.py)
   speech  the special names (APAT, Kaizen, Smart Growth) are said as assets/pronounce_check.json requires (--speech, slow the first time)
@@ -53,7 +54,14 @@ def props(clips):
     for c in clips:
         st = f'{ROOT}/video/src/v3/stage_{c}.json'
         if not os.path.exists(st): continue
-        for n, sc in json.load(open(st, encoding='utf-8'))['scenes'].items():
+        stage = json.load(open(st, encoding='utf-8')); cast = json.load(open(f'{ROOT}/video/src/v3/characters.json', encoding='utf-8'))
+        tl = f'{ROOT}/video/src/v3/timeline_{c}.json'
+        who = {l['who'] for s in json.load(open(tl, encoding='utf-8'))['scenes'] for l in s['lines']} if os.path.exists(tl) else set()
+        for w in sorted(who):
+            if w not in cast: bad.append(f'{c}: speaker "{w}" is not in video/src/v3/characters.json')
+            elif cast[w].get('drawn', True) and not os.path.isdir(f'{A}explain_{stage.get("skins", {}).get(w, w)}'): bad.append(f'{c}: no frames built for {stage.get("skins", {}).get(w, w)}')
+        for n, sc in stage['scenes'].items():
+            if sc.get('bg') and not os.path.exists(f'{ROOT}/video/public/assets/bg/{sc["bg"]}.jpg'): bad.append(f'{c} scene {n}: background missing: {sc["bg"]}')
             for p in sc.get('props', []):
                 if p.get('model3d'):
                     if p['model3d'] not in models: bad.append(f'{c} scene {n}: unknown 3D model "{p["model3d"]}" (known: {", ".join(sorted(models))})')

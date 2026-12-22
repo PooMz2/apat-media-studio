@@ -6,6 +6,7 @@ import {loadFonts} from '../fonts';
 import {theme} from '../theme';
 import {clamp01, easeInOut, easeOut, popSpring, ramp} from '../anim';
 import {Hero3D} from '../hero3d/Hero3D';
+import characters from './characters.json';
 loadFonts();
 
 // A v3 clip is a timeline (who says what, when: written by tools/audio_v3.py) plus a stage (what each scene shows).
@@ -18,13 +19,12 @@ export type Prop = {src?: string; model3d?: string; x: number; y: number; w: num
 export type StageScene = {bg?: string; card?: boolean; cast?: string[]; props?: Prop[]; points?: string[]};
 export type Stage = {skins?: Record<string, string>; scenes: Record<string, StageScene>};
 
-const PEOPLE: Record<string, {name: string; color: string}> = {
-  narrator: {name: 'ผู้บรรยาย', color: theme.colors.text},
-  non: {name: 'นนท์', color: theme.colors.lime},
-  ton: {name: 'พี่ต้น', color: theme.colors.orange},
-  may: {name: 'เมย์', color: theme.colors.mint},
-  fa: {name: 'พี่ฟ้า', color: theme.colors.sky},
-};
+// The cast comes from characters.json, so a new character needs no change to this locked renderer.
+type CharDef = {name: string; color: string; order: number; drawn?: boolean};
+const CAST = Object.fromEntries(Object.entries(characters).filter(([k]) => !k.startsWith('_'))) as Record<string, CharDef>;
+const PEOPLE: Record<string, {name: string; color: string}> = Object.fromEntries(
+  Object.entries(CAST).map(([k, c]) => [k, {name: c.name, color: (theme.colors as Record<string, string>)[c.color] ?? c.color}]),
+);
 const GROUND = 1500;
 const SLOTS: Record<number, {xs: number[]; h: number}> = {1: {xs: [540], h: 800}, 2: {xs: [290, 790], h: 760}, 3: {xs: [200, 540, 880], h: 640}, 4: {xs: [150, 410, 670, 930], h: 560}};
 const MUSIC = {alone: 0.22, under: 0.07, fade: 0.5}; // the user found the first mix (0.5 / 0.17) too loud
@@ -34,7 +34,7 @@ const ASK = /ไหม|เหรอ|หรือเปล่า|ยังไง|
 const IDEA = /เข้าใจแล้ว|นึกออก|ไอเดีย|อ๋อ|จริงด้วย|ได้เลย/;
 const POINT = /ตรงนี้|ตรงนั้น|นั่น|ดูนี่|ลองดู|ลองมอง/;
 
-const ORDER = ['non', 'may', 'fa', 'ton']; // left to right, so nobody swaps sides between scenes
+const ORDER = Object.entries(CAST).filter(([, c]) => c.drawn !== false).sort((a, b) => a[1].order - b[1].order).map(([k]) => k); // left to right, so nobody swaps sides between scenes
 const castOf = (scene: Scene, st?: StageScene) => st?.cast ?? (st?.card ? [] : ORDER.filter((w) => scene.lines.some((l) => l.who === w)));
 const actionFor = (line: Line, left: boolean): Action => {
   if (line.action) return line.action; // a pose named in the script wins over the automatic choice
