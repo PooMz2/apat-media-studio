@@ -1,0 +1,298 @@
+{
+ "skins": {},
+ "scenes": {
+  "1": {
+   "bg": "workbench",
+   "props": [
+    {
+     "src": "upskill/caliper.png",
+     "x": 300,
+     "y": 590,
+     "w": 220,
+     "at": 0.81,
+     "label": "เวอร์เนียร์"
+    },
+    {
+     "src": "upskill/laptop_blank.png",
+     "x": 780,
+     "y": 590,
+     "w": 220,
+     "at": 11.85,
+     "label": "PowerPoint"
+    }
+   ]
+  },
+  "2": {
+   "bg": "office",
+   "props": [
+    {
+     "src": "upskill/icon_book.png",
+     "x": 300,
+     "y": 590,
+     "w": 210,
+     "at": 14.03,
+     "label": "ความรู้ของบุคคล"
+    },
+    {
+     "src": "upskill/icon_team.png",
+     "x": 780,
+     "y": 590,
+     "w": 210,
+     "at": 16.28,
+     "label": "ความสามารถองค์กร"
+    }
+   ]
+  },
+  "3": {
+   "bg": "cnc_line",
+   "props": [
+    {
+     "src": "upskill/drawing.png",
+     "x": 300,
+     "y": 590,
+     "w": 210,
+     "at": 2.06,
+     "label": "Drawing"
+    },
+    {
+     "src": "upskill/caliper.png",
+     "x": 780,
+     "y": 590,
+     "w": 210,
+     "at": 3.15,
+     "label": "เครื่องมือวัด"
+    },
+    {
+     "src": "leader/sheet_basic.png",
+     "x": 540,
+     "y": 1080,
+     "w": 230,
+     "at": 9.23,
+     "label": "PivotTable"
+    }
+   ]
+  },
+  "4": {
+   "bg": "training_room",
+   "props": [
+    {
+     "src": "upskill/caliper.png",
+     "x": 200,
+     "y": 570,
+     "w": 190,
+     "at": 7.62,
+     "label": "วัดถูกตำแหน่ง"
+    },
+    {
+     "src": "upskill/magnifier.png",
+     "x": 540,
+     "y": 570,
+     "w": 190,
+     "at": 9.27,
+     "label": "อ่านค่าถูกต้อง"
+    },
+    {
+     "src": "upskill/drawing.png",
+     "x": 880,
+     "y": 570,
+     "w": 190,
+     "at": 10.74,
+     "label": "ตามมาตรฐาน"
+    }
+   ]
+  },
+  "5": {
+   "bg": "office",
+   "props": [
+    {
+     "src": "upskill/wi_binder.png",
+     "x": 200,
+     "y": 580,
+     "w": 200,
+     "at": 6.63,
+     "label": "WI"
+    },
+    {
+     "src": "upskill/drawing.png",
+     "x": 540,
+     "y": 580,
+     "w": 200,
+     "at": 7.52,
+     "label": "Drawing"
+    },
+    {
+     "src": "upskill/notebook.png",
+     "x": 880,
+     "y": 580,
+     "w": 200,
+     "at": 20.69,
+     "label": "ประสบการณ์"
+    }
+   ]
+  },
+  "6": {
+   "bg": "meeting_room",
+   "points": [
+    "หัวข้อ",
+    "เป้าหมาย",
+    "แหล่งข้อมูล",
+    "ขอบเขต",
+    "การฝึก",
+    "วิธีประเมิน"
+   ]
+  },
+  "7": {
+   "bg": "office",
+   "props": [
+    {
+     "src": "upskill/laptop_blank.png",
+     "x": 200,
+     "y": 580,
+     "w": 200,
+     "at": 4.83,
+     "label": "NotebookLM"
+    },
+    {
+     "src": "upskill/framework_board.png",
+     "x": 540,
+     "y": 580,
+     "w": 200,
+     "at": 9.9,
+     "label": "กรอบ"
+    },
+    {
+     "src": "upskill/monitor_ai.png",
+     "x": 880,
+     "y": 580,
+     "w": 200,
+     "at": 12.32,
+     "label": "Prompt"
+    }
+   ]
+  },
+  "8": {
+   "bg": "training_room",
+   "props": [
+    {
+     "src": "upskill/slide_screen.png",
+     "x": 200,
+     "y": 580,
+     "w": 200,
+     "at": 2.84,
+     "label": "Slide Deck"
+    },
+    {
+     "src": "upskill/mindmap.png",
+     "x": 540,
+     "y": 580,
+     "w": 200,
+     "at": 5.14,
+     "label": "Mind Map"
+    },
+    {
+     "src": "upskill/quiz_sheet.png",
+     "x": 880,
+     "y": 580,
+     "w": 200,
+     "at": 6.71,
+     "label": "Quiz"
+    }
+   ]
+  },
+  "9": {
+   "bg": "qc_room",
+   "props": [
+    {
+     "src": "upskill/slide_screen.png",
+     "x": 300,
+     "y": 590,
+     "w": 220,
+     "at": 1.6
+    },
+    {
+     "src": "upskill/wi_binder.png",
+     "x": 780,
+     "y": 590,
+     "w": 210,
+     "at": 2.88,
+     "label": "WI"
+    },
+    {
+     "src": "upskill/icon_shield.png",
+     "x": 540,
+     "y": 1080,
+     "w": 220,
+     "at": 12.71,
+     "label": "ผู้เชี่ยวชาญ"
+    }
+   ]
+  },
+  "10": {
+   "bg": "training_room",
+   "points": [
+    "อธิบาย",
+    "ทำให้ดู",
+    "ลงมือทำ",
+    "แนะนำ",
+    "ฝึกซ้ำ"
+   ],
+   "props": [
+    {
+     "src": "upskill/slide_screen.png",
+     "x": 540,
+     "y": 980,
+     "w": 220,
+     "at": 5.69,
+     "label": "เวอร์เนียร์"
+    },
+    {
+     "src": "upskill/caliper.png",
+     "x": 540,
+     "y": 1260,
+     "w": 200,
+     "at": 18.04,
+     "label": "หน้างาน"
+    }
+   ]
+  },
+  "11": {
+   "bg": "workbench",
+   "points": [
+    "แบบทดสอบ",
+    "ตำแหน่งวัด",
+    "การอ่านค่า",
+    "ตัดสิน OK/NG",
+    "ประเมินซ้ำ"
+   ],
+   "props": [
+    {
+     "src": "upskill/quiz_sheet.png",
+     "x": 540,
+     "y": 980,
+     "w": 220,
+     "at": 5.35
+    },
+    {
+     "src": "upskill/flange.png",
+     "x": 540,
+     "y": 1250,
+     "w": 210,
+     "at": 7.04,
+     "label": "ชิ้นงานจริง"
+    }
+   ]
+  },
+  "12": {
+   "bg": "exterior_logo",
+   "points": [
+    "FIND",
+    "TARGET",
+    "EXTRACT",
+    "ORGANIZE",
+    "CREATE",
+    "TRANSFER",
+    "VERIFY"
+   ]
+  }
+ }
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "char_v3/may_explain_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_explainL_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_explainL_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_point_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_point_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_think_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_think_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_thumbs_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_thumbs_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_surprise_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_surprise_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_cheer_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_cheer_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_hips_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_hips_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_wave_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_wave_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_realize_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_realize_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_walk_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_walk_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. Keep each frame's head direction and body direction EXACTLY as in the SECOND picture (side views stay side views, front views stay front views). FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ },
+ {
+  "id": "char_v3/may_turn_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/may_turn_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how her face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same brown ponytail hair, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: she does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. Her bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. Keep each frame's head direction and body direction EXACTLY as in the SECOND picture (side views stay side views, front views stay front views). FULL body from head to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. No cap, no hat. Keep the small blank white chest patch where it is visible. No text."
+ }
+]

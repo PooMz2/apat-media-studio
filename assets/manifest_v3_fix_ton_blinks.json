@@ -1,0 +1,84 @@
+[
+ {
+  "id": "char_v3/ton_point_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_point_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the arm on the RIGHT side of the picture to point to the right: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame. VERY IMPORTANT: in EVERY frame the head and face look STRAIGHT at the viewer, front view, exactly as in the first reference picture; the head is never turned to the side, never in three-quarter view, and the cap brim points straight forward toward the viewer. The body also faces the viewer."
+ },
+ {
+  "id": "char_v3/ton_thumbs_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_thumbs_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising a hand to give a thumbs up: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame. VERY IMPORTANT: in EVERY frame the head and face look STRAIGHT at the viewer, front view, exactly as in the first reference picture; the head is never turned to the side, never in three-quarter view, and the cap brim points straight forward toward the viewer. The body also faces the viewer."
+ },
+ {
+  "id": "char_v3/ton_explainL_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/explainL_ton/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_explainL_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/explainL_may/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/non_think_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/think_non/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/ton_think_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/think_ton/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/fa_think_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/think_fa/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_think_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/think_may/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/fa_thumbs_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/thumbs_fa/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_thumbs_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/thumbs_may/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ }
+]

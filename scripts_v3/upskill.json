@@ -1,0 +1,425 @@
+{
+ "id": "upskill",
+ "title": "APAT Up-Skill: พี่พัฒนาน้อง",
+ "tagline": "จากคนทำเก่ง สู่คนถ่ายทอดเก่ง",
+ "scenes": [
+  {
+   "n": 1,
+   "chapter": "ทำเป็น แต่สอนไม่เป็น",
+   "heading": "ทำเป็น≠สอนเป็น",
+   "sub": "ไม่ต้องทำสื่อเก่งตั้งแต่แรก",
+   "visual": "CNC line workbench: Ton measures a part with a vernier caliper expertly while Non watches; cut to Ton staring at a blank PowerPoint slide, then Fa walks in.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "พี่ต้นครับ เวอร์เนียร์นี่ ผมต้องวัดตรงไหนครับ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "ตรงนี้ แล้วก็ เอ่อ วัดทุกวันแท้ ๆ แต่พออธิบาย ดันพูดไม่ครบซะงั้น",
+     "mood": "laughs"
+    },
+    {
+     "who": "ton",
+     "text": "แถมต้องทำสื่อสอนอีก เปิด PowerPoint มา ก็ไม่รู้จะเริ่มยังไง",
+     "mood": "worried"
+    },
+    {
+     "who": "fa",
+     "text": "ใจเย็นค่ะ อย่าเพิ่งทำสื่อเลย เริ่มจากความรู้ของพี่ต้นก่อน",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "ไม่ต้องทำสื่อเก่งตั้งแต่แรก แค่รู้ว่าจะถ่ายทอดอะไรค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "chapter": "ทำเป็น แต่สอนไม่เป็น",
+   "heading": "ทำไมต้องพัฒนาน้อง",
+   "sub": "ความรู้คน → ความสามารถองค์กร",
+   "visual": "Split screen: factory line and office both stalled waiting for one expert; then the same teams working smoothly with seniors teaching juniors in several departments.",
+   "lines": [
+    {
+     "who": "may",
+     "text": "ฝั่ง Office ก็เจอค่ะ บางงานมีคนทำเป็นคนเดียว",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "non",
+     "text": "จริงด้วยครับ วันไหนคนนั้นไม่อยู่ งานก็หยุดชะงักเลย",
+     "mood": "worried"
+    },
+    {
+     "who": "narrator",
+     "text": "เมื่อพี่ถ่ายทอดความรู้ ทีมก็ทำงานแทนกันได้",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "เปลี่ยนความรู้ของบุคคล ให้เป็นความสามารถขององค์กร คือเป้าหมายของ APAT Up-Skill",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "chapter": "เตรียมก่อนสอน",
+   "heading": "STEP 1 FIND",
+   "sub": "เรื่องที่ถนัด และใช้ได้จริง",
+   "visual": "Factory and office: thought bubbles show Ton reading a Drawing, measuring, and setting up a CNC machine; he picks the vernier card. May picks a PivotTable card at her desk.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "พี่ถนัดอ่าน Drawing ใช้เครื่องมือวัด แล้วก็ Set-up เครื่อง CNC",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "ton",
+     "text": "โอเค เริ่มจากเวอร์เนียร์ก่อนแล้วกัน",
+     "mood": "cheerful"
+    },
+    {
+     "who": "may",
+     "text": "งั้นเมย์เลือก PivotTable ค่ะ ใช้ได้จริงในงาน Office",
+     "mood": "excited"
+    },
+    {
+     "who": "narrator",
+     "text": "ขั้นที่ 1 FIND เลือกว่าจะสอนอะไร เริ่มจากเรื่องที่ถนัด และใช้ได้จริงค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "chapter": "เตรียมก่อนสอน",
+   "heading": "STEP 2 TARGET",
+   "sub": "หลังสอน น้องต้องทำอะไรได้",
+   "visual": "Training prep room: Ton writes the topic on a whiteboard as Fa asks; inset of Non measuring a part and checking it against a Drawing.",
+   "lines": [
+    {
+     "who": "fa",
+     "text": "เดี๋ยวนะคะ แล้วพี่ต้นจะสอนใคร สอนไปเพื่ออะไรคะ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "สอนพนักงานฝ่ายผลิตครับ ให้วัดถูกตำแหน่ง อ่านค่าถูกต้อง และตัดสินผลตามมาตรฐานได้",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "narrator",
+     "text": "ขั้นที่ 2 TARGET ต้องรู้ก่อนว่า หลังสอนแล้ว น้องต้องทำอะไรได้",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "chapter": "เตรียมก่อนสอน",
+   "heading": "STEP 3 EXTRACT",
+   "sub": "เอกสาร + ประสบการณ์",
+   "visual": "Data prep desk: Non opens an AI chat, Fa lays down WI, Drawing, Standard, tool manual, shop-floor photos and sample parts; May checks files; Ton jots notes at the inspection point.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "งั้นให้ AI คิดเนื้อหาให้เลยดีไหมครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "fa",
+     "text": "ช้าก่อนค่ะ เริ่มจากข้อมูลจริงก่อน ทั้ง WI Drawing Standard",
+     "mood": "serious"
+    },
+    {
+     "who": "fa",
+     "text": "คู่มือเครื่องมือ ภาพหน้างาน และชิ้นงานตัวอย่างด้วยค่ะ",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "may",
+     "text": "ข้อมูลทุกชิ้น ไฟล์ของเมย์ด้วย ต้องถูกต้อง เป็นปัจจุบัน และได้รับอนุญาตนะคะ",
+     "mood": "serious"
+    },
+    {
+     "who": "ton",
+     "text": "แต่เทคนิค วิธีสังเกตความผิดปกติ และข้อผิดพลาดที่พบบ่อย ไม่มีในเอกสารนะ พี่ต้องจดเอง",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "narrator",
+     "text": "ขั้นที่ 3 EXTRACT ใช้ความรู้ในเอกสาร ร่วมกับประสบการณ์ค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "chapter": "เตรียมก่อนสอน",
+   "heading": "STEP 4 ORGANIZE",
+   "sub": "จัดกรอบชุดความรู้ ง่ายไปยาก",
+   "visual": "Curriculum room, then full-screen card: a pile of documents turns into a framework chart (topic, target, sources, scope, practice, assessment), shown for Vernier and for PivotTable side by side.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "โห ข้อมูลเยอะขนาดนี้ พร้อมสอนแล้วใช่ไหมครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "ใจร้อนจริง ยังหรอก จัดกรอบก่อน ทั้งพื้นฐาน ขั้นตอน เทคนิค",
+     "mood": "laughs"
+    },
+    {
+     "who": "ton",
+     "text": "จุดควบคุมคุณภาพ ข้อผิดพลาด และข้อควรระวังด้วย",
+     "mood": "serious"
+    },
+    {
+     "who": "narrator",
+     "text": "ขั้นที่ 4 ORGANIZE กำหนดหัวข้อ เป้าหมาย แหล่งข้อมูล ขอบเขต การฝึก และวิธีประเมิน",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "แล้วเรียงจากง่ายไปยาก ก่อนสร้างสื่อ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "may",
+     "text": "อ๋อ งาน PivotTable ของเมย์ ก็ใช้กรอบนี้ได้เลยค่ะ",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "chapter": "สร้างสื่อด้วย AI",
+   "heading": "STEP 5 CREATE",
+   "sub": "NotebookLM ใช้ข้อมูลของเรา",
+   "visual": "Computer screen: Ton opens NotebookLM, creates a Notebook named after the course, uploads the framework and approved documents, checks the Sources list, then types a Prompt.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ขั้นที่ 5 CREATE กรอบพร้อมแล้ว ก็สร้างสื่อด้วย NotebookLM ค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "มาดูกัน สร้าง Notebook ตั้งชื่อตามหลักสูตร ใส่กรอบกับเอกสารที่อนุญาต",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "เขียน Prompt ให้เรียบเรียงตามกรอบ ใช้ภาษาง่าย อ้างอิงแหล่งข้อมูล",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "ton",
+     "text": "และห้ามสร้างค่ามาตรฐานเองเด็ดขาด",
+     "mood": "serious"
+    },
+    {
+     "who": "fa",
+     "text": "ใช่ค่ะ ถ้าข้อมูลไม่ครบ ต้องถามผู้เชี่ยวชาญ ไม่ใช่ให้ AI เดา",
+     "mood": "serious"
+    },
+    {
+     "who": "narrator",
+     "text": "เรากำหนดเนื้อหา ส่วน AI เป็นผู้ช่วยเรียบเรียง",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "chapter": "สร้างสื่อด้วย AI",
+   "heading": "เลือกสื่อให้เหมาะ",
+   "sub": "ไม่ต้องสร้างทุกประเภท",
+   "visual": "NotebookLM Studio: icons for Slide Deck, Infographic, Mind Map, study guide and Quiz; Ton ticks only some, then uses Chat to draft a practical Checklist.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "ต้องทำครบเลยไหมครับ ทั้ง Slide Deck และ Infographic",
+     "mood": "worried"
+    },
+    {
+     "who": "non",
+     "text": "Mind Map แล้วก็ Quiz อีก เยอะจัง",
+     "mood": "surprised"
+    },
+    {
+     "who": "ton",
+     "text": "ไม่ต้องครบหรอก เลือกให้เหมาะก็พอ",
+     "mood": "warm"
+    },
+    {
+     "who": "ton",
+     "text": "สไลด์ไว้อธิบายพื้นฐาน คู่มือไว้ทบทวน แล้วก็ Quiz ไว้ทดสอบ",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "ton",
+     "text": "แล้วให้ Chat ช่วยร่าง Checklist ประเมิน สบายขึ้นเยอะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "chapter": "สร้างสื่อด้วย AI",
+   "heading": "Review ก่อนสอน",
+   "sub": "AI สร้าง ผู้เชี่ยวชาญรับรอง",
+   "visual": "Review desk: Ton and Fa compare a generated slide with the WI, spot a wrong illustration, swap in a real shop-floor photo, then sign off.",
+   "lines": [
+    {
+     "who": "fa",
+     "text": "เดี๋ยวค่ะ ภาพนี้ไม่ตรงกับ WI ต้องแก้ก่อน",
+     "mood": "serious"
+    },
+    {
+     "who": "ton",
+     "text": "ตาดีจัง งั้นใช้ภาพจริงจากหน้างานแทน",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "เห็นไหมคะ AI อาจสร้างเนื้อหาหรือภาพผิด",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "narrator",
+     "text": "ผู้เชี่ยวชาญจึงต้องตรวจกับมาตรฐานและหน้างานจริงก่อนสอน",
+     "mood": "serious"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "chapter": "สอนและประเมิน",
+   "heading": "STEP 6 TRANSFER",
+   "sub": "อธิบาย → สาธิต → ฝึก → แนะนำ",
+   "visual": "Training room: Ton presents slides to Non, Non raises a hand; May teaches with a sample Excel file. Then the inspection point: Ton demonstrates, Non tries, Ton corrects, Non repeats. Show the 4-step OJT graphic.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ขั้นที่ 6 TRANSFER มาถ่ายทอดความรู้กันค่ะ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "วันนี้เรียนเวอร์เนียร์กัน ทั้งเป้าหมาย พื้นฐาน ขั้นตอน และข้อควรระวัง",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "สงสัยถามได้เลย ไม่ต้องเกรงใจ",
+     "mood": "warm"
+    },
+    {
+     "who": "may",
+     "text": "ส่วนเมย์สอนด้วยไฟล์ตัวอย่าง ให้น้องทำตามค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "ไปหน้างานกัน พี่ทำให้ดูก่อน แล้วนนท์ลองเองนะ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "อืม ตรงนี้ยังไม่ถูก ลองใหม่อีกที",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "แบบนี้คือ OJT ค่ะ พี่อธิบาย พี่ทำให้ดู น้องลงมือทำ พี่แนะนำ แล้วฝึกซ้ำจนถูกต้อง",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "chapter": "สอนและประเมิน",
+   "heading": "STEP 7 VERIFY",
+   "sub": "ต้องพิสูจน์จากงานจริง",
+   "visual": "Skill assessment area: Non takes a short quiz, then measures a real part; Ton ticks a Checklist for position, reading and OK/NG decision; a result card shows extra practice and re-assessment.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ขั้นที่ 7 VERIFY คือการประเมินผลค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "เอาล่ะ ทำแบบทดสอบ แล้ววัดชิ้นงานจริงกัน",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "พี่จะดูตำแหน่งวัด การอ่านค่า และการตัดสิน OK หรือ NG นะ",
+     "mood": "serious"
+    },
+    {
+     "who": "non",
+     "text": "เอ่อ แล้วถ้าผมไม่ผ่านล่ะครับ",
+     "mood": "worried"
+    },
+    {
+     "who": "ton",
+     "text": "ไม่ต้องกลัว ฝึกเพิ่ม แล้วประเมินซ้ำจนผ่านเกณฑ์ครับ",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "ผ่านการอบรม ไม่ได้แปลว่าทำงานเป็น ต้องพิสูจน์จากการปฏิบัติจริงค่ะ",
+     "mood": "serious"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "chapter": "สอนและประเมิน",
+   "heading": "7 Steps พัฒนาน้อง",
+   "sub": "จากทำเก่ง สู่ถ่ายทอดเก่ง",
+   "visual": "Full-screen card with the 7 steps lighting up in order, then the APAT factory: Non checks a part alone, Ton smiles and files the verified knowledge set; montage of seniors teaching juniors in several departments.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ทบทวน 7 ขั้นกันค่ะ FIND กับ TARGET คือจะสอนอะไร และสอนเพื่ออะไร",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "EXTRACT กับ ORGANIZE คือรวบรวมข้อมูล แล้วจัดเป็นกรอบความรู้",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "CREATE สร้างสื่อ TRANSFER ถ่ายทอด และ VERIFY ประเมินว่าน้องทำได้จริงค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "non",
+     "text": "ดูสิครับพี่ต้น ชิ้นนี้ผมตรวจเองได้แล้ว",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "เห็นไหมล่ะ เก็บชุดความรู้นี้ไว้ถ่ายทอดต่อ เปลี่ยนประสบการณ์เป็นความรู้ขององค์กร",
+     "mood": "proud"
+    },
+    {
+     "who": "narrator",
+     "text": "ความสำเร็จไม่ใช่จำนวนสื่อ แต่คือน้องทำงานได้จริงค่ะ",
+     "mood": "warm"
+    }
+   ]
+  }
+ ]
+}

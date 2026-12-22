@@ -1,0 +1,44 @@
+{
+  "id": "demo",
+  "project": "APAT   SMART GROWTH",
+  "level": "L3–L5",
+  "audio": "missing.wav",
+  "duration": 24,
+  "captions": [
+    {"at": 0.5, "text": "แคปชันยาวมากเพื่อทดสอบว่าข้อความภาษาไทยจะย่อขนาดอัตโนมัติและไม่ล้นขอบจอแม้จะยาวเกินไปมาก\nบรรทัดที่สอง"},
+    {"at": 4, "text": "ข้อความสั้น"},
+    {"at": 8, "text": "การ์ดพร้อมไอคอนที่ยังไม่มีไฟล์"},
+    {"at": 12, "text": "ชิป สถิติ ป้าย และวงแหวน"},
+    {"at": 16, "text": "บาร์และขั้นบันได"},
+    {"at": 20, "text": "เช็กลิสต์"}
+  ],
+  "beats": [
+    {"start": 0, "end": 4, "kind": "scene", "accent": "process", "bg": "nope.jpg",
+     "heading": ["หัวข้อที่ยาวมากเป็นพิเศษเพื่อทดสอบการย่อขนาดตัวอักษรอัตโนมัติ", "บรรทัดที่สองก็ยาวมากเช่นกันเพื่อดูว่าไม่ล้น"],
+     "sub": "บรรทัดรองที่ยาวมากเพื่อทดสอบการย่อขนาดตัวอักษรและการตัดบรรทัดอย่างถูกต้อง",
+     "layers": [
+       {"type": "img", "src": "chars/l3_missing.png", "x": 300, "y": 1000, "w": 300, "enter": "walkInLeft", "idle": "bob"},
+       {"type": "bubble", "text": "ข้อความในบับเบิลที่ค่อนข้างยาวเพื่อดูการตัดบรรทัด", "x": 640, "y": 640, "tail": "left", "tone": "accent", "at": 0.5}
+     ]},
+    {"start": 4, "end": 8, "kind": "scene", "accent": "upskill", "bg": "nope.jpg", "transitionIn": "wipe", "heading": ["สั้น"], "sub": "รอง",
+     "layers": [{"type": "callout", "title": "หัวข้อกล่องข้อมูล", "text": "รายละเอียดของกล่องข้อมูลบรรทัดเดียว", "at": 0.3}]},
+    {"start": 8, "end": 12, "kind": "card", "accent": "energy", "eyebrow": "ENERGY KAIZEN", "heading": ["บรรทัดขาว", "บรรทัดสี"], "hero": "icons/missing.png", "note": "บรรทัดโน้ต"},
+    {"start": 12, "end": 16, "kind": "scene", "accent": "lime", "bg": "nope.jpg", "heading": ["ชิปและสถิติ"],
+     "layers": [
+       {"type": "chips", "x": 540, "y": 640, "direction": "row", "items": [{"label": "ค้นหา"}, {"label": "เสนอ", "showAt": 1}, {"label": "ปรับปรุง", "showAt": 2}]},
+       {"type": "stat", "text": "30%", "x": 540, "y": 900},
+       {"type": "sign", "lines": ["ป้ายเตือน", "ปิดเมื่อไม่ใช้"], "x": 260, "y": 1150},
+       {"type": "ring", "x": 800, "y": 1150, "r": 120, "at": 0.5},
+       {"type": "check", "x": 800, "y": 1150, "at": 1.5},
+       {"type": "img", "src": "props/fan_missing.png", "x": 540, "y": 1180, "w": 160, "idle": "spin", "enter": "pop"}
+     ]},
+    {"start": 16, "end": 20, "kind": "card", "accent": "process", "eyebrow": "PROCESS KAIZEN", "heading": ["บาร์", "และขั้นบันได"], "note": "โน้ต",
+     "layers": [
+       {"type": "bars", "x": 300, "y": 880, "w": 440, "h": 597, "bars": [{"label": "ก่อน", "value": "5 นาที", "ratio": 1, "tone": "warm"}, {"label": "หลัง", "value": "1 นาที", "ratio": 0.2, "tone": "accent"}]},
+       {"type": "steps", "x": 790, "y": 880, "w": 400, "h": 500, "count": 4}
+     ]},
+    {"start": 20, "end": 24, "kind": "scene", "accent": "energy", "bg": "nope.jpg", "heading": ["เช็กลิสต์"],
+     "layers": [{"type": "checklist", "title": "ENERGY KAIZEN", "x": 540, "y": 940, "w": 800,
+       "items": [{"label": "พัดลมช่วงพัก", "icon": "icons/fan.png", "checkAt": 1}, {"label": "รายการที่ยาวมากเกินกว่าความกว้างของแถวจริง ๆ", "showAt": 0.5, "checkAt": 2}, {"label": "จุดลมอัดรั่ว", "showAt": 1}]}]}
+  ]
+}

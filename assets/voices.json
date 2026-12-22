@@ -1,0 +1,80 @@
+{
+ "model": "eleven_v4",
+ "language": "th",
+ "seed": 7,
+ "characters": {
+  "narrator": {
+   "thai_name": "ผู้บรรยาย",
+   "role": "เสียงบรรยายหลัก",
+   "voice_id": "16IOQW0Wlqik3YBPbUye",
+   "voice_name": "APAT Kaizen Narrator (clone)",
+   "source": "account clone",
+   "seed": 7
+  },
+  "non": {
+   "thai_name": "นนท์",
+   "role": "น้องใหม่ หมวกส้ม",
+   "voice_id": "uI1epevl1X6hqrxEciKt",
+   "voice_name": "Kirin - Natural Thai Male",
+   "library_voice_id": "uI1epevl1X6hqrxEciKt",
+   "source": "shared library (not saved)",
+   "seed": 7
+  },
+  "ton": {
+   "thai_name": "พี่ต้น",
+   "role": "หัวหน้า หมวกขาว",
+   "voice_id": "weRAVUYgqjjfUEEu5BsB",
+   "voice_name": "Patinya - Calm Thai Narrator & Explainer",
+   "library_voice_id": "weRAVUYgqjjfUEEu5BsB",
+   "source": "shared library (not saved)",
+   "seed": 7
+  },
+  "may": {
+   "thai_name": "เมย์",
+   "role": "ฝ่ายวางแผน Office",
+   "voice_id": "0DvLL27RgqOF54UAnhGx",
+   "voice_name": "Mira - Natural Young Thai Female",
+   "library_voice_id": "0DvLL27RgqOF54UAnhGx",
+   "source": "shared library (not saved)",
+   "seed": 7
+  },
+  "fa": {
+   "thai_name": "พี่ฟ้า",
+   "role": "QC อาวุโส",
+   "voice_id": "8NwLQzLG93MiNxGxKyvC",
+   "voice_name": "Nikita - Polished Thai Broadcaster.",
+   "library_voice_id": "8NwLQzLG93MiNxGxKyvC",
+   "source": "shared library (not saved)",
+   "seed": 7
+  }
+ },
+ "mix": {
+  "speech_level_db": -18.0,
+  "note": "every line is trimmed of edge silence and levelled to this speech RMS, because the raw voices differ by about 10 dB",
+  "raw_level_db": {
+   "narrator": -14.8,
+   "non": -21.1,
+   "ton": -25.2,
+   "may": -17.3,
+   "fa": -18.8
+  },
+  "gap_s": {
+   "same_speaker": 0.3,
+   "speaker_change": 0.45,
+   "to_narrator": 0.6,
+   "scene_change": 0.9,
+   "chapter_change": 1.4
+  },
+  "edge_silence_s": {
+   "lead": 0.04,
+   "tail": 0.1
+  },
+  "music": {
+   "model": "google/lyria-4",
+   "level_db_under_speech": -30.0,
+   "level_db_alone": -20.0,
+   "duck_fade_s": 0.35
+  },
+  "sfx_level_db": -24.0
+ }
+}

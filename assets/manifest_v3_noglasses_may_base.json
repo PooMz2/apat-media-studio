@@ -1,0 +1,18 @@
+[
+ {
+  "id": "char_v3/may_base_nga",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same face shape, same brown ponytail hair, same eyes, same eyebrows, same smile, same clothes, same colours, same proportions, same art style, same size. The ONLY change: she does NOT wear glasses. Remove the glasses completely: no frames, no lenses, no marks on the nose or beside the eyes. Draw her bare eyes in the same place and the same size, big round friendly cartoon eyes with the same dark navy irises and white highlights, looking straight at the viewer, with the same eyebrows above them. The head faces the viewer STRAIGHT ON in a symmetric front view. FULL body from head to shoes. No cap, no hat. Keep the small blank white patch on the shirt chest. No text anywhere."
+ },
+ {
+  "id": "char_v3/may_base_ngb",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same face shape, same brown ponytail hair, same eyes, same eyebrows, same smile, same clothes, same colours, same proportions, same art style, same size. The ONLY change: she does NOT wear glasses. Remove the glasses completely: no frames, no lenses, no marks on the nose or beside the eyes. Draw her bare eyes in the same place and the same size, big round friendly cartoon eyes with the same dark navy irises and white highlights, looking straight at the viewer, with the same eyebrows above them. The head faces the viewer STRAIGHT ON in a symmetric front view. FULL body from head to shoes. No cap, no hat. Keep the small blank white patch on the shirt chest. No text anywhere."
+ }
+]

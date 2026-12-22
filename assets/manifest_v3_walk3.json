@@ -1,0 +1,38 @@
+[
+ {
+  "id": "char_v3/ton_walk_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_walk2_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses). The SECOND reference picture is a finished walk-cycle sprite sheet of a different character: copy its LAYOUT, its 8 leg and arm positions frame by frame, its pure side view facing right, its frame size and spacing EXACTLY, but draw the character from the first picture instead. A calm natural walk, legs low, feet skimming the ground, no high knees, arms swinging gently. 8 frames in 2 rows of 4 equal cells. Every frame shows the FULL body from head to shoes, same size in every cell, feet on the same invisible baseline, generous green space between frames. Clothes in every frame: light blue short-sleeve shirt with dark navy collar, one thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. He wears a plain bright yellow cloth baseball cap, blank, no label."
+ },
+ {
+  "id": "char_v3/fa_walk_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_walk2_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses). The SECOND reference picture is a finished walk-cycle sprite sheet of a different character: copy its LAYOUT, its 8 leg and arm positions frame by frame, its pure side view facing right, its frame size and spacing EXACTLY, but draw the character from the first picture instead. A calm natural walk, legs low, feet skimming the ground, no high knees, arms swinging gently. 8 frames in 2 rows of 4 equal cells. Every frame shows the FULL body from head to shoes, same size in every cell, feet on the same invisible baseline, generous green space between frames. Clothes in every frame: light blue short-sleeve shirt with dark navy collar, one thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. She wears a plain bright yellow cloth baseball cap, blank, no label."
+ },
+ {
+  "id": "char_v3/may_walk_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_walk2_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses). The SECOND reference picture is a finished walk-cycle sprite sheet of a different character: copy its LAYOUT, its 8 leg and arm positions frame by frame, its pure side view facing right, its frame size and spacing EXACTLY, but draw the character from the first picture instead. A calm natural walk, legs low, feet skimming the ground, no high knees, arms swinging gently. 8 frames in 2 rows of 4 equal cells. Every frame shows the FULL body from head to shoes, same size in every cell, feet on the same invisible baseline, generous green space between frames. Clothes in every frame: light blue short-sleeve shirt with dark navy collar, one thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ },
+ {
+  "id": "char_v3/non_turn_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_walk2_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character, standing and facing the viewer. The SECOND reference picture shows the same character walking in pure side view facing right. Draw a 4-frame TURNAROUND of him stopping and turning from the side view to face the viewer, in ONE row of 4 equal cells, read left to right. Frame 1: pure side view facing right, standing still, both feet together side by side on the ground, arms relaxed at his sides. Frame 2: body and head turned about one third of the way toward the viewer, feet starting to turn. Frame 3: turned about two thirds toward the viewer (three-quarter view), both eyes visible. Frame 4: fully facing the viewer, standing relaxed, arms at his sides, exactly like the first reference picture. Every frame shows the FULL body from cap to shoes, same height in every cell, feet on the same invisible baseline, generous green space between frames. Same yellow cloth baseball cap in every frame; when the front of the cap is visible it carries a blank white rectangular fabric label on its centre front (no letters). Light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes."
+ }
+]

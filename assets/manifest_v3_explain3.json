@@ -1,0 +1,29 @@
+[
+ {
+  "id": "char_v3/ton_explain_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising a hand to explain: copy its LAYOUT, its arm and hand positions frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the right arm, hand and mouth change. Frame 1: relaxed, both arms at the sides, mouth closed in a smile. Frame 2: forearm starting to lift, hand at hip height. Frame 3: hand at waist height, palm turning up, mouth slightly open. Frame 4: hand at chest height, palm open facing up in a friendly explaining gesture, mouth open as if talking. Frame 5: the same gesture, hand slightly higher, mouth open wider. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; eyes open and identical in every frame. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_explain_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising a hand to explain: copy its LAYOUT, its arm and hand positions frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the right arm, hand and mouth change. Frame 1: relaxed, both arms at the sides, mouth closed in a smile. Frame 2: forearm starting to lift, hand at hip height. Frame 3: hand at waist height, palm turning up, mouth slightly open. Frame 4: hand at chest height, palm open facing up in a friendly explaining gesture, mouth open as if talking. Frame 5: the same gesture, hand slightly higher, mouth open wider. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; eyes open and identical in every frame. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/may_explain_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising a hand to explain: copy its LAYOUT, its arm and hand positions frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the right arm, hand and mouth change. Frame 1: relaxed, both arms at the sides, mouth closed in a smile. Frame 2: forearm starting to lift, hand at hip height. Frame 3: hand at waist height, palm turning up, mouth slightly open. Frame 4: hand at chest height, palm open facing up in a friendly explaining gesture, mouth open as if talking. Frame 5: the same gesture, hand slightly higher, mouth open wider. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; eyes open and identical in every frame. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ }
+]

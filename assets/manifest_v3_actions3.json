@@ -1,0 +1,110 @@
+[
+ {
+  "id": "char_v3/ton_explainL_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explainL_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the hand on the RIGHT side of the picture to explain toward the right: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/ton_point_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_point_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the arm on the RIGHT side of the picture to point to the right: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/ton_think_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_think_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character bringing a hand to the chin to think, other arm folded across the body: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/ton_thumbs_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_thumbs_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising a hand to give a thumbs up: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_explainL_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explainL_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the hand on the RIGHT side of the picture to explain toward the right: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_point_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_point_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the arm on the RIGHT side of the picture to point to the right: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_think_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_think_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character bringing a hand to the chin to think, other arm folded across the body: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_thumbs_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_thumbs_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising a hand to give a thumbs up: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/may_explainL_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explainL_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the hand on the RIGHT side of the picture to explain toward the right: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ },
+ {
+  "id": "char_v3/may_point_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_point_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the arm on the RIGHT side of the picture to point to the right: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ },
+ {
+  "id": "char_v3/may_think_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_think_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character bringing a hand to the chin to think, other arm folded across the body: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ },
+ {
+  "id": "char_v3/may_thumbs_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_thumbs_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising a hand to give a thumbs up: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached, never cropped. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ }
+]

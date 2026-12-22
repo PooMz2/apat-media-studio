@@ -1,0 +1,34 @@
+[
+ {
+  "id": "char_v3/non_realize_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/non_realize/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (one hand resting flat on the chest, the other arm relaxed at the side), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are: raised and gently arched, NOT lowered. The mouth stays in the same small round open shape. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/ton_realize_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/ton_realize/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (one hand resting flat on the chest, the other arm relaxed at the side), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are: raised and gently arched, NOT lowered. The mouth stays in the same small round open shape. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/fa_realize_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/fa_realize/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (one hand resting flat on the chest, the other arm relaxed at the side), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are: raised and gently arched, NOT lowered. The mouth stays in the same small round open shape. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_realize_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/may_realize/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (one hand resting flat on the chest, the other arm relaxed at the side), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are: raised and gently arched, NOT lowered. The mouth stays in the same small round open shape. The glasses frame stays complete and unchanged. Keep the label on the chest as a plain white rectangle. No cap, no hat. FULL body from head to shoes. No other change."
+ }
+]

@@ -1,0 +1,32 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "render": "remotion render src/index.ts --codec=h264 --audio-codec=aac",
+    "still": "node tools/still.mjs",
+    "studio": "remotion studio src/index.ts",
+    "compare": "../.venv/bin/python tools/compare.py",
+    "typecheck": "tsc -p ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/bundler": "^4.0.550",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/google-fonts": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "@remotion/three": "^4.0.550",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.187.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550",
+    "three": "^0.187.0",
+    "typescript": "^7.1.2"
+  }
+}

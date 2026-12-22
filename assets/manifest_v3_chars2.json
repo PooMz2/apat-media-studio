@@ -1,0 +1,29 @@
+[
+ {
+  "id": "char_v3/non_base",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char/worker_stand.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_base.png"
+  ],
+  "prompt": "The same young male factory worker as in the FIRST reference picture (same face, round glasses, dark hair, friendly smile, same proportions), standing relaxed facing the viewer, arms at his sides, both hands visible. His clothes: the company uniform, drawn EXACTLY like the uniform of the woman in the SECOND reference picture: a light blue SHORT-SLEEVE work shirt with a dark navy collar, ONE thin dark navy piping line running straight and UNBROKEN across the whole chest from sleeve seam to sleeve seam, two chest pockets with pointed flaps directly under that line in the SAME light blue as the shirt (not darker), a concealed button placket, and a small plain white rectangular patch on the right chest above the line. Shirt untucked over very dark navy long trousers, black safety shoes. A plain bright yellow cloth baseball cap with a curved brim, the same shape and worn facing forward the same way as the cap in the second reference picture. IMPORTANT: no letters or words anywhere, the cap and the patch are blank (this overrides any earlier note about text)."
+ },
+ {
+  "id": "char_v3/ton_base",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char/lead_stand.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_base.png"
+  ],
+  "prompt": "The same older male team leader as in the FIRST reference picture (same face, moustache, glasses, same proportions), standing relaxed facing the viewer, arms at his sides, both hands visible. His clothes: the company uniform, drawn EXACTLY like the uniform of the woman in the SECOND reference picture: a light blue SHORT-SLEEVE work shirt with a dark navy collar, ONE thin dark navy piping line running straight and UNBROKEN across the whole chest from sleeve seam to sleeve seam, two chest pockets with pointed flaps directly under that line in the SAME light blue as the shirt (not darker), a concealed button placket, and a small plain white rectangular patch on the right chest above the line. Shirt untucked over very dark navy long trousers, black safety shoes. A plain bright yellow cloth baseball cap with a curved brim, the same shape and worn facing forward the same way as the cap in the second reference picture. IMPORTANT: no letters or words anywhere, the cap and the patch are blank (this overrides any earlier note about text)."
+ },
+ {
+  "id": "char_v3/may_base",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char/may_stand.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_base.png"
+  ],
+  "prompt": "The same young female office worker as in the FIRST reference picture (same face, brown ponytail, glasses, same proportions), standing relaxed facing the viewer, arms at her sides, both hands visible. Her clothes: the company uniform, drawn EXACTLY like the uniform of the woman in the SECOND reference picture: a light blue SHORT-SLEEVE work shirt with a dark navy collar, ONE thin dark navy piping line running straight and UNBROKEN across the whole chest from sleeve seam to sleeve seam, two chest pockets with pointed flaps directly under that line in the SAME light blue as the shirt (not darker), a concealed button placket, and a small plain white rectangular patch on the right chest above the line. Shirt untucked over very dark navy long trousers, black safety shoes. No cap, no hat. IMPORTANT: no letters or words anywhere, the patch is blank (this overrides any earlier note about text)."
+ }
+]

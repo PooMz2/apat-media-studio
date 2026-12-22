@@ -1,0 +1,34 @@
+[
+ {
+  "id": "char_v3/non_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/explain_non/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/ton_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/explain_ton/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/fa_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/explain_fa/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/explain_may/3.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same raised hand, same clothes, same colours, same proportions, same size, same art style, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is drawn as one simple, gently curved dark line (a soft downward-curving eyelid line with no eyeball, no iris and no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep any logo label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ }
+]

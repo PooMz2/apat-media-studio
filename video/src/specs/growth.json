@@ -1,0 +1,2443 @@
+{
+ "id": "growth",
+ "project": "APAT   SMART GROWTH",
+ "level": "L3–L5",
+ "audio": "growth.wav",
+ "duration": 255.2,
+ "captions": [
+  {
+   "at": 3.74,
+   "text": "ในแต่ละวัน พวกเราทุกคน"
+  },
+  {
+   "at": 5.54,
+   "text": "ต่างมีหน้าที่และความรับผิดชอบ\nที่แตกต่างกัน"
+  },
+  {
+   "at": 8.4,
+   "text": "ไม่ว่าจะทำงานในไลน์การผลิต"
+  },
+  {
+   "at": 9.82,
+   "text": "หรือทำงานใน Office"
+  },
+  {
+   "at": 14.62,
+   "text": "แต่สิ่งหนึ่งที่พวกเราทุกคน\nสามารถทำได้เหมือนกัน"
+  },
+  {
+   "at": 17.68,
+   "text": "ก็คือการพัฒนางานที่เราทำอยู่"
+  },
+  {
+   "at": 19.94,
+   "text": "และพัฒนาตัวเองให้เก่งขึ้นกว่าเดิม"
+  },
+  {
+   "at": 23.06,
+   "text": "สำหรับน้อง ๆ ระดับ L3 ถึง L5"
+  },
+  {
+   "at": 25.78,
+   "text": "พวกเรามีบทบาทสำคัญ\nในการพัฒนางานและพัฒนาตนเอง"
+  },
+  {
+   "at": 29.96,
+   "text": "ผ่านภารกิจทั้งหมดสี่เรื่อง"
+  },
+  {
+   "at": 31.84,
+   "text": "ประกอบด้วย Kaizen สองเรื่อง"
+  },
+  {
+   "at": 33.8,
+   "text": "เพื่อให้งานของเราดีขึ้น"
+  },
+  {
+   "at": 35.7,
+   "text": "และ Upskill อีกสองเรื่อง"
+  },
+  {
+   "at": 38.7,
+   "text": "เพื่อเพิ่มความสามารถ\nให้กับตัวเราเอง"
+  },
+  {
+   "at": 42.24,
+   "text": "มาเริ่มกันที่ Kaizen เรื่องแรก"
+  },
+  {
+   "at": 43.96,
+   "text": "การลดความสูญเปล่า\nของพลังงานและทรัพยากร"
+  },
+  {
+   "at": 47.28,
+   "text": "ลองสังเกตไฟ พัดลม น้ำ"
+  },
+  {
+   "at": 50.3,
+   "text": "และลมอัดที่สูญเปล่า"
+  },
+  {
+   "at": 52.52,
+   "text": "ปิดน้ำ ปิดไฟ ปิดพัดลม\nเมื่อไม่ใช้งาน"
+  },
+  {
+   "at": 56.18,
+   "text": "สำหรับเครื่องจักร ให้สังเกตป้าย"
+  },
+  {
+   "at": 58.12,
+   "text": "ว่าเครื่องไหน\nเปิด–ปิดได้ตามมาตรฐาน"
+  },
+  {
+   "at": 60.34,
+   "text": "และเครื่องไหน\nเปิด–ปิดแล้วเกิดปัญหา"
+  },
+  {
+   "at": 63.78,
+   "text": "หากพบปัญหา ให้บันทึกข้อมูล"
+  },
+  {
+   "at": 65.42,
+   "text": "และปรึกษาพี่เลี้ยงหรือซ่อมบำรุง"
+  },
+  {
+   "at": 67.3,
+   "text": "ไม่ทดลองปิดเองโดยพลการ"
+  },
+  {
+   "at": 69.48,
+   "text": "แล้วร่วมกันหาวิธีลดความสูญเปล่า"
+  },
+  {
+   "at": 71.6,
+   "text": "และป้องกันปัญหาเกิดซ้ำ\nอย่างปลอดภัย"
+  },
+  {
+   "at": 74.92,
+   "text": "สำหรับ Kaizen เรื่องที่สอง"
+  },
+  {
+   "at": 76.7,
+   "text": "คือการปรับปรุงกระบวนการทำงาน\nของตัวเราเอง"
+  },
+  {
+   "at": 79.82,
+   "text": "น้อง ๆ ฝ่ายผลิต\nอาจเลือกเรื่องลดงานเสีย"
+  },
+  {
+   "at": 82.52,
+   "text": "ลดเวลา Set-up"
+  },
+  {
+   "at": 83.8,
+   "text": "ลดเวลา Breakdown\nเครื่องจักรหยุดเสีย"
+  },
+  {
+   "at": 86.74,
+   "text": "ลดการเดินหยิบเครื่องมือ"
+  },
+  {
+   "at": 88.76,
+   "text": "หรือลดเวลารอคอย"
+  },
+  {
+   "at": 90.9,
+   "text": "ส่วนงาน Office อาจจะเป็น\nการลดการกรอกข้อมูลซ้ำ"
+  },
+  {
+   "at": 93.98,
+   "text": "ลดเวลาทำรายงาน"
+  },
+  {
+   "at": 95.4,
+   "text": "หรือการลดเวลาวางแผนผลิต\nและแก้แผนซ้ำ"
+  },
+  {
+   "at": 98.82,
+   "text": "ให้เลือกปัญหาจริง"
+  },
+  {
+   "at": 100.66,
+   "text": "มีข้อมูลสนับสนุน"
+  },
+  {
+   "at": 101.98,
+   "text": "แก้ไขตรงสาเหตุ"
+  },
+  {
+   "at": 103.78,
+   "text": "และทำให้งานของเราดีขึ้น\nอย่างวัดผลได้"
+  },
+  {
+   "at": 107.9,
+   "text": "นอกจากการทำ Kaizen แล้ว"
+  },
+  {
+   "at": 109.54,
+   "text": "น้อง ๆ ยังมีอีกหนึ่งบทบาทสำคัญ"
+  },
+  {
+   "at": 111.66,
+   "text": "คือการพัฒนาทักษะของตัวเอง"
+  },
+  {
+   "at": 114.28,
+   "text": "Upskill เรื่องแรก"
+  },
+  {
+   "at": 115.48,
+   "text": "คือการเรียนรู้และนำ AI มาประยุกต์ใช้\nกับงานที่เรารับผิดชอบ"
+  },
+  {
+   "at": 119.9,
+   "text": "ฝ่ายผลิตอาจใช้ AI\nช่วยวิเคราะห์ข้อมูลของเสีย"
+  },
+  {
+   "at": 122.66,
+   "text": "คิดแนวทาง Kaizen\nหรือจัดทำ Checklist"
+  },
+  {
+   "at": 126.02,
+   "text": "ส่วน Office อาจใช้ช่วยสรุปรายงาน"
+  },
+  {
+   "at": 128.68,
+   "text": "วิเคราะห์ข้อมูล แนะนำสูตร Excel"
+  },
+  {
+   "at": 131.08,
+   "text": "หรือจัดทำเอกสาร"
+  },
+  {
+   "at": 132.92,
+   "text": "ไม่ใช่เพียงรู้จัก AI"
+  },
+  {
+   "at": 134.56,
+   "text": "แต่ต้องนำมาใช้กับงานจริง"
+  },
+  {
+   "at": 136.24,
+   "text": "ตรวจสอบความถูกต้อง"
+  },
+  {
+   "at": 137.52,
+   "text": "และรักษาข้อมูลของบริษัทด้วย"
+  },
+  {
+   "at": 140.96,
+   "text": "สำหรับ Upskill เรื่องที่สอง"
+  },
+  {
+   "at": 143.0,
+   "text": "น้อง ๆ สามารถเลือกพัฒนาทักษะอื่น ๆ"
+  },
+  {
+   "at": 145.32,
+   "text": "ที่เกี่ยวข้องกับงานของตัวเองได้"
+  },
+  {
+   "at": 147.7,
+   "text": "อย่างน้องฝ่ายผลิต\nอาจเป็นการอ่าน Drawing"
+  },
+  {
+   "at": 150.02,
+   "text": "การใช้เครื่องมือวัด"
+  },
+  {
+   "at": 151.64,
+   "text": "การตรวจสอบคุณภาพ"
+  },
+  {
+   "at": 153.3,
+   "text": "หรือการ Set-up เครื่องจักร"
+  },
+  {
+   "at": 155.4,
+   "text": "ส่วนน้อง Office\nอาจเลือกเรียนรู้ Excel"
+  },
+  {
+   "at": 157.76,
+   "text": "การใช้ระบบ ERP"
+  },
+  {
+   "at": 159.42,
+   "text": "การวิเคราะห์ข้อมูล\nหรือทักษะการทำงานอื่น ๆ"
+  },
+  {
+   "at": 162.72,
+   "text": "ที่จะช่วยให้เราทำงานได้ดีขึ้น"
+  },
+  {
+   "at": 165.62,
+   "text": "การพัฒนาทักษะของน้อง ๆ"
+  },
+  {
+   "at": 167.22,
+   "text": "สามารถทำได้สองรูปแบบ"
+  },
+  {
+   "at": 169.0,
+   "text": "รูปแบบแรก คือเรียนรู้จากพี่เลี้ยง"
+  },
+  {
+   "at": 171.4,
+   "text": "โดยให้พี่ช่วยถ่ายทอดความรู้"
+  },
+  {
+   "at": 173.85,
+   "text": "สาธิต และแนะนำวิธีปฏิบัติ"
+  },
+  {
+   "at": 175.75,
+   "text": "อีกรูปแบบหนึ่ง\nคือการศึกษาค้นคว้าด้วยตัวเอง"
+  },
+  {
+   "at": 178.84,
+   "text": "จากคู่มือ บทเรียนออนไลน์"
+  },
+  {
+   "at": 181.96,
+   "text": "AI หรือแหล่งความรู้อื่น ๆ"
+  },
+  {
+   "at": 183.96,
+   "text": "ไม่ว่าจะเลือกเรียนรู้แบบไหน"
+  },
+  {
+   "at": 185.62,
+   "text": "สิ่งสำคัญคือเราต้องสามารถ\nนำความรู้ไปใช้ได้จริง"
+  },
+  {
+   "at": 189.92,
+   "text": "และน้อง ๆ ไม่ต้องกังวลว่า"
+  },
+  {
+   "at": 191.38,
+   "text": "จะต้องทำทุกอย่าง\nด้วยตัวเองเพียงลำพัง"
+  },
+  {
+   "at": 194.02,
+   "text": "เพราะน้อง L3 ถึง L5 ทุกคน"
+  },
+  {
+   "at": 196.14,
+   "text": "จะมีพี่เลี้ยงคอยช่วยเหลือ\nและสนับสนุน"
+  },
+  {
+   "at": 198.44,
+   "text": "พี่เลี้ยงจะช่วยให้คำปรึกษา\nในการเลือกหัวข้อ Kaizen"
+  },
+  {
+   "at": 202.62,
+   "text": "แนะนำแนวทางการปรับปรุงงาน"
+  },
+  {
+   "at": 204.86,
+   "text": "ช่วยถ่ายทอดความรู้\nและสนับสนุนการพัฒนาทักษะ"
+  },
+  {
+   "at": 208.48,
+   "text": "พี่เลี้ยงจะคอยเดินไปด้วยกัน"
+  },
+  {
+   "at": 210.9,
+   "text": "แต่ผู้ที่ลงมือทำ\nและเป็นเจ้าของการปรับปรุง"
+  },
+  {
+   "at": 213.36,
+   "text": "ก็คือตัวน้องเอง"
+  },
+  {
+   "at": 216.06,
+   "text": "ลองเริ่มต้นจากการมองงานของตัวเอง"
+  },
+  {
+   "at": 218.64,
+   "text": "แล้วเลือกว่ามีเรื่องพลังงานอะไร\nที่เราลดได้"
+  },
+  {
+   "at": 221.86,
+   "text": "มีกระบวนการอะไรที่เราปรับปรุงได้"
+  },
+  {
+   "at": 225.06,
+   "text": "มีงานอะไรที่ AI จะเข้ามาช่วยได้"
+  },
+  {
+   "at": 228.2,
+   "text": "และมีทักษะอะไรที่เรา\nอยากเรียนรู้เพิ่มเติม"
+  },
+  {
+   "at": 231.28,
+   "text": "จากนั้นนำสิ่งที่สนใจ\nไปพูดคุยกับพี่เลี้ยง"
+  },
+  {
+   "at": 234.24,
+   "text": "เพื่อวางแนวทางการพัฒนาไปด้วยกัน"
+  },
+  {
+   "at": 237.9,
+   "text": "สอง Kaizen\nเพื่อให้งานของเราดีขึ้น"
+  },
+  {
+   "at": 241.0,
+   "text": "สอง Upskill\nเพื่อให้ตัวเราเก่งขึ้น"
+  },
+  {
+   "at": 243.76,
+   "text": "มีพี่เลี้ยงคอยสนับสนุน"
+  },
+  {
+   "at": 245.48,
+   "text": "และมีตัวเราเป็นเจ้าของการพัฒนา"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.0,
+   "end": 3.74,
+   "kind": "title",
+   "accent": "lime",
+   "bg": "exterior.jpg",
+   "heading": [
+    "SMART",
+    "GROWTH"
+   ],
+   "sub": "บทบาทของน้อง L3–L5 ในการทำ Kaizen และ Upskill",
+   "chapters": [
+    {
+     "label": "2 Kaizen",
+     "accent": "energy"
+    },
+    {
+     "label": "2 Upskill",
+     "accent": "upskill"
+    },
+    {
+     "label": "พี่เลี้ยง",
+     "accent": "process"
+    }
+   ],
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_wave.png",
+     "x": 300,
+     "y": 1200,
+     "w": 256,
+     "at": 0.6,
+     "enter": "walkInLeft"
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_wave.png",
+     "x": 790,
+     "y": 1195,
+     "w": 267,
+     "at": 1.1,
+     "enter": "walkInRight"
+    }
+   ]
+  },
+  {
+   "start": 3.74,
+   "end": 8.4,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "exterior.jpg",
+   "heading": [
+    "ทุกวันที่ APAT"
+   ],
+   "sub": "ทุกคนมีหน้าที่ของตัวเอง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_thumbs.png",
+     "x": 290,
+     "y": 1100,
+     "w": 420,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "growth/may_think.png",
+     "x": 800,
+     "y": 1100,
+     "w": 368,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "start": 8.4,
+   "end": 9.82,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "ไลน์การผลิต"
+   ],
+   "sub": "งานประจำของน้องฝ่ายผลิต",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_clipboard.png",
+     "x": 300,
+     "y": 1060,
+     "w": 407,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 9.82,
+   "end": 14.62,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "office.jpg",
+   "heading": [
+    "งาน Office"
+   ],
+   "sub": "วางแผน รายงาน ข้อมูล",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/may_close_laptop.png",
+     "x": 720,
+     "y": 1030,
+     "w": 675,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 14.62,
+   "end": 17.68,
+   "kind": "card",
+   "accent": "lime",
+   "heading": [
+    "สิ่งที่ทุกคน",
+    "ทำได้เหมือนกัน"
+   ],
+   "eyebrow": "SMART GROWTH",
+   "hero": "growth/hero_bulb.png",
+   "note": "ทุกคนสามารถพัฒนาได้",
+   "layers": []
+  },
+  {
+   "start": 17.68,
+   "end": 19.94,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "workbench.jpg",
+   "heading": [
+    "พัฒนางาน"
+   ],
+   "sub": "งานที่เราทำอยู่ ทำให้ดีขึ้นได้",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_close_idea.png",
+     "x": 360,
+     "y": 1030,
+     "w": 538,
+     "at": 0.1
+    },
+    {
+     "type": "bubble",
+     "text": "ทำให้ดีขึ้นได้!",
+     "x": 800,
+     "y": 640,
+     "tail": "left",
+     "tone": "accent",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 19.94,
+   "end": 23.06,
+   "kind": "card",
+   "accent": "lime",
+   "heading": [
+    "พัฒนาตัวเอง",
+    "ให้เก่งขึ้น"
+   ],
+   "eyebrow": "SMART GROWTH",
+   "note": "เก่งขึ้นกว่าเดิม",
+   "layers": [
+    {
+     "type": "steps",
+     "x": 540,
+     "y": 845,
+     "w": 708,
+     "h": 591,
+     "count": 4,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 23.06,
+   "end": 25.78,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "training_room.jpg",
+   "heading": [
+    "น้อง L3–L5"
+   ],
+   "sub": "บทบาทของพวกเรา",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_point.png",
+     "x": 300,
+     "y": 1100,
+     "w": 542
+    },
+    {
+     "type": "stat",
+     "text": "L3–L5",
+     "x": 770,
+     "y": 700,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "start": 25.78,
+   "end": 29.96,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "บทบาทสำคัญ"
+   ],
+   "sub": "พัฒนางาน และพัฒนาตนเอง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_think.png",
+     "x": 290,
+     "y": 1100,
+     "w": 343,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_explain.png",
+     "x": 800,
+     "y": 1100,
+     "w": 547,
+     "at": 0.5
+    },
+    {
+     "type": "bubble",
+     "text": "พัฒนางาน + ตนเอง",
+     "x": 700,
+     "y": 560,
+     "tail": "right",
+     "tone": "accent",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "start": 29.96,
+   "end": 35.7,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "ภารกิจ 4 เรื่อง"
+   ],
+   "sub": "2 KAIZEN + 2 UPSKILL",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "SMART GROWTH",
+     "x": 540,
+     "y": 880,
+     "w": 740,
+     "at": 0.2,
+     "items": [
+      {
+       "label": "Kaizen พลังงาน",
+       "icon": "growth/hero_leaf.png",
+       "showAt": 2.28,
+       "checkAt": 3.84
+      },
+      {
+       "label": "Kaizen ปรับปรุงงาน",
+       "icon": "growth/hero_gear.png",
+       "showAt": 3.08,
+       "checkAt": 4.4399999999999995
+      },
+      {
+       "label": "Upskill ใช้ AI",
+       "icon": "growth/hero_ai.png",
+       "showAt": 99
+      },
+      {
+       "label": "Upskill ทักษะอื่น",
+       "icon": "growth/hero_book.png",
+       "showAt": 99
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 35.7,
+   "end": 38.7,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "และ 2 Upskill"
+   ],
+   "sub": "เพิ่มความสามารถให้ตัวเรา",
+   "progressAccent": "energy",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "SMART GROWTH",
+     "x": 540,
+     "y": 880,
+     "w": 740,
+     "enter": "none",
+     "items": [
+      {
+       "label": "Kaizen พลังงาน",
+       "icon": "growth/hero_leaf.png",
+       "showAt": -5,
+       "checkAt": -5
+      },
+      {
+       "label": "Kaizen ปรับปรุงงาน",
+       "icon": "growth/hero_gear.png",
+       "showAt": -5,
+       "checkAt": -5
+      },
+      {
+       "label": "Upskill ใช้ AI",
+       "icon": "growth/hero_ai.png",
+       "showAt": 0.3,
+       "checkAt": 2.7
+      },
+      {
+       "label": "Upskill ทักษะอื่น",
+       "icon": "growth/hero_book.png",
+       "showAt": 1.0,
+       "checkAt": 3.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 38.7,
+   "end": 42.24,
+   "kind": "card",
+   "accent": "lime",
+   "heading": [
+    "2 KAIZEN",
+    "+ 2 UPSKILL"
+   ],
+   "eyebrow": "SMART GROWTH",
+   "hero": "growth/hero_four.png",
+   "note": "งานดีขึ้น ตัวเราเก่งขึ้น",
+   "layers": []
+  },
+  {
+   "start": 42.24,
+   "end": 47.28,
+   "kind": "card",
+   "accent": "energy",
+   "heading": [
+    "Kaizen เรื่องแรก",
+    "พลังงาน"
+   ],
+   "eyebrow": "KAIZEN 1",
+   "hero": "growth/hero_leaf.png",
+   "note": "ลดพลังงานและทรัพยากรที่สูญเปล่า",
+   "transitionIn": "wipe",
+   "layers": []
+  },
+  {
+   "start": 47.28,
+   "end": 50.3,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "workbench.jpg",
+   "heading": [
+    "ลองสังเกตรอบตัว"
+   ],
+   "sub": "ไฟ พัดลม น้ำ ลมอัด",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_think.png",
+     "x": 260,
+     "y": 1100,
+     "w": 343
+    },
+    {
+     "type": "img",
+     "src": "growth/bulb.png",
+     "x": 820,
+     "y": 640,
+     "w": 170,
+     "at": 0.3,
+     "idle": "pulse"
+    },
+    {
+     "type": "img",
+     "src": "growth/fan.png",
+     "x": 700,
+     "y": 950,
+     "w": 300,
+     "at": 0.9
+    },
+    {
+     "type": "img",
+     "src": "growth/tap.png",
+     "x": 930,
+     "y": 1010,
+     "w": 200,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "start": 50.3,
+   "end": 52.52,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "จุดลมอัดรั่ว"
+   ],
+   "sub": "สูญเปล่าโดยไม่รู้ตัว",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/air_leak.png",
+     "x": 540,
+     "y": 880,
+     "w": 760,
+     "at": 0.2
+    },
+    {
+     "type": "ring",
+     "x": 740,
+     "y": 1160,
+     "r": 110,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 52.52,
+   "end": 56.18,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "workbench.jpg",
+   "heading": [
+    "ไม่ใช้ ให้ปิด"
+   ],
+   "sub": "ปิดน้ำ • ปิดไฟ • ปิดพัดลม",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/tap.png",
+     "x": 210,
+     "y": 960,
+     "w": 250,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "growth/bulb.png",
+     "x": 540,
+     "y": 940,
+     "w": 220,
+     "at": 0.8
+    },
+    {
+     "type": "img",
+     "src": "growth/fan.png",
+     "x": 860,
+     "y": 960,
+     "w": 290,
+     "at": 1.4
+    },
+    {
+     "type": "check",
+     "x": 290,
+     "y": 1120,
+     "size": 110,
+     "at": 0.6
+    },
+    {
+     "type": "check",
+     "x": 620,
+     "y": 1120,
+     "size": 110,
+     "at": 1.2
+    },
+    {
+     "type": "check",
+     "x": 940,
+     "y": 1120,
+     "size": 110,
+     "at": 1.9
+    },
+    {
+     "type": "callout",
+     "title": "ปิดเฉพาะอุปกรณ์ที่ได้รับอนุญาต",
+     "text": "ไม่กระทบการผลิต การระบายอากาศ และความปลอดภัย",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "start": 56.18,
+   "end": 60.34,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "ดูป้ายก่อนเปิด–ปิด"
+   ],
+   "sub": "เครื่องไหนปิดได้ตามมาตรฐาน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_think.png",
+     "x": 230,
+     "y": 1100,
+     "w": 343
+    },
+    {
+     "type": "img",
+     "src": "growth/cnc.png",
+     "x": 720,
+     "y": 960,
+     "w": 560,
+     "at": 0.2
+    },
+    {
+     "type": "sign",
+     "lines": [
+      "เปิด–ปิดได้",
+      "ตามมาตรฐาน"
+     ],
+     "x": 690,
+     "y": 760,
+     "rotate": -3,
+     "at": 1.94
+    },
+    {
+     "type": "check",
+     "x": 900,
+     "y": 700,
+     "size": 110,
+     "at": 2.74
+    }
+   ]
+  },
+  {
+   "start": 60.34,
+   "end": 63.78,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "บางเครื่องมีปัญหา"
+   ],
+   "sub": "เปิด–ปิดแล้วเกิดปัญหา",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/cnc.png",
+     "x": 520,
+     "y": 960,
+     "w": 600,
+     "enter": "none"
+    },
+    {
+     "type": "img",
+     "src": "growth/warning.png",
+     "x": 850,
+     "y": 1080,
+     "w": 300,
+     "at": 0.3
+    },
+    {
+     "type": "sign",
+     "lines": [
+      "เปิด–ปิดแล้ว",
+      "มีปัญหา"
+     ],
+     "x": 470,
+     "y": 760,
+     "rotate": 3,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 63.78,
+   "end": 65.42,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "บันทึกข้อมูล"
+   ],
+   "sub": "จดสิ่งที่พบไว้ก่อน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_close_note.png",
+     "x": 380,
+     "y": 1020,
+     "w": 502,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "start": 65.42,
+   "end": 67.3,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "ปรึกษาพี่เลี้ยง"
+   ],
+   "sub": "หรือแจ้งซ่อมบำรุง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_clipboard.png",
+     "x": 290,
+     "y": 1100,
+     "w": 407,
+     "at": 0
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_explain.png",
+     "x": 800,
+     "y": 1100,
+     "w": 547,
+     "at": 0.1
+    },
+    {
+     "type": "bubble",
+     "text": "แจ้งซ่อมบำรุงกัน",
+     "x": 760,
+     "y": 560,
+     "tail": "right",
+     "tone": "accent",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "start": 67.3,
+   "end": 69.48,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "ไม่ปิดเองโดยพลการ"
+   ],
+   "sub": "ความปลอดภัยมาก่อน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_stop.png",
+     "x": 280,
+     "y": 1100,
+     "w": 397
+    },
+    {
+     "type": "img",
+     "src": "growth/cnc.png",
+     "x": 760,
+     "y": 940,
+     "w": 480,
+     "at": 0.2
+    },
+    {
+     "type": "callout",
+     "title": "ปิดเฉพาะอุปกรณ์ที่ได้รับอนุญาต",
+     "text": "ไม่กระทบการผลิต การระบายอากาศ และความปลอดภัย",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "start": 69.48,
+   "end": 74.92,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "ร่วมกันหาวิธี"
+   ],
+   "sub": "ลดความสูญเปล่า ป้องกันเกิดซ้ำ",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_clipboard.png",
+     "x": 290,
+     "y": 1100,
+     "w": 407,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_thumbs.png",
+     "x": 800,
+     "y": 1100,
+     "w": 426,
+     "at": 0.5
+    },
+    {
+     "type": "check",
+     "x": 540,
+     "y": 700,
+     "size": 130,
+     "at": 2.62
+    }
+   ]
+  },
+  {
+   "start": 74.92,
+   "end": 79.82,
+   "kind": "card",
+   "accent": "process",
+   "heading": [
+    "Kaizen เรื่องที่สอง",
+    "ปรับปรุงกระบวนการ"
+   ],
+   "eyebrow": "KAIZEN 2",
+   "hero": "growth/hero_gear.png",
+   "note": "ปรับปรุงงานของตัวเราเอง",
+   "transitionIn": "wipe",
+   "layers": []
+  },
+  {
+   "start": 79.82,
+   "end": 82.52,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "ลดงานเสีย"
+   ],
+   "sub": "ตัวอย่างงานฝ่ายผลิต",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_think.png",
+     "x": 260,
+     "y": 1100,
+     "w": 343
+    },
+    {
+     "type": "img",
+     "src": "growth/ng_bin.png",
+     "x": 760,
+     "y": 1000,
+     "w": 420,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 82.52,
+   "end": 86.74,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "workbench.jpg",
+   "heading": [
+    "ลดเวลา Set-up"
+   ],
+   "sub": "และ Breakdown เครื่องจักรหยุดเสีย",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/stopwatch.png",
+     "x": 320,
+     "y": 900,
+     "w": 360,
+     "at": 0.2,
+     "idle": "pulse"
+    },
+    {
+     "type": "img",
+     "src": "growth/warning.png",
+     "x": 770,
+     "y": 920,
+     "w": 380,
+     "at": 1.28
+    },
+    {
+     "type": "sign",
+     "lines": [
+      "ลดเวลา",
+      "Set-up"
+     ],
+     "x": 300,
+     "y": 640,
+     "rotate": -4,
+     "at": 0.5
+    },
+    {
+     "type": "sign",
+     "lines": [
+      "เครื่องหยุดเสีย",
+      "Breakdown"
+     ],
+     "x": 770,
+     "y": 650,
+     "rotate": 3,
+     "at": 1.58
+    }
+   ]
+  },
+  {
+   "start": 86.74,
+   "end": 90.9,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "ลดการเดิน ลดการรอ"
+   ],
+   "sub": "หยิบเครื่องมือ • รอคอย",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_think.png",
+     "x": 280,
+     "y": 1100,
+     "w": 343
+    },
+    {
+     "type": "bubble",
+     "text": "เครื่องมืออยู่ไกลจัง",
+     "x": 720,
+     "y": 640,
+     "tail": "left",
+     "tone": "light",
+     "at": 0.5
+    },
+    {
+     "type": "img",
+     "src": "growth/stopwatch.png",
+     "x": 780,
+     "y": 1000,
+     "w": 280,
+     "at": 2.02
+    }
+   ]
+  },
+  {
+   "start": 90.9,
+   "end": 93.98,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "office.jpg",
+   "heading": [
+    "งาน Office"
+   ],
+   "sub": "ลดการกรอกข้อมูลซ้ำ",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/docs.png",
+     "x": 300,
+     "y": 960,
+     "w": 400,
+     "at": 0.3
+    },
+    {
+     "type": "img",
+     "src": "growth/may_think.png",
+     "x": 790,
+     "y": 1100,
+     "w": 368,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 93.98,
+   "end": 98.82,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "office.jpg",
+   "heading": [
+    "ลดเวลารายงาน"
+   ],
+   "sub": "วางแผนผลิต ไม่ต้องแก้ซ้ำ",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/laptop.png",
+     "x": 300,
+     "y": 860,
+     "w": 400,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "growth/plan_board.png",
+     "x": 330,
+     "y": 1090,
+     "w": 380,
+     "at": 1.42
+    },
+    {
+     "type": "img",
+     "src": "growth/may_laptop.png",
+     "x": 790,
+     "y": 1100,
+     "w": 479,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "start": 98.82,
+   "end": 101.98,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "เลือกเรื่องให้ถูก"
+   ],
+   "sub": "หลักการทำ Process Kaizen",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "PROCESS KAIZEN",
+     "x": 540,
+     "y": 880,
+     "w": 740,
+     "at": 0.1,
+     "items": [
+      {
+       "label": "ปัญหาจริง",
+       "showAt": 0.4,
+       "checkAt": 1.6
+      },
+      {
+       "label": "มีข้อมูลสนับสนุน",
+       "showAt": 1.84,
+       "checkAt": 2.84
+      },
+      {
+       "label": "แก้ตรงสาเหตุ",
+       "showAt": 99
+      },
+      {
+       "label": "วัดผลได้",
+       "showAt": 99
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 101.98,
+   "end": 103.78,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "แก้ตรงจุด วัดผลได้"
+   ],
+   "sub": "งานของเราดีขึ้นจริง",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "PROCESS KAIZEN",
+     "x": 540,
+     "y": 880,
+     "w": 740,
+     "enter": "none",
+     "items": [
+      {
+       "label": "ปัญหาจริง",
+       "showAt": -5,
+       "checkAt": -5
+      },
+      {
+       "label": "มีข้อมูลสนับสนุน",
+       "showAt": -5,
+       "checkAt": -5
+      },
+      {
+       "label": "แก้ตรงสาเหตุ",
+       "showAt": 0.2,
+       "checkAt": 0.9
+      },
+      {
+       "label": "วัดผลได้",
+       "showAt": 1.8,
+       "checkAt": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 103.78,
+   "end": 107.9,
+   "kind": "card",
+   "accent": "process",
+   "heading": [
+    "เทียบผล",
+    "ก่อนและหลัง"
+   ],
+   "eyebrow": "PROCESS KAIZEN",
+   "note": "ตัวอย่างเวลา Set-up",
+   "layers": [
+    {
+     "type": "bars",
+     "x": 540,
+     "y": 880,
+     "w": 680,
+     "h": 597,
+     "at": 0.3,
+     "bars": [
+      {
+       "label": "ก่อน",
+       "value": "40 นาที",
+       "ratio": 1,
+       "tone": "warm"
+      },
+      {
+       "label": "หลัง",
+       "value": "15 นาที",
+       "ratio": 0.38,
+       "tone": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 107.9,
+   "end": 114.28,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "heading": [
+    "Upskill"
+   ],
+   "sub": "อีกหนึ่งบทบาท พัฒนาทักษะตัวเอง",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_point.png",
+     "x": 290,
+     "y": 1100,
+     "w": 542,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_thumbs.png",
+     "x": 800,
+     "y": 1100,
+     "w": 426,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "start": 114.28,
+   "end": 119.9,
+   "kind": "card",
+   "accent": "upskill",
+   "heading": [
+    "Upskill เรื่องแรก",
+    "ใช้ AI ในงาน"
+   ],
+   "eyebrow": "UPSKILL 1",
+   "hero": "growth/hero_ai.png",
+   "note": "เรียนรู้และนำไปใช้จริง",
+   "layers": []
+  },
+  {
+   "start": 119.9,
+   "end": 126.02,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "AI ช่วยฝ่ายผลิต"
+   ],
+   "sub": "ตัวอย่างการใช้ AI ในไลน์",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_tablet.png",
+     "x": 260,
+     "y": 1100,
+     "w": 390
+    },
+    {
+     "type": "checklist",
+     "title": "AI ฝ่ายผลิต",
+     "x": 690,
+     "y": 880,
+     "w": 600,
+     "at": 0.3,
+     "items": [
+      {
+       "label": "วิเคราะห์ของเสีย",
+       "showAt": 0.8,
+       "checkAt": 2.0
+      },
+      {
+       "label": "แนวทาง Kaizen",
+       "showAt": 2.76,
+       "checkAt": 3.6599999999999997
+      },
+      {
+       "label": "ทำ Checklist",
+       "showAt": 4.16,
+       "checkAt": 5.06
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 126.02,
+   "end": 132.92,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "office.jpg",
+   "heading": [
+    "AI ช่วยงาน Office"
+   ],
+   "sub": "สรุป วิเคราะห์ แนะนำ จัดทำ",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/may_laptop.png",
+     "x": 800,
+     "y": 1100,
+     "w": 479
+    },
+    {
+     "type": "checklist",
+     "title": "AI งาน OFFICE",
+     "x": 390,
+     "y": 880,
+     "w": 600,
+     "at": 0.3,
+     "items": [
+      {
+       "label": "สรุปรายงาน",
+       "showAt": 0.8,
+       "checkAt": 1.8
+      },
+      {
+       "label": "วิเคราะห์ข้อมูล",
+       "showAt": 2.66,
+       "checkAt": 3.46
+      },
+      {
+       "label": "สูตร Excel",
+       "showAt": 4.0600000000000005,
+       "checkAt": 4.66
+      },
+      {
+       "label": "จัดทำเอกสาร",
+       "showAt": 5.06,
+       "checkAt": 5.859999999999999
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 132.92,
+   "end": 136.24,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "workbench.jpg",
+   "heading": [
+    "ใช้กับงานจริง"
+   ],
+   "sub": "ไม่ใช่แค่รู้จัก AI",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_thumbs.png",
+     "x": 280,
+     "y": 1100,
+     "w": 420,
+     "at": 0.1
+    },
+    {
+     "type": "img",
+     "src": "growth/laptop.png",
+     "x": 760,
+     "y": 930,
+     "w": 400,
+     "at": 0.4
+    },
+    {
+     "type": "check",
+     "x": 900,
+     "y": 760,
+     "size": 120,
+     "at": 2.04
+    }
+   ]
+  },
+  {
+   "start": 136.24,
+   "end": 140.96,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "office.jpg",
+   "heading": [
+    "ใช้อย่างรอบคอบ"
+   ],
+   "sub": "ตรวจคำตอบ รักษาข้อมูลลับ",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "AI UPSKILL",
+     "x": 540,
+     "y": 860,
+     "w": 820,
+     "at": 0.1,
+     "items": [
+      {
+       "label": "ตรวจคำตอบ",
+       "icon": "growth/hero_ai.png",
+       "showAt": 0.3,
+       "checkAt": 1.6
+      },
+      {
+       "label": "รักษาข้อมูลลับ",
+       "icon": "growth/hero_shield.png",
+       "showAt": 1.28,
+       "checkAt": 2.48
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 140.96,
+   "end": 147.7,
+   "kind": "card",
+   "accent": "upskill",
+   "heading": [
+    "Upskill เรื่องที่สอง",
+    "ทักษะอื่น ๆ"
+   ],
+   "eyebrow": "UPSKILL 2",
+   "hero": "growth/hero_book.png",
+   "note": "เลือกทักษะที่อยากพัฒนา",
+   "transitionIn": "wipe",
+   "layers": [],
+   "hero3d": "cap"
+  },
+  {
+   "start": 147.7,
+   "end": 150.02,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "heading": [
+    "อ่าน Drawing"
+   ],
+   "sub": "ทักษะของน้องฝ่ายผลิต",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_think.png",
+     "x": 230,
+     "y": 1100,
+     "w": 343
+    },
+    {
+     "type": "img",
+     "src": "growth/drawing.png",
+     "x": 700,
+     "y": 960,
+     "w": 560,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 150.02,
+   "end": 151.64,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "qc_room.jpg",
+   "heading": [
+    "ใช้เครื่องมือวัด"
+   ],
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_caliper.png",
+     "x": 330,
+     "y": 1080,
+     "w": 443,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 151.64,
+   "end": 153.3,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "qc_room.jpg",
+   "heading": [
+    "ตรวจสอบคุณภาพ"
+   ],
+   "sub": "เรียนรู้จากพี่ QC",
+   "transitionIn": "cut",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_caliper.png",
+     "x": 330,
+     "y": 1080,
+     "w": 443,
+     "enter": "none"
+    },
+    {
+     "type": "img",
+     "src": "growth/fa_inspect.png",
+     "x": 790,
+     "y": 1100,
+     "w": 472,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "start": 153.3,
+   "end": 155.4,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "Set-up เครื่องจักร"
+   ],
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_point.png",
+     "x": 300,
+     "y": 1100,
+     "w": 542,
+     "enter": "none"
+    },
+    {
+     "type": "img",
+     "src": "growth/cnc.png",
+     "x": 760,
+     "y": 980,
+     "w": 460,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 155.4,
+   "end": 159.42,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "office.jpg",
+   "heading": [
+    "Excel และ ERP"
+   ],
+   "sub": "ทักษะของน้อง Office",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/books.png",
+     "x": 320,
+     "y": 960,
+     "w": 460,
+     "at": 0.3
+    },
+    {
+     "type": "img",
+     "src": "growth/may_point.png",
+     "x": 800,
+     "y": 1100,
+     "w": 501,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "start": 159.42,
+   "end": 165.62,
+   "kind": "card",
+   "accent": "upskill",
+   "heading": [
+    "ทักษะเพิ่ม",
+    "งานดีขึ้น"
+   ],
+   "eyebrow": "UPSKILL",
+   "note": "ทำงานได้ดีขึ้นกว่าเดิม",
+   "layers": [
+    {
+     "type": "steps",
+     "x": 540,
+     "y": 845,
+     "w": 708,
+     "h": 591,
+     "count": 5,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 165.62,
+   "end": 169.0,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "heading": [
+    "เรียนรู้ได้ 2 แบบ"
+   ],
+   "sub": "เลือกแบบที่เหมาะกับเรา",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/signpost.png",
+     "x": 540,
+     "y": 960,
+     "w": 560,
+     "at": 0.2
+    },
+    {
+     "type": "sign",
+     "lines": [
+      "เรียนรู้",
+      "จากพี่เลี้ยง"
+     ],
+     "x": 250,
+     "y": 680,
+     "rotate": -4,
+     "at": 1.0
+    },
+    {
+     "type": "sign",
+     "lines": [
+      "เรียนรู้",
+      "ด้วยตัวเอง"
+     ],
+     "x": 830,
+     "y": 680,
+     "rotate": 4,
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "start": 169.0,
+   "end": 175.75,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "heading": [
+    "เรียนจากพี่เลี้ยง"
+   ],
+   "sub": "ถ่ายทอด สาธิต แนะนำ",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_think.png",
+     "x": 290,
+     "y": 1100,
+     "w": 343,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_teach.png",
+     "x": 800,
+     "y": 1100,
+     "w": 518,
+     "at": 0.5
+    },
+    {
+     "type": "bubble",
+     "text": "ดูวิธีวัดนะ",
+     "x": 760,
+     "y": 560,
+     "tail": "right",
+     "tone": "accent",
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "start": 175.75,
+   "end": 178.84,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "workbench.jpg",
+   "heading": [
+    "เรียนรู้ด้วยตัวเอง"
+   ],
+   "sub": "ศึกษาค้นคว้าได้ทุกเวลา",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_book.png",
+     "x": 300,
+     "y": 1100,
+     "w": 403,
+     "at": 0.1
+    },
+    {
+     "type": "img",
+     "src": "growth/books.png",
+     "x": 780,
+     "y": 1000,
+     "w": 380,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 178.84,
+   "end": 183.96,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "office.jpg",
+   "heading": [
+    "หลายแหล่งความรู้"
+   ],
+   "sub": "เลือกสื่อที่สนใจ",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_tablet.png",
+     "x": 230,
+     "y": 1100,
+     "w": 390
+    },
+    {
+     "type": "checklist",
+     "title": "แหล่งความรู้",
+     "x": 690,
+     "y": 880,
+     "w": 600,
+     "at": 0.2,
+     "items": [
+      {
+       "label": "คู่มือ",
+       "showAt": 0.3,
+       "checkAt": 1.0
+      },
+      {
+       "label": "บทเรียนออนไลน์",
+       "showAt": 1.2,
+       "checkAt": 1.9
+      },
+      {
+       "label": "AI แหล่งอื่น ๆ",
+       "showAt": 3.12,
+       "checkAt": 3.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 183.96,
+   "end": 189.92,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "qc_room.jpg",
+   "heading": [
+    "นำไปใช้ได้จริง"
+   ],
+   "sub": "ไม่ว่าจะเรียนแบบไหน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_caliper.png",
+     "x": 300,
+     "y": 1080,
+     "w": 443,
+     "at": 0.1
+    },
+    {
+     "type": "check",
+     "x": 800,
+     "y": 800,
+     "size": 150,
+     "at": 2.46
+    }
+   ]
+  },
+  {
+   "start": 189.92,
+   "end": 194.02,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "workbench.jpg",
+   "heading": [
+    "ไม่ต้องกังวล"
+   ],
+   "sub": "ไม่ได้ทำคนเดียว",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_think.png",
+     "x": 300,
+     "y": 1100,
+     "w": 343
+    },
+    {
+     "type": "bubble",
+     "text": "ต้องทำคนเดียวเหรอ?",
+     "x": 740,
+     "y": 640,
+     "tail": "left",
+     "tone": "light",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 194.02,
+   "end": 198.44,
+   "kind": "card",
+   "accent": "lime",
+   "heading": [
+    "น้องทุกคน",
+    "มีพี่เลี้ยง"
+   ],
+   "eyebrow": "MENTOR",
+   "hero": "growth/hero_team.png",
+   "note": "คอยช่วยเหลือและสนับสนุน",
+   "layers": [],
+   "hero3d": "mentor"
+  },
+  {
+   "start": 198.44,
+   "end": 204.86,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "พี่เลี้ยงช่วยอะไร?"
+   ],
+   "sub": "อยู่เคียงข้างทุกขั้นตอน",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "MENTOR",
+     "x": 540,
+     "y": 880,
+     "w": 740,
+     "at": 0.1,
+     "items": [
+      {
+       "label": "ปรึกษาหัวข้อ",
+       "showAt": 0.4,
+       "checkAt": 1.6
+      },
+      {
+       "label": "แนะนำแนวทาง",
+       "showAt": 4.18,
+       "checkAt": 5.18
+      },
+      {
+       "label": "ถ่ายทอดความรู้",
+       "showAt": 99
+      },
+      {
+       "label": "สนับสนุนทักษะ",
+       "showAt": 99
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 204.86,
+   "end": 208.48,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "ถ่ายทอดและสนับสนุน"
+   ],
+   "sub": "ช่วยให้น้องเติบโต",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "MENTOR",
+     "x": 540,
+     "y": 880,
+     "w": 740,
+     "enter": "none",
+     "items": [
+      {
+       "label": "ปรึกษาหัวข้อ",
+       "showAt": -5,
+       "checkAt": -5
+      },
+      {
+       "label": "แนะนำแนวทาง",
+       "showAt": -5,
+       "checkAt": -5
+      },
+      {
+       "label": "ถ่ายทอดความรู้",
+       "showAt": 0.2,
+       "checkAt": 0.9
+      },
+      {
+       "label": "สนับสนุนทักษะ",
+       "showAt": 1.1,
+       "checkAt": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 208.48,
+   "end": 210.9,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "cnc_line.jpg",
+   "heading": [
+    "เดินไปด้วยกัน"
+   ],
+   "sub": "พี่เลี้ยงอยู่เคียงข้าง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/mentor_walk.png",
+     "x": 540,
+     "y": 1070,
+     "w": 698,
+     "enter": "slideLeft"
+    }
+   ]
+  },
+  {
+   "start": 210.9,
+   "end": 216.06,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "workbench.jpg",
+   "heading": [
+    "เจ้าของการพัฒนา"
+   ],
+   "sub": "คือตัวน้องเอง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_trophy.png",
+     "x": 320,
+     "y": 1080,
+     "w": 406,
+     "at": 0.1,
+     "glow": true
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_thumbs.png",
+     "x": 800,
+     "y": 1140,
+     "w": 426,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "start": 216.06,
+   "end": 218.64,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "workbench.jpg",
+   "heading": [
+    "เริ่มจากงานของเรา"
+   ],
+   "sub": "ลองถามตัวเอง 4 ข้อ",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_close_idea.png",
+     "x": 360,
+     "y": 1030,
+     "w": 538
+    },
+    {
+     "type": "bubble",
+     "text": "?",
+     "x": 820,
+     "y": 680,
+     "tail": "left",
+     "tone": "accent",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "start": 218.64,
+   "end": 225.06,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "4 คำถาม"
+   ],
+   "sub": "พลังงาน • กระบวนการ",
+   "progressAccent": "process",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "START HERE",
+     "x": 540,
+     "y": 880,
+     "w": 740,
+     "at": 0.1,
+     "items": [
+      {
+       "label": "ลดพลังงานอะไร?",
+       "icon": "growth/hero_leaf.png",
+       "showAt": 0.4,
+       "checkAt": 2.0
+      },
+      {
+       "label": "ปรับปรุงอะไร?",
+       "icon": "growth/hero_gear.png",
+       "showAt": 3.22,
+       "checkAt": 4.62
+      },
+      {
+       "label": "AI ช่วยงานไหน?",
+       "icon": "growth/hero_ai.png",
+       "showAt": 99
+      },
+      {
+       "label": "อยากเรียนอะไร?",
+       "icon": "growth/hero_book.png",
+       "showAt": 99
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 225.06,
+   "end": 231.28,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "ถามตัวเองต่อ"
+   ],
+   "sub": "AI • ทักษะที่อยากเรียน",
+   "layers": [
+    {
+     "type": "checklist",
+     "title": "START HERE",
+     "x": 540,
+     "y": 880,
+     "w": 740,
+     "enter": "none",
+     "items": [
+      {
+       "label": "ลดพลังงานอะไร?",
+       "icon": "growth/hero_leaf.png",
+       "showAt": -5,
+       "checkAt": -5
+      },
+      {
+       "label": "ปรับปรุงอะไร?",
+       "icon": "growth/hero_gear.png",
+       "showAt": -5,
+       "checkAt": -5
+      },
+      {
+       "label": "AI ช่วยงานไหน?",
+       "icon": "growth/hero_ai.png",
+       "showAt": 0.2,
+       "checkAt": 1.6
+      },
+      {
+       "label": "อยากเรียนอะไร?",
+       "icon": "growth/hero_book.png",
+       "showAt": 3.14,
+       "checkAt": 4.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 231.28,
+   "end": 237.9,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "คุยกับพี่เลี้ยง"
+   ],
+   "sub": "วางแนวทางการพัฒนาไปด้วยกัน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_clipboard.png",
+     "x": 290,
+     "y": 1100,
+     "w": 407,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_explain.png",
+     "x": 800,
+     "y": 1100,
+     "w": 547,
+     "at": 0.5
+    },
+    {
+     "type": "bubble",
+     "text": "ผมสนใจเรื่องนี้ครับ",
+     "x": 330,
+     "y": 560,
+     "tail": "left",
+     "tone": "light",
+     "at": 0.6,
+     "until": 3.16
+    },
+    {
+     "type": "bubble",
+     "text": "มาวางแผนด้วยกัน",
+     "x": 760,
+     "y": 560,
+     "tail": "right",
+     "tone": "accent",
+     "at": 2.96
+    }
+   ]
+  },
+  {
+   "start": 237.9,
+   "end": 241.0,
+   "kind": "card",
+   "accent": "process",
+   "heading": [
+    "สอง Kaizen",
+    "งานดีขึ้น"
+   ],
+   "eyebrow": "2 KAIZEN",
+   "hero": "growth/hero_gear.png",
+   "note": "พลังงาน • กระบวนการ",
+   "transitionIn": "wipe",
+   "layers": []
+  },
+  {
+   "start": 241.0,
+   "end": 243.76,
+   "kind": "card",
+   "accent": "upskill",
+   "heading": [
+    "สอง Upskill",
+    "ตัวเราเก่งขึ้น"
+   ],
+   "eyebrow": "2 UPSKILL",
+   "hero": "growth/hero_book.png",
+   "note": "AI • ทักษะอื่น ๆ",
+   "layers": [],
+   "hero3d": "cap"
+  },
+  {
+   "start": 243.76,
+   "end": 248.28,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "exterior.jpg",
+   "heading": [
+    "มีพี่เลี้ยงสนับสนุน"
+   ],
+   "sub": "น้องเป็นเจ้าของการพัฒนา",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/worker_trophy.png",
+     "x": 300,
+     "y": 1100,
+     "w": 391,
+     "at": 0.1
+    },
+    {
+     "type": "img",
+     "src": "growth/lead_thumbs.png",
+     "x": 800,
+     "y": 1140,
+     "w": 426,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 248.28,
+   "end": 255.2,
+   "kind": "outro",
+   "accent": "lime",
+   "bg": "exterior.jpg",
+   "heading": [
+    "APAT",
+    "SMART GROWTH"
+   ],
+   "sub": "พัฒนางาน พัฒนาตนเอง เติบโตไปด้วยกัน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "growth/team.png",
+     "x": 540,
+     "y": 1135,
+     "w": 838,
+     "enter": "fade",
+     "idle": "bob"
+    }
+   ]
+  }
+ ]
+}

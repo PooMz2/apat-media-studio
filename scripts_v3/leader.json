@@ -1,0 +1,355 @@
+{
+ "id": "leader",
+ "title": "APAT Smart Leader บทบาทพี่ L6–L8",
+ "tagline": "พี่เก่ง น้องเก่ง องค์กรเก่ง",
+ "scenes": [
+  {
+   "n": 1,
+   "chapter": "ภารกิจของพี่",
+   "heading": "บทบาทที่เพิ่มขึ้น",
+   "sub": "ระดับสูงขึ้น บทบาทเพิ่มขึ้น",
+   "visual": "CNC line, then office. Ton works confidently at a CNC machine while Non watches; a quick cut shows Ton guiding Non and May at her desk.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "พี่ต้นครับ งานพี่ก็เสร็จไว แถมยังมาสอนผมอีก ไม่เหนื่อยบ้างเหรอครับ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "เหนื่อยสิ แต่พอประสบการณ์มากขึ้น หน้าที่เราก็มากกว่างานตัวเองนะ",
+     "mood": "laughs"
+    },
+    {
+     "who": "narrator",
+     "text": "ใช่เลยค่ะ พี่ ๆ ระดับ L6 ถึง L8 ไม่ได้แค่ทำงานตัวเองให้ดี",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "แต่ต้องยกระดับงาน พัฒนาตัวเอง และช่วยให้คนรอบตัวเติบโตไปด้วยค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "chapter": "ภารกิจของพี่",
+   "heading": "ภารกิจ 3 ด้าน",
+   "sub": "2 Kaizen 2 Upskill น้อง 1–3 คน",
+   "visual": "Full-screen card. A motion graphic builds three blocks in turn: 2 KAIZEN, 2 UPSKILL, 1–3 MENTEES, with Ton and Non beside it.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "โห แล้วพี่ ๆ ต้องทำอะไรบ้างครับเนี่ย",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "มีสามด้าน เริ่มจาก Kaizen 2 เรื่อง ยกระดับงาน แล้วก็ Upskill 2 เรื่อง ยกระดับตัวเอง",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "ด้านสุดท้ายสำคัญมาก คือเป็นพี่เลี้ยง ดูแลน้อง 1 ถึง 3 คนครับ",
+     "mood": "proud"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "chapter": "2 Kaizen",
+   "heading": "Kaizen พลังงาน",
+   "sub": "Energy & Resource Saving",
+   "visual": "CNC line, empty corner. Ton and Non look around: lights and a fan running in an empty area, a dripping tap, a hissing compressed-air leak, each circled in green.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "นนท์ ลองมองรอบ ๆ สิ เห็นอะไรเปิดทิ้งไว้บ้างไหม",
+     "mood": "curious"
+    },
+    {
+     "who": "non",
+     "text": "เอ๊ะ ไฟโซนว่างยังเปิด พัดลมก็หมุน ลมอัดก็รั่วฟู่ ๆ เลยครับ",
+     "mood": "surprised"
+    },
+    {
+     "who": "ton",
+     "text": "ตาไวนะ ก๊อกน้ำหยดก็ด้วย พวกนี้คือโอกาสปรับปรุงใกล้ตัวเลย",
+     "mood": "proud"
+    },
+    {
+     "who": "narrator",
+     "text": "นี่แหละค่ะ Kaizen เรื่องแรก ลดความสูญเปล่าด้านพลังงานและทรัพยากร",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "chapter": "2 Kaizen",
+   "heading": "จากประหยัดสู่ระบบ",
+   "sub": "หาสาเหตุ ความถี่ วิธีป้องกัน",
+   "visual": "CNC line. Non switches off an unneeded fan; Ton then shows a usage-time log and a 3-step graphic: cause, how often, prevention. Safety note card: only authorised equipment.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "งั้นผมเดินปิดให้หมดเลยครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "เดี๋ยวก่อนนนท์ ปิดได้เฉพาะอุปกรณ์ที่ได้รับอนุญาตนะ",
+     "mood": "serious"
+    },
+    {
+     "who": "ton",
+     "text": "และห้ามกระทบการผลิต ระบบระบายอากาศ หรือระบบความปลอดภัยเด็ดขาด",
+     "mood": "serious"
+    },
+    {
+     "who": "ton",
+     "text": "แล้วต้องสืบต่อ ว่าเกิดเพราะอะไร บ่อยแค่ไหน จะป้องกันยังไง",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "narrator",
+     "text": "ปิดไฟ ปิดน้ำ ปิดพัดลม ใครก็ทำได้ แต่พี่ ๆ ต่อยอดได้ ด้วยการวางวิธีป้องกัน",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "ให้ประหยัดได้ต่อเนื่อง โดยไม่กระทบงาน คุณภาพ และความปลอดภัยค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "chapter": "2 Kaizen",
+   "heading": "ปรับปรุงกระบวนการ",
+   "sub": "Process Improvement",
+   "visual": "Split screen in orange: CNC line with NG parts and a Set-up in progress, and office with May re-typing the same data. Fa holds a checklist: right problem, data, root cause, measurable result.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "มาต่อกันที่ Kaizen เรื่องที่สอง คือปรับปรุงกระบวนการทำงานค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "ฝั่งผลิตมีเพียบเลย ลดของเสีย ลดเวลา Set-up ลดเครื่องหยุด เพิ่มประสิทธิภาพ",
+     "mood": "excited"
+    },
+    {
+     "who": "may",
+     "text": "ฝั่ง Office ก็ไม่น้อยหน้านะคะ ลดขั้นตอน ลดกรอกข้อมูลซ้ำ ลดเวลาทำรายงาน",
+     "mood": "proud"
+    },
+    {
+     "who": "fa",
+     "text": "เดี๋ยวนะ สำคัญคือเลือกโจทย์ให้ใช่ มีข้อมูลรองรับ แก้ตรงสาเหตุ และวัดผลได้จริง",
+     "mood": "thoughtful"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "chapter": "2 Upskill",
+   "heading": "Upskill ใช้ AI",
+   "sub": "AI Application",
+   "visual": "Office, blue accent. May builds an NG Dashboard and a small Web App with an AI assistant on screen; Fa checks the numbers against the source data.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Upskill เรื่องแรก คือการใช้ AI ในงานของเราค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "may",
+     "text": "เมย์ใช้ AI ถามคำถาม แปลภาษา เขียนข้อความทุกวันเลย แบบนี้นับไหมคะ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "นับครับ แต่เป็นแค่จุดเริ่มต้นนะ",
+     "mood": "warm"
+    },
+    {
+     "who": "ton",
+     "text": "ระดับพี่ต้องใช้ AI วิเคราะห์ข้อมูล แก้ปัญหา สร้างเครื่องมือ และปรับวิธีทำงานด้วย",
+     "mood": "excited"
+    },
+    {
+     "who": "fa",
+     "text": "แต่อย่าลืมนะคะ เลือกใช้ให้เหมาะกับงาน และตรวจความถูกต้องก่อนใช้จริงเสมอ",
+     "mood": "serious"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "chapter": "2 Upskill",
+   "heading": "ทักษะเหนือ Basic",
+   "sub": "Advanced Skill",
+   "visual": "Training room, purple accent. Two before-and-after cards: reading a Drawing next to GD&T, and basic Excel next to Power Query. Ton and May point to the advanced side.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "แล้ว Upskill เรื่องที่สองล่ะครับ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "คือทักษะที่สูงขึ้นอีกขั้น อย่างจากอ่าน Drawing ไปสู่ GD&T",
+     "mood": "cheerful"
+    },
+    {
+     "who": "may",
+     "text": "ฝั่ง Office ก็เช่น จาก Excel พื้นฐาน ขยับไปเป็น Power Query ค่ะ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "ไม่ต้องยากที่สุดนะ ขอแค่ทำให้เราเก่งขึ้นจริง",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "พี่ ๆ ไม่ควรหยุดที่พื้นฐาน แต่ต่อยอดสู่การวิเคราะห์และแก้ปัญหาระดับสูงขึ้นค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "chapter": "2 Upskill",
+   "heading": "ช่องทางการเรียนรู้",
+   "sub": "เรียนรู้ ทดลอง ประยุกต์ใช้",
+   "visual": "Training room. Icons appear one by one: mentor, expert, manual, online course, hands-on practice at a workbench, ending on a 3-step graphic learn, try, apply.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "ต้องรอให้มีคนมาสอนก่อนไหมครับ",
+     "mood": "worried"
+    },
+    {
+     "who": "ton",
+     "text": "ไม่ต้องรอเลย เรียนจากพี่เลี้ยง ผู้เชี่ยวชาญ หรือค้นคว้าเองก็ได้",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "จากนั้นลองใช้กับงานจริง จนกลายเป็นความสามารถใหม่ของเราค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "chapter": "พี่เลี้ยง",
+   "heading": "บทบาทพี่เลี้ยง",
+   "sub": "Mentor ดูแลน้อง 1–3 คน",
+   "visual": "Gemba walk on the CNC line, gold accent. Ton walks Non through the area pointing out possible Kaizen topics, then hands him a learning list and a progress tracker.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "นนท์ ไปเดินหน้างานกัน หาหัวข้อ Kaizen ที่เหมาะกับนนท์สักเรื่อง",
+     "mood": "cheerful"
+    },
+    {
+     "who": "non",
+     "text": "ได้เลยครับ แล้ว Upskill ผมเริ่มจากอะไรดีครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "พี่จะแนะนำทักษะกับแหล่งเรียนรู้ให้ แล้วคอยติดตามผลนะ",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "พี่เลี้ยงจะช่วยหาหัวข้อ ให้คำปรึกษา ถ่ายทอดความรู้ และติดตามความก้าวหน้าของน้องค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "chapter": "พี่เลี้ยง",
+   "heading": "พี่ก็ยังเรียนรู้",
+   "sub": "Mentor & Learner",
+   "visual": "Meeting room. An L6 senior takes advice from his own mentor, then walks back to the line and passes the idea to Non. Card: MENTOR & LEARNER.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "เดี๋ยวนะครับ เป็นพี่เลี้ยง ต้องรู้ทุกเรื่องเลยไหม",
+     "mood": "worried"
+    },
+    {
+     "who": "ton",
+     "text": "ไม่เลย พี่ L6 บางคนเองก็อาจมีพี่เลี้ยงดูแลอีกทีด้วยซ้ำ",
+     "mood": "laughs"
+    },
+    {
+     "who": "narrator",
+     "text": "เพราะเราเป็นได้ทั้งผู้เรียนรู้ และผู้ถ่ายทอด ในเวลาเดียวกันค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "chapter": "พี่เลี้ยง",
+   "heading": "พี่ไม่ทำแทน",
+   "sub": "แต่ทำให้น้องทำได้",
+   "visual": "Workbench. Non pushes his Kaizen form toward Ton; Ton slides it back and asks a question; Non thinks, analyses and writes it himself.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "พี่ต้น ช่วยเขียน Kaizen ให้ผมเลยได้ไหมครับ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "อ๊ะ ๆ พี่ไม่ทำ Kaizen หรือ Upskill แทนนะ",
+     "mood": "warm"
+    },
+    {
+     "who": "ton",
+     "text": "ลองคิดดูก่อน นนท์ว่าความสูญเปล่าตรงนี้เกิดจากอะไร",
+     "mood": "curious"
+    },
+    {
+     "who": "narrator",
+     "text": "ความสำเร็จของพี่เลี้ยง คือได้เห็นน้องคิดเป็น วิเคราะห์เป็น และทำได้เองค่ะ",
+     "mood": "proud"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "chapter": "เติบโตด้วยกัน",
+   "heading": "เติบโตไปด้วยกัน",
+   "sub": "APAT Smart Leader",
+   "visual": "Factory exterior, then the whole team together: Ton, Non, May and Fa working side by side, closing on the APAT SMART LEADER title card with the 2 + 2 + 1–3 summary.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "สรุปคือ 2 Kaizen ยกระดับงาน 2 Upskill ยกระดับตัวเอง และการเป็นพี่เลี้ยงช่วยสร้างคน",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "จำไว้นะ พี่ไม่ต้องรู้ทุกเรื่อง แต่ต้องพร้อมเรียนรู้ และพร้อมส่งต่อ",
+     "mood": "proud"
+    },
+    {
+     "who": "narrator",
+     "text": "เมื่อพี่เก่งขึ้น น้องเก่งขึ้น องค์กรของเราก็เก่งขึ้นไปด้วยกันค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  }
+ ]
+}

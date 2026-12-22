@@ -1,0 +1,569 @@
+{
+ "id": "kaizen",
+ "title": "APAT Smart Kaizen: การทำ Kaizen ให้มีประสิทธิภาพ",
+ "tagline": "ทุกคนปรับปรุงได้ ทุกวัน",
+ "scenes": [
+  {
+   "n": 1,
+   "chapter": "ค้นหาปัญหา",
+   "heading": "ทำเพื่อครบเป้า?",
+   "sub": "เริ่มจากปัญหา ไม่ใช่จากไอเดีย",
+   "visual": "Production break area. Non stares at a blank Kaizen proposal form, imagining a complicated machine and an old sign being repainted; Ton walks up and points toward the line.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "ใบเสนอ Kaizen ยังว่างอยู่เลย เดือนนี้จะทำเรื่องอะไรดีล่ะ",
+     "mood": "worried"
+    },
+    {
+     "who": "non",
+     "text": "หรือต้องประดิษฐ์อะไรใหญ่ ๆ ไม่ก็เปลี่ยนสีป้ายให้ครบเป้า",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "ton",
+     "text": "ช้าก่อนนนท์ ยังไม่ต้องคิดว่าจะทำอะไร ลองถามก่อนว่างานเรามีปัญหาอะไร",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "Kaizen ไม่ได้ทำเพื่อให้ครบจำนวน แต่ทำเพื่อให้งานดีขึ้นจริงค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "chapter": "ค้นหาปัญหา",
+   "heading": "ปัญหาจริง",
+   "sub": "ปัญหาจริง = โอกาสปรับปรุง",
+   "visual": "CNC line. An operator walks back and forth for tools, another waits for material, QC sets aside an NG part; a light-bulb icon appears over Non.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "ดูนั่นสิ เดินหยิบเครื่องมือรอบที่สามแล้ว ตรงนั้นก็ยืนรอวัตถุดิบ",
+     "mood": "curious"
+    },
+    {
+     "who": "non",
+     "text": "โห จริงด้วยครับ ชิ้นงานที่ QC คัดออก ก็ต้องเอากลับมาแก้ซ้ำอีก",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Kaizen ไม่จำเป็นต้องใหญ่ ปัญหาจริงในงานประจำ คือโอกาสปรับปรุงค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "chapter": "ค้นหาปัญหา",
+   "heading": "Gemba",
+   "sub": "ไปดูจริง สังเกต สอบถาม บันทึก",
+   "visual": "CNC line. Ton and Non, holding a notebook, observe a machine from behind the safety line, follow the flow from material prep to hand-off, and Non asks an operator a question.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "อยากเจอปัญหาจริง ต้องไป Gemba คือไปดูหน้างานจริงด้วยตัวเอง",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "ยืนดูจากจุดปลอดภัยนะ ไล่ตั้งแต่เตรียมวัตถุดิบ ผลิต ตรวจ จนส่งต่อ",
+     "mood": "serious"
+    },
+    {
+     "who": "non",
+     "text": "แล้วขั้นตอนไหนมีปัญหาบ่อยที่สุดล่ะครับ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "ใจเย็น ยังตอบไม่ได้หรอก เห็นอะไร ได้ยินอะไร จดไว้ก่อน อย่าเพิ่งรีบคิดวิธีแก้นะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "chapter": "ค้นหาปัญหา",
+   "heading": "9 คำถามหาปัญหา",
+   "sub": "ถามกับงานของตัวเองทุกวัน",
+   "visual": "Full-screen motion graphic alternating factory and office shots; nine question icons (repeat, long time, walking, waiting, error, defect, waste, tiring or risky, many steps) circle Non.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "เดี๋ยวนะครับ แล้วผมจะรู้ได้ยังไงว่าอะไรนับเป็นปัญหา",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "ง่ายมาก ใช้ 9 คำถามนี้ ถามกับงานตัวเอง",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "งานไหนทำซ้ำ ใช้เวลานาน หรือต้องเดินบ่อย",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "มีงานที่ต้องรอ ผิดพลาด หรือเกิดของเสียไหม",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "แล้วงานไหนสิ้นเปลือง เหนื่อย เสี่ยง หรือมีขั้นตอนมากคะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "chapter": "ค้นหาปัญหา",
+   "heading": "DOWNTIME",
+   "sub": "ความสูญเปล่า 8 ประการ",
+   "visual": "Full-screen split card, Production on the left and Office on the right, revealing the eight DOWNTIME letters one pair at a time with a matching example from each side.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "ความสูญเปล่ามี 8 แบบ จำง่าย ๆ ด้วยคำว่า DOWNTIME",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "ได้แก่ ของเสีย การผลิตเกินความต้องการ การรอคอย และการไม่ใช้ศักยภาพของคน",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "ต่อด้วยการขนย้ายไม่จำเป็น ของคงค้างเกินไป การเคลื่อนไหวเกิน และขั้นตอนเกินจำเป็น",
+     "mood": "cheerful"
+    },
+    {
+     "who": "may",
+     "text": "ฝั่ง Office ก็มีนะคะ รออนุมัติ เอกสารค้าง แล้วก็กรอกซ้ำ เมย์เจอทุกวันเลย",
+     "mood": "laughs"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "chapter": "ค้นหาปัญหา",
+   "heading": "หัวข้อฝ่ายผลิต",
+   "sub": "ลด NG, Set-up, การเดิน, Rework",
+   "visual": "CNC line. Fa shows Non a repeated NG part, a slow model changeover is shown, then Ton with a measuring wheel; each problem turns into a topic tag on screen.",
+   "lines": [
+    {
+     "who": "fa",
+     "text": "งานเสียแบบเดิมเกิดซ้ำใช่ไหมคะ แบบนี้แปลว่าหาสาเหตุได้ค่ะ",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "non",
+     "text": "แล้วทำไมเปลี่ยนรุ่นผลิตถึงใช้เวลานานขนาดนี้ครับ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "คำถามดีมาก ลองวัดระยะทางเดินกับเวลาที่ต้องรอดูด้วยนะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "จากนั้นเปลี่ยนปัญหาให้เป็นหัวข้อที่วัดผลได้",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "เช่น ลด NG ลดเวลา Set-up ลดการเดินและรอ แล้วก็ลด Rework ค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "chapter": "ค้นหาปัญหา",
+   "heading": "ต้นทุน พลังงาน",
+   "sub": "ลดต้นทุน พลังงาน ความเสี่ยง",
+   "visual": "Work area. Excess consumables on a bench, an air leak at a fitting that Non notes and reports to Maintenance, lights and fans on in an empty zone, an operator bending and reaching often.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "วัสดุสิ้นเปลืองที่ใช้เกินจำเป็น นั่นก็คือต้นทุนที่เสียไปนะ",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "non",
+     "text": "พี่ต้น ตรงข้อต่อมีลมรั่วครับ ผมขันให้เลยดีไหม",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "หยุดก่อนนนท์ ลมรั่วคือพลังงานที่เสียเปล่าก็จริง",
+     "mood": "serious"
+    },
+    {
+     "who": "ton",
+     "text": "แต่ห้ามแก้เองถ้าไม่ได้รับอนุญาตนะ จดไว้แล้วแจ้ง Maintenance",
+     "mood": "serious"
+    },
+    {
+     "who": "ton",
+     "text": "ไฟพัดลมที่เปิดทิ้ง หรืองานที่ต้องก้มเอื้อมบ่อย ก็ควรปรับปรุง",
+     "mood": "thoughtful"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "chapter": "ค้นหาปัญหา",
+   "heading": "Office ก็ทำได้",
+   "sub": "ลดเวลารอ งานซ้ำ การแก้แผน",
+   "visual": "Planning office. May has many files open and phones for Stock, WIP and machine status, then reworks a finished plan; Ton helps her write the steps and log lost time on a sheet.",
+   "lines": [
+    {
+     "who": "may",
+     "text": "โอ๊ย เมย์ต้องรวม Stock, WIP และสถานะเครื่องจักรจากหลายที่ ไม่ครบก็โทรตาม",
+     "mood": "worried"
+    },
+    {
+     "who": "may",
+     "text": "พอแผนเสร็จ ข้อมูลดันไม่ตรง ต้องกลับมาแก้อีกแล้วค่ะ",
+     "mood": "worried"
+    },
+    {
+     "who": "ton",
+     "text": "นั่นแหละโจทย์เลย ลองเขียนขั้นตอน จดเวลาที่เสีย และสาเหตุที่ต้องแก้แผนนะ",
+     "mood": "excited"
+    },
+    {
+     "who": "narrator",
+     "text": "Office ก็ทำ Kaizen ได้ ทั้งลดเวลารอ งานซ้ำ และการแก้แผนค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "chapter": "เลือกหัวข้อ",
+   "heading": "ผลกระทบสูง",
+   "sub": "ดูที่ Data ไม่ใช่ขนาดโครงการ",
+   "visual": "Full-screen red and green split. Red: repainted sign with no fix, new equipment bought without fixing the cause, extra paperwork. Green: organised storage, Tool Life control, less rework across the process, with a data chart.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "เปลี่ยนสีป้ายก็ง่ายดีนะครับ ทำไมไม่ได้ผลล่ะ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "ก็เพราะมันไม่ได้แก้ปัญหาอะไรเลยไง",
+     "mood": "laughs"
+    },
+    {
+     "who": "ton",
+     "text": "แต่ถ้าจัดที่เก็บให้หาของเร็วขึ้น แม้เป็นเรื่องเล็กก็สร้างผลกระทบได้",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "fa",
+     "text": "ใช่ค่ะ ซื้ออุปกรณ์ใหม่โดยไม่แก้สาเหตุก็ไม่ช่วย ควบคุม Tool Life ถึงลด NG ได้",
+     "mood": "serious"
+    },
+    {
+     "who": "may",
+     "text": "แล้วอย่าแค่เพิ่มเอกสาร หรือโยนภาระให้คนอื่นนะคะ ต้องดีทั้งกระบวนการ",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "narrator",
+     "text": "เลือกโจทย์ที่ผลกระทบสูง มี Data และวัดผลได้ ไม่ได้ดูที่ขนาดโครงการค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "chapter": "เลือกหัวข้อ",
+   "heading": "5 คำถามก่อนเลือก",
+   "sub": "Impact & Effort Matrix",
+   "visual": "Meeting room board. Non and May pin their notes, then sort them onto an Impact & Effort Matrix; Safety and Quality warning icons flash at the end.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "ก่อนเลือก ถาม 5 ข้อ ปัญหาจริงไหม เกิดบ่อยหรือกระทบแค่ไหน",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "ton",
+     "text": "แก้แล้วได้อะไร วัดผลได้ไหม และที่สำคัญ ปลอดภัยไหม",
+     "mood": "serious"
+    },
+    {
+     "who": "ton",
+     "text": "จากนั้นทำเรื่องที่ประโยชน์สูงและทำได้ก่อน",
+     "mood": "cheerful"
+    },
+    {
+     "who": "non",
+     "text": "ได้แล้วครับ ผมเลือกลดของเสียที่ CNC",
+     "mood": "excited"
+    },
+    {
+     "who": "may",
+     "text": "เมย์ก็ได้แล้วค่ะ ลดเวลาวางแผนและแก้แผนซ้ำ",
+     "mood": "proud"
+    },
+    {
+     "who": "narrator",
+     "text": "แต่ปัญหาความปลอดภัยหรือคุณภาพรุนแรง ต้องควบคุมทันทีค่ะ",
+     "mood": "serious"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "chapter": "เก็บข้อมูลและวิเคราะห์",
+   "heading": "Before Data",
+   "sub": "เกิดอะไร ที่ไหน เท่าไร",
+   "visual": "Data recording point. Fa and Non build a check sheet; KPI icons for NG, time, distance and energy appear, then a two-week calendar fills by day and shift into a Baseline chart marked ข้อมูลสมมติ.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "พี่ฟ้าครับ เครื่องผมงานเสียเยอะมากเลย",
+     "mood": "worried"
+    },
+    {
+     "who": "fa",
+     "text": "เยอะแค่ไหนคะ ต้องบอกได้ว่าเสียอะไร ที่ไหน และเท่าไร",
+     "mood": "curious"
+    },
+    {
+     "who": "fa",
+     "text": "เช่น สมมติว่าขนาดเกิน Spec 5%",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "ton",
+     "text": "แล้วเลือก KPI ให้ตรงปัญหา เช่น NG เวลา ระยะทาง หรือพลังงาน",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "เก็บข้อมูลก่อนปรับปรุงอย่างน้อย 2 สัปดาห์ หรือรอบงานที่เป็นตัวแทนของปัญหาค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "chapter": "เก็บข้อมูลและวิเคราะห์",
+   "heading": "5 Why",
+   "sub": "ยืนยันรากปัญหาด้วยข้อมูล",
+   "visual": "QC room and analysis board. Fa holds an oversize part, Non suggests a new tool; a 5 Why chart builds step by step to the root cause, then Fa checks Tool Life history. Card: ถูกโจทย์, มี Data, ถึงรากปัญหา, แก้ตรงจุด, วัดผล, สร้างมาตรฐาน.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "ชิ้นงานขนาดเกิน Spec งั้นเปลี่ยน Tool ใหม่เลยดีไหมครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "เดี๋ยวนะ ก่อนแก้ต้องรู้สาเหตุ ถามทำไมต่อไปเรื่อย ๆ ด้วย 5 Why",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "narrator",
+     "text": "ตัวอย่างสมมติ ขนาดเกิน Spec เพราะ Tool สึก ที่สึกเพราะเปลี่ยนไม่ทัน",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "และเปลี่ยนไม่ทันเพราะไม่รู้จำนวนสะสม",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "narrator",
+     "text": "ที่ไม่รู้เพราะไม่มีวิธีติดตาม รากปัญหาคือขาดมาตรฐานควบคุม Tool Life",
+     "mood": "warm"
+    },
+    {
+     "who": "fa",
+     "text": "เช็กแล้วค่ะ ประวัติ Tool Life กับผลตรวจชิ้นงานยืนยันสาเหตุนี้จริง",
+     "mood": "proud"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "chapter": "ทดลองและวัดผล",
+   "heading": "เป้าหมายและทดลอง",
+   "sub": "Target & Approved Trial",
+   "visual": "Meeting board then a trial area. A target card shows NG 5% to not over 2% (ข้อมูลสมมติ); supervisors review and sign the trial plan; Non runs a controlled trial and logs results.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "ตั้งเป้าให้ชัด สมมติลด NG จาก 5% ให้เหลือไม่เกิน 2%",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "non",
+     "text": "ผมคิดออกแล้วครับ วิธีแก้คือติดตามจำนวนชิ้นสะสม และตั้งมาตรฐาน Tool Life",
+     "mood": "excited"
+    },
+    {
+     "who": "fa",
+     "text": "ดีค่ะ แต่ต้องประเมินคุณภาพ ความเสี่ยง และขออนุมัติก่อนทดลองนะคะ",
+     "mood": "serious"
+    },
+    {
+     "who": "narrator",
+     "text": "ทดลองในขอบเขตที่ควบคุมได้ พร้อมบันทึกผลค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "chapter": "ทดลองและวัดผล",
+   "heading": "กรณีศึกษา CNC",
+   "sub": "NG 5% → 1.5% ลดลง 70% สมมติ",
+   "visual": "CNC and QC room. NG parts beside a Before chart, a Tool Life counter on the machine, then a Before and After bar chart labelled ข้อมูลสมมติ; Ton congratulates Non and Fa.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "มาดูข้อมูลสมมติกัน ก่อนปรับปรุงมี NG 500 จาก 10,000 ชิ้น หรือ 5%",
+     "mood": "cheerful"
+    },
+    {
+     "who": "fa",
+     "text": "หลังทดลอง เก็บอีก 2 สัปดาห์ในเงื่อนไขเทียบเคียง NG เหลือ 150 ชิ้น หรือ 1.5% ค่ะ",
+     "mood": "proud"
+    },
+    {
+     "who": "ton",
+     "text": "โห ลดลง 70% ผ่านเป้า แถมมีหลักฐานยืนยัน เยี่ยมมากนนท์",
+     "mood": "excited"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "chapter": "ทดลองและวัดผล",
+   "heading": "กรณีศึกษา Office",
+   "sub": "180 → 60 นาที/วัน สมมติ",
+   "visual": "Planning office. Two-week calendar and May on the phone, a cause chart of stale data and unclear update times, the team approving a shared data sheet with owners and update times, then charts 180 to 60 minutes and 6 to 2 replans per week, labelled ข้อมูลสมมติ.",
+   "lines": [
+    {
+     "who": "may",
+     "text": "ตัวอย่างสมมติค่ะ ช่วง 2 สัปดาห์ เมย์ใช้เวลาทำและแก้แผนเฉลี่ยวันละ 180 นาที",
+     "mood": "worried"
+    },
+    {
+     "who": "ton",
+     "text": "ดูจากบันทึกการแก้แผน สาเหตุคือข้อมูลไม่เป็นปัจจุบัน และรอบอัปเดตไม่ชัด",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "may",
+     "text": "งั้นเมย์ตั้งเป้าไว้ ไม่เกินวันละ 90 นาที",
+     "mood": "cheerful"
+    },
+    {
+     "who": "may",
+     "text": "แล้วทดลองใช้ข้อมูลกลาง ที่มีผู้รับผิดชอบ และรอบอัปเดตที่ตกลงกันค่ะ",
+     "mood": "excited"
+    },
+    {
+     "who": "narrator",
+     "text": "หลังอนุมัติ เก็บผลอีก 2 สัปดาห์ เหลือวันละ 60 นาที ลดลง 66.7%",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "ส่วนแก้แผนจากข้อมูลผิด ลดจาก 6 เหลือ 2 ครั้งต่อสัปดาห์ แต่ยังแก้แผนที่จำเป็นค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "chapter": "มาตรฐานและขยายผล",
+   "heading": "สร้างมาตรฐาน",
+   "sub": "วัดผล มาตรฐาน ติดตาม ขยายผล",
+   "visual": "Training area. Before and After charts side by side, the CNC team updating the WI, May posting the shared data standard, Ton teaching the team and tracking KPI, then arrows to other departments.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "ก่อนฉลอง ตรวจก่อนว่าดีขึ้นจริง และไม่สร้างปัญหาใหม่นะ",
+     "mood": "serious"
+    },
+    {
+     "who": "non",
+     "text": "ทีม CNC ปรับ WI แล้วครับ ให้ทุกคนทำตามวิธีใหม่",
+     "mood": "proud"
+    },
+    {
+     "who": "may",
+     "text": "Planning ตั้งมาตรฐานข้อมูลกลาง ติดตามความถูกต้องของแผนและการส่งมอบค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "เยี่ยม แล้วสอนงาน ติดตาม KPI ต่อเนื่อง และขยายผลไปพื้นที่อื่นเมื่อเหมาะสม",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "chapter": "มาตรฐานและขยายผล",
+   "heading": "10 ขั้นตอน Kaizen",
+   "sub": "จำไว้ใช้กับงานของเรา",
+   "visual": "Full-screen card listing the 10 Kaizen steps, each lighting up in turn as the narrator reads it.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "สรุป 10 ขั้นตอน Kaizen ได้แก่ ค้นหาปัญหา คัดเลือกหัวข้อ กำหนดปัญหาและ KPI",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "เก็บข้อมูลก่อนปรับปรุง วิเคราะห์สาเหตุ แล้วตั้งเป้าหมายและวิธีแก้",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "จากนั้นทดลองโดยได้รับอนุมัติ วัดผล สร้างมาตรฐานและติดตาม แล้วขยายผลค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "chapter": "มาตรฐานและขยายผล",
+   "heading": "APAT SMART KAIZEN",
+   "sub": "ทุกคนปรับปรุงได้ ทุกวัน",
+   "visual": "Factory and office. Non walks the line confidently with his notebook, May reviews another office process, Ton and Fa watch proudly; cut to staff from many departments, ending on all four characters under the APAT SMART KAIZEN title.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "เดือนนี้ไม่ต้องนั่งคิดแล้วครับ ไปหาปัญหาจริงที่หน้างานกันเลย",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "เห็นไหมล่ะ Kaizen ที่ดี เริ่มจากมองเห็นว่างานเรามีอะไรควรทำให้ดีขึ้น",
+     "mood": "proud"
+    },
+    {
+     "who": "narrator",
+     "text": "APAT Smart Kaizen ทุกคนปรับปรุงได้ ทุกวันค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  }
+ ]
+}

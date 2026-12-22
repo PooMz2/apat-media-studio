@@ -1,0 +1,130 @@
+[
+ {
+  "id": "char_v3/non_surprise_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/non_surprise/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (both hands raised beside the shoulders with open palms), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/non_cheer_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/non_cheer/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (fist raised beside the head), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/non_hips_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/non_hips/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (both hands on the hips), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/non_wave_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/non_wave/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (open hand raised beside the head), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/ton_surprise_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/ton_surprise/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (both hands raised beside the shoulders with open palms), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/ton_cheer_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/ton_cheer/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (fist raised beside the head), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/ton_hips_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/ton_hips/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (both hands on the hips), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/ton_wave_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/ton_wave/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (open hand raised beside the head), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/fa_surprise_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/fa_surprise/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (both hands raised beside the shoulders with open palms), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/fa_cheer_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/fa_cheer/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (fist raised beside the head), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/fa_hips_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/fa_hips/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (both hands on the hips), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/fa_wave_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/fa_wave/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (open hand raised beside the head), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_surprise_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/may_surprise/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (both hands raised beside the shoulders with open palms), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the chest as a plain white rectangle. No cap, no hat. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_cheer_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/may_cheer/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (fist raised beside the head), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the chest as a plain white rectangle. No cap, no hat. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_hips_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/may_hips/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (both hands on the hips), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the chest as a plain white rectangle. No cap, no hat. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/may_wave_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/may_wave/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; both ears and both sides of the hair are visible exactly as in the reference; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose (open hand raised beside the head), same arms and hands, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the chest as a plain white rectangle. No cap, no hat. FULL body from head to shoes. No other change."
+ }
+]

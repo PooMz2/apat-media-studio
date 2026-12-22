@@ -1,0 +1,10 @@
+[
+ {
+  "id": "char_v3/fa_think_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/think_fa/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: the head faces the viewer STRAIGHT ON in a symmetric front view, exactly as in the reference; the cap brim points straight at the viewer and the cap sits level; both ears and both sides of the hair are equally visible; the head is NOT turned, NOT tilted, NOT in three-quarter view. Same pose, same hand on the chin, same folded arm, same clothes, same colours, same proportions, same size, same glasses in the same place, same mouth. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (a soft downward-curving eyelid line, no eyeball, no iris, no white showing), sitting where the eye was, inside the glasses lens. The eyebrows stay exactly where they are. The glasses frame stays complete and unchanged. Keep the label on the cap and on the chest as a plain white rectangle. FULL body from cap to shoes. No other change."
+ }
+]

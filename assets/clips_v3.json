@@ -1,0 +1,8 @@
+{
+ "_note": "Every v3 clip: id -> name used in file names (output/V3/APAT-<name>-Story-v3.mp4). Add a new clip here; the render, check, review and delivery tools read this list.",
+ "start": "Smart-Start",
+ "growth": "Smart-Growth",
+ "leader": "Smart-Leader",
+ "upskill": "Up-Skill",
+ "kaizen": "Smart-Kaizen"
+}

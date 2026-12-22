@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+# installed or generated, can be rebuilt
+node_modules/
+.venv/
+.remotion/
+.tmp*/
+__pycache__/
+# rendered video: kept on disk and on the office share, not in history
+output/
+video/out/
+three-demo/out/
+*.mp4
+*.mov
+*.webm

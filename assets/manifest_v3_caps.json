@@ -1,0 +1,26 @@
+[
+ {
+  "id": "char_v3/non_cap",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_base.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same face, same clothes, same colours, same proportions, same art style, nothing else changed. The ONLY change: add a blank pure white rectangular sewn-on fabric label to the cap, placed exactly on the CENTRE FRONT of the cap crown, centred on the cap's front centre line directly above the middle of the brim, in the direction the face is looking. The label is a wide rectangle about 4 times wider than tall, about one third of the cap's width, and it follows the cap's curve and perspective like a real embroidered patch sewn onto the fabric, with a thin stitched edge. The label is completely blank white: no letters, no logo, no marks. Keep the small blank white patch on the shirt chest as it is. No text anywhere (this overrides any earlier note about text)."
+ },
+ {
+  "id": "char_v3/ton_cap",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_base.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same face, same clothes, same colours, same proportions, same art style, nothing else changed. The ONLY change: add a blank pure white rectangular sewn-on fabric label to the cap, placed exactly on the CENTRE FRONT of the cap crown, centred on the cap's front centre line directly above the middle of the brim, in the direction the face is looking. The label is a wide rectangle about 4 times wider than tall, about one third of the cap's width, and it follows the cap's curve and perspective like a real embroidered patch sewn onto the fabric, with a thin stitched edge. The label is completely blank white: no letters, no logo, no marks. Keep the small blank white patch on the shirt chest as it is. No text anywhere (this overrides any earlier note about text)."
+ },
+ {
+  "id": "char_v3/fa_cap",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_base.png"
+  ],
+  "prompt": "Redraw the character in the reference picture EXACTLY as it is: same pose, same face, same clothes, same colours, same proportions, same art style, nothing else changed. The ONLY change: add a blank pure white rectangular sewn-on fabric label to the cap, placed exactly on the CENTRE FRONT of the cap crown, centred on the cap's front centre line directly above the middle of the brim, in the direction the face is looking. The label is a wide rectangle about 4 times wider than tall, about one third of the cap's width, and it follows the cap's curve and perspective like a real embroidered patch sewn onto the fabric, with a thin stitched edge. The label is completely blank white: no letters, no logo, no marks. Keep the small blank white patch on the shirt chest as it is. No text anywhere (this overrides any earlier note about text)."
+ }
+]

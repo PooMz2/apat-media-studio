@@ -1,0 +1,2355 @@
+{
+ "id": "upskill",
+ "project": "APAT   UP-SKILL",
+ "level": "พี่พัฒนาน้อง",
+ "audio": "upskill.wav",
+ "duration": 239.79,
+ "captions": [
+  {
+   "at": -0.05,
+   "text": "พี่ต้นเป็นหัวหน้างาน\nที่มีความรู้และประสบการณ์สูง"
+  },
+  {
+   "at": 3.89,
+   "text": "พี่ครับ ผมต้องวัดตรงไหนครับ?"
+  },
+  {
+   "at": 6.45,
+   "text": "ทำงานเป็น\nแต่ไม่รู้จะเริ่มสอนยังไง"
+  },
+  {
+   "at": 9.01,
+   "text": "อย่าเพิ่งทำสื่อ\nเริ่มจากความรู้ของพี่ก่อน"
+  },
+  {
+   "at": 12.81,
+   "text": "เพราะทำเป็น\nไม่ได้แปลว่าถ่ายทอดเป็น"
+  },
+  {
+   "at": 15.93,
+   "text": "ถ้ามีคนทำเป็นแค่คนเดียว"
+  },
+  {
+   "at": 17.67,
+   "text": "วันที่เขาไม่อยู่\nงานอาจหยุดชะงัก"
+  },
+  {
+   "at": 20.51,
+   "text": "แต่เมื่อถ่ายทอดความรู้\nทีมก็ทำงานแทนกันได้"
+  },
+  {
+   "at": 24.37,
+   "text": "เปลี่ยนความรู้ของบุคคล\nให้เป็นความสามารถขององค์กร"
+  },
+  {
+   "at": 29.93,
+   "text": "การพัฒนาน้อง\nทำได้ด้วย 7 ขั้นตอน"
+  },
+  {
+   "at": 33.41,
+   "text": "ตั้งแต่เลือกเรื่องที่จะสอน"
+  },
+  {
+   "at": 34.95,
+   "text": "จนถึงประเมินว่าน้องทำได้จริง"
+  },
+  {
+   "at": 39.87,
+   "text": "ขั้นแรก FIND\nจะสอนอะไร"
+  },
+  {
+   "at": 43.23,
+   "text": "เรามีความรู้เรื่องอะไรบ้าง"
+  },
+  {
+   "at": 44.73,
+   "text": "มีเทคนิคอะไรที่ถ่ายทอดได้"
+  },
+  {
+   "at": 47.49,
+   "text": "พี่ต้นเลือกเรื่องการใช้เวอร์เนียร์"
+  },
+  {
+   "at": 49.49,
+   "text": "ส่วนเมย์เลือก PivotTable"
+  },
+  {
+   "at": 51.75,
+   "text": "เริ่มจากเรื่องที่เราถนัด\nและนำไปใช้ได้จริง"
+  },
+  {
+   "at": 55.55,
+   "text": "ขั้นที่ 2 TARGET\nสอนเพื่ออะไร"
+  },
+  {
+   "at": 59.15,
+   "text": "เราจะสอนใคร\nและสอนเพื่ออะไร"
+  },
+  {
+   "at": 62.19,
+   "text": "สอนพนักงานฝ่ายผลิต\nให้วัดชิ้นงานได้ถูกตำแหน่ง"
+  },
+  {
+   "at": 65.51,
+   "text": "อ่านค่าได้ถูกต้อง\nและตัดสินผลตามมาตรฐาน"
+  },
+  {
+   "at": 68.61,
+   "text": "ต้องรู้ก่อนว่าหลังสอนแล้ว\nน้องต้องทำอะไรได้"
+  },
+  {
+   "at": 73.51,
+   "text": "ขั้นที่ 3 EXTRACT\nมีแหล่งข้อมูลอะไรบ้าง"
+  },
+  {
+   "at": 78.05,
+   "text": "ให้ AI คิดเนื้อหาเลยดีไหม?"
+  },
+  {
+   "at": 80.17,
+   "text": "เริ่มจากข้อมูลจริงของเราก่อน"
+  },
+  {
+   "at": 82.71,
+   "text": "รวบรวม WI, Drawing, Standard"
+  },
+  {
+   "at": 85.59,
+   "text": "คู่มือเครื่องมือ ภาพหน้างาน\nและตัวอย่างชิ้นงาน"
+  },
+  {
+   "at": 89.27,
+   "text": "เลือกเฉพาะข้อมูลที่ถูกต้อง\nเป็นปัจจุบันและได้รับอนุญาต"
+  },
+  {
+   "at": 93.59,
+   "text": "แล้วเพิ่มความรู้จากประสบการณ์"
+  },
+  {
+   "at": 95.81,
+   "text": "เช่น เทคนิค วิธีสังเกต\nและข้อผิดพลาดที่พบบ่อย"
+  },
+  {
+   "at": 99.6,
+   "text": ""
+  },
+  {
+   "at": 107.13,
+   "text": "ขั้นที่ 4 ORGANIZE"
+  },
+  {
+   "at": 109.45,
+   "text": "มีข้อมูลมาก\nไม่ได้แปลว่าพร้อมสอน"
+  },
+  {
+   "at": 112.97,
+   "text": "จัดเป็นกรอบชุดความรู้\nเรียงจากง่ายไปยาก"
+  },
+  {
+   "at": 116.41,
+   "text": "ความรู้พื้นฐาน ขั้นตอน เทคนิค"
+  },
+  {
+   "at": 121.25,
+   "text": "จุดควบคุมคุณภาพ ข้อผิดพลาด\nและข้อควรระวัง"
+  },
+  {
+   "at": 126.51,
+   "text": "กำหนดหัวข้อ เป้าหมาย\nแหล่งข้อมูล และขอบเขต"
+  },
+  {
+   "at": 131.41,
+   "text": "ก่อนนำไปสร้างสื่อ"
+  },
+  {
+   "at": 133.65,
+   "text": "ขั้นที่ 5 CREATE\nสร้างสื่อด้วย NotebookLM"
+  },
+  {
+   "at": 138.71,
+   "text": "เพิ่มแหล่งข้อมูลที่เตรียมไว้\nให้ AI ทำงานจากข้อมูลของเรา"
+  },
+  {
+   "at": 143.69,
+   "text": "ใช้ Prompt\nสั่งให้เรียบเรียงตามกรอบ"
+  },
+  {
+   "at": 145.99,
+   "text": "ใช้ภาษาง่าย\nและห้ามสร้างค่ามาตรฐานขึ้นเอง"
+  },
+  {
+   "at": 151.01,
+   "text": "เราเป็นผู้กำหนดเนื้อหา\nAI เป็นผู้ช่วยเรียบเรียง"
+  },
+  {
+   "at": 155.51,
+   "text": "ไม่ต้องสร้างทุกสื่อ\nเลือกให้เหมาะกับการสอน"
+  },
+  {
+   "at": 158.81,
+   "text": "เช่น สไลด์ คู่มือทบทวน\nและแบบทดสอบ"
+  },
+  {
+   "at": 163.61,
+   "text": "ก่อนนำไปสอน ต้องตรวจสอบ\nกับมาตรฐานและหน้างานจริง"
+  },
+  {
+   "at": 167.93,
+   "text": "AI อาจสร้างเนื้อหาหรือภาพผิด\nต้องแก้ไขก่อนนำไปใช้"
+  },
+  {
+   "at": 172.23,
+   "text": "AI ช่วยสร้าง\nแต่ผู้เชี่ยวชาญต้องรับรอง"
+  },
+  {
+   "at": 178.45,
+   "text": "ขั้นที่ 6 TRANSFER"
+  },
+  {
+   "at": 180.89,
+   "text": "สอนแบบ OJT หน้างาน"
+  },
+  {
+   "at": 183.05,
+   "text": "พี่อธิบาย พี่ทำให้ดู\nน้องลงมือทำ"
+  },
+  {
+   "at": 186.55,
+   "text": "พี่ให้คำแนะนำ\nแก้จุดที่ผิด"
+  },
+  {
+   "at": 189.51,
+   "text": "ให้น้องฝึกซ้ำ\nจนปฏิบัติได้ถูกต้อง"
+  },
+  {
+   "at": 194.49,
+   "text": "ขั้นสุดท้าย VERIFY\nน้องทำได้จริงหรือไม่"
+  },
+  {
+   "at": 198.39,
+   "text": "ประเมินตาม Checklist"
+  },
+  {
+   "at": 199.75,
+   "text": "ตำแหน่งการวัด การอ่านค่า\nและการตัดสินผล"
+  },
+  {
+   "at": 203.75,
+   "text": "ผ่าน!"
+  },
+  {
+   "at": 205.13,
+   "text": "จำไว้ว่า ผ่านการอบรม\nไม่ได้แปลว่าทำงานเป็น"
+  },
+  {
+   "at": 208.85,
+   "text": "ถ้ายังไม่ผ่าน ให้ฝึกเพิ่ม\nและประเมินซ้ำ"
+  },
+  {
+   "at": 212.27,
+   "text": "สรุป 7 Steps พี่พัฒนาน้อง"
+  },
+  {
+   "at": 215.03,
+   "text": "จะสอนอะไร และสอนเพื่ออะไร"
+  },
+  {
+   "at": 217.51,
+   "text": "รวบรวมข้อมูล\nและจัดกรอบชุดความรู้"
+  },
+  {
+   "at": 220.57,
+   "text": "สร้างสื่อและตรวจสอบ"
+  },
+  {
+   "at": 222.71,
+   "text": "ถ่ายทอด และประเมิน\nว่าน้องทำได้จริง"
+  },
+  {
+   "at": 226.65,
+   "text": "APAT UP-SKILL\nจากคนทำงานเก่ง สู่คนถ่ายทอดเก่ง"
+  },
+  {
+   "at": 231.89,
+   "text": "เก่งคนเดียว\nคือความสามารถของบุคคล"
+  },
+  {
+   "at": 234.83,
+   "text": "ถ่ายทอดได้\nคือความสามารถขององค์กร"
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 3.89,
+   "kind": "title",
+   "accent": "lime",
+   "bg": "exterior.jpg",
+   "heading": [
+    "APAT",
+    "UP-SKILL"
+   ],
+   "sub": "จากคนทำงานเก่ง สู่คนถ่ายทอดเก่ง",
+   "chapters": [
+    {
+     "label": "เตรียมความรู้",
+     "accent": "energy"
+    },
+    {
+     "label": "สร้างสื่อด้วย AI",
+     "accent": "upskill"
+    },
+    {
+     "label": "สอนและประเมิน",
+     "accent": "process"
+    }
+   ],
+   "layers": [
+    {
+     "type": "img",
+     "src": "char/worker_stand.png",
+     "x": 290,
+     "y": 1225,
+     "w": 240,
+     "at": 0.6,
+     "enter": "walkInLeft"
+    },
+    {
+     "type": "img",
+     "src": "char/lead_stand.png",
+     "x": 800,
+     "y": 1220,
+     "w": 250,
+     "at": 0.3,
+     "enter": "walkInRight"
+    },
+    {
+     "type": "bubble",
+     "text": "พี่ต้น หัวหน้างาน\nความรู้และประสบการณ์สูง",
+     "x": 640,
+     "y": 840,
+     "tail": "right",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "start": 3.89,
+   "end": 6.45,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "workbench.jpg",
+   "heading": [
+    "วัดตรงไหนดี?"
+   ],
+   "sub": "น้องนนท์เริ่มฝึกวัดชิ้นงาน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_caliper.png",
+     "x": 290,
+     "y": 1110,
+     "w": 390,
+     "enter": "fade"
+    },
+    {
+     "type": "img",
+     "src": "upskill/worker_caliper_confused.png",
+     "x": 800,
+     "y": 1110,
+     "w": 400,
+     "enter": "slideLeft"
+    },
+    {
+     "type": "bubble",
+     "text": "พี่ครับ\nผมต้องวัดตรงไหนครับ?",
+     "x": 690,
+     "y": 600,
+     "tail": "right",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 6.45,
+   "end": 9.01,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "office.jpg",
+   "heading": [
+    "ทำงานเป็น",
+    "แต่สอนไม่เป็น"
+   ],
+   "sub": "ไม่รู้จะเริ่มสอนจากตรงไหน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_think.png",
+     "x": 290,
+     "y": 1080,
+     "w": 370,
+     "idle": "bob"
+    },
+    {
+     "type": "img",
+     "src": "upskill/laptop_blank.png",
+     "x": 770,
+     "y": 1020,
+     "w": 420,
+     "at": 0.3
+    },
+    {
+     "type": "bubble",
+     "text": "?",
+     "x": 500,
+     "y": 660,
+     "tail": "left",
+     "tone": "accent",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "start": 9.01,
+   "end": 12.81,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "office.jpg",
+   "heading": [
+    "เริ่มจากความรู้",
+    "ของพี่ก่อน"
+   ],
+   "sub": "ยังไม่ต้องรีบทำสื่อ",
+   "transitionIn": "cut",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_think.png",
+     "x": 290,
+     "y": 1110,
+     "w": 400,
+     "enter": "none"
+    },
+    {
+     "type": "img",
+     "src": "upskill/fa_advise.png",
+     "x": 800,
+     "y": 1110,
+     "w": 400,
+     "enter": "walkInRight"
+    },
+    {
+     "type": "bubble",
+     "text": "อย่าเพิ่งทำสื่อ\nเริ่มจากความรู้ของพี่ก่อน",
+     "x": 660,
+     "y": 600,
+     "tail": "right",
+     "tone": "accent",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "start": 12.81,
+   "end": 15.93,
+   "kind": "card",
+   "accent": "lime",
+   "eyebrow": "APAT UP-SKILL",
+   "heading": [
+    "ทำเป็น",
+    "≠ ถ่ายทอดเป็น"
+   ],
+   "hero": "upskill/icon_book.png",
+   "hero3d": "mentor",
+   "note": "ทักษะการถ่ายทอด ฝึกได้"
+  },
+  {
+   "start": 15.93,
+   "end": 20.51,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "cnc_line.jpg",
+   "transitionIn": "wipe",
+   "heading": [
+    "ทำเป็นคนเดียว"
+   ],
+   "sub": "วันที่เขาไม่อยู่ งานอาจหยุดชะงัก",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/worker_wait.png",
+     "x": 290,
+     "y": 1070,
+     "w": 360,
+     "idle": "bob"
+    },
+    {
+     "type": "bubble",
+     "text": "?",
+     "x": 470,
+     "y": 650,
+     "tail": "left",
+     "tone": "accent",
+     "at": 0.8
+    },
+    {
+     "type": "sign",
+     "lines": [
+      "ผู้ชำนาญงาน",
+      "วันนี้ไม่อยู่"
+     ],
+     "x": 770,
+     "y": 880,
+     "rotate": 4,
+     "at": 1.8
+    }
+   ]
+  },
+  {
+   "start": 20.51,
+   "end": 24.37,
+   "kind": "card",
+   "accent": "energy",
+   "eyebrow": "WHY UP-SKILL",
+   "heading": [
+    "ถ่ายทอดความรู้",
+    "ทีมแทนกันได้"
+   ],
+   "note": "คนที่ทำงานนี้ได้",
+   "layers": [
+    {
+     "type": "bars",
+     "x": 540,
+     "y": 880,
+     "w": 680,
+     "h": 597,
+     "at": 0.3,
+     "bars": [
+      {
+       "label": "คนเดียว",
+       "value": "1 คน",
+       "ratio": 0.25,
+       "tone": "warm"
+      },
+      {
+       "label": "ถ่ายทอดแล้ว",
+       "value": "ทั้งทีม",
+       "ratio": 1,
+       "tone": "accent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 24.37,
+   "end": 29.93,
+   "kind": "card",
+   "accent": "energy",
+   "eyebrow": "WHY UP-SKILL",
+   "heading": [
+    "ความรู้ของบุคคล",
+    "สู่ความสามารถองค์กร"
+   ],
+   "hero": "upskill/icon_team.png",
+   "note": "เป้าหมายของ APAT UP-SKILL"
+  },
+  {
+   "start": 29.93,
+   "end": 33.41,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "transitionIn": "wipe",
+   "heading": [
+    "7 ขั้นตอน",
+    "พี่พัฒนาน้อง"
+   ],
+   "sub": "เส้นทางพัฒนาน้องให้ทำงานได้จริง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_present.png",
+     "x": 800,
+     "y": 1080,
+     "w": 360,
+     "enter": "walkInRight"
+    },
+    {
+     "type": "chips",
+     "x": 330,
+     "y": 890,
+     "direction": "column",
+     "items": [
+      {
+       "label": "1  FIND",
+       "showAt": 0.4
+      },
+      {
+       "label": "2  TARGET",
+       "showAt": 0.75
+      },
+      {
+       "label": "3  EXTRACT",
+       "showAt": 1.1
+      },
+      {
+       "label": "4  ORGANIZE",
+       "showAt": 1.45
+      },
+      {
+       "label": "5  CREATE",
+       "showAt": 1.8
+      },
+      {
+       "label": "6  TRANSFER",
+       "showAt": 2.15
+      },
+      {
+       "label": "7  VERIFY",
+       "showAt": 2.5
+      }
+     ],
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 33.41,
+   "end": 39.87,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "heading": [
+    "เลือกเรื่อง",
+    "จนถึงประเมินผล"
+   ],
+   "sub": "ตั้งแต่ต้นจนน้องทำได้จริง",
+   "transitionIn": "cut",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_present.png",
+     "x": 800,
+     "y": 1080,
+     "w": 360,
+     "enter": "none"
+    },
+    {
+     "type": "chips",
+     "x": 330,
+     "y": 890,
+     "direction": "column",
+     "items": [
+      {
+       "label": "1  FIND",
+       "showAt": -1
+      },
+      {
+       "label": "2  TARGET",
+       "showAt": -1
+      },
+      {
+       "label": "3  EXTRACT",
+       "showAt": -1
+      },
+      {
+       "label": "4  ORGANIZE",
+       "showAt": -1
+      },
+      {
+       "label": "5  CREATE",
+       "showAt": -1
+      },
+      {
+       "label": "6  TRANSFER",
+       "showAt": -1
+      },
+      {
+       "label": "7  VERIFY",
+       "showAt": -1
+      }
+     ],
+     "enter": "none"
+    },
+    {
+     "type": "check",
+     "x": 470,
+     "y": 1170,
+     "size": 90,
+     "at": 1.7
+    }
+   ]
+  },
+  {
+   "start": 39.87,
+   "end": 43.23,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "workbench.jpg",
+   "transitionIn": "wipe",
+   "heading": [
+    "STEP 1",
+    "FIND"
+   ],
+   "sub": "จะสอนอะไร?",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_think.png",
+     "x": 290,
+     "y": 1070,
+     "w": 370,
+     "idle": "bob"
+    },
+    {
+     "type": "bubble",
+     "text": "จะสอนเรื่องอะไรดี?",
+     "x": 640,
+     "y": 640,
+     "tail": "left",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "start": 43.23,
+   "end": 47.49,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "training_room.jpg",
+   "heading": [
+    "ความรู้ที่เรามี"
+   ],
+   "sub": "มีเทคนิคอะไรที่ถ่ายทอดได้?",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/drawing.png",
+     "x": 240,
+     "y": 880,
+     "w": 330,
+     "rotate": -6,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "upskill/caliper.png",
+     "x": 545,
+     "y": 860,
+     "w": 300,
+     "at": 0.9
+    },
+    {
+     "type": "img",
+     "src": "upskill/flange.png",
+     "x": 850,
+     "y": 900,
+     "w": 270,
+     "at": 1.6
+    },
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 1140,
+     "direction": "row",
+     "items": [
+      {
+       "label": "อ่าน Drawing",
+       "showAt": 0.5
+      },
+      {
+       "label": "เครื่องมือวัด",
+       "showAt": 1.2
+      },
+      {
+       "label": "Set-up CNC",
+       "showAt": 1.9
+      }
+     ],
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 47.49,
+   "end": 49.49,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "workbench.jpg",
+   "heading": [
+    "พี่ต้นเลือกเวอร์เนียร์"
+   ],
+   "sub": "ฝ่ายผลิต · การใช้เครื่องมือวัด",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_caliper.png",
+     "x": 290,
+     "y": 1080,
+     "w": 380
+    },
+    {
+     "type": "img",
+     "src": "upskill/flange.png",
+     "x": 790,
+     "y": 1080,
+     "w": 260,
+     "at": 0.3
+    },
+    {
+     "type": "bubble",
+     "text": "ผมจะเริ่มจาก\nการใช้เวอร์เนียร์",
+     "x": 660,
+     "y": 640,
+     "tail": "left",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 49.49,
+   "end": 51.75,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "office.jpg",
+   "heading": [
+    "เมย์เลือก PivotTable"
+   ],
+   "sub": "Office · สรุปรายงานด้วย Excel",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/may_laptop.png",
+     "x": 290,
+     "y": 1080,
+     "w": 370
+    },
+    {
+     "type": "bubble",
+     "text": "เมย์ขอสอน\nPivotTable ค่ะ",
+     "x": 660,
+     "y": 640,
+     "tail": "left",
+     "tone": "accent",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 51.75,
+   "end": 55.55,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "workbench.jpg",
+   "heading": [
+    "เรื่องที่ถนัด"
+   ],
+   "sub": "และนำไปใช้ได้จริง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/caliper.png",
+     "x": 300,
+     "y": 1140,
+     "w": 330,
+     "rotate": -12,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "upskill/lead_thumbs.png",
+     "x": 790,
+     "y": 1070,
+     "w": 370
+    },
+    {
+     "type": "check",
+     "x": 430,
+     "y": 960,
+     "size": 120,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "start": 55.55,
+   "end": 59.15,
+   "kind": "card",
+   "accent": "energy",
+   "eyebrow": "STEP 2",
+   "heading": [
+    "TARGET",
+    "สอนเพื่ออะไร?"
+   ],
+   "hero": "upskill/icon_target.png",
+   "note": "กำหนดผลลัพธ์ก่อนเตรียมเนื้อหา",
+   "transitionIn": "wipe"
+  },
+  {
+   "start": 59.15,
+   "end": 62.19,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "training_room.jpg",
+   "heading": [
+    "สอนใคร?"
+   ],
+   "sub": "และสอนเพื่ออะไร",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_clipboard.png",
+     "x": 290,
+     "y": 1110,
+     "w": 390
+    },
+    {
+     "type": "img",
+     "src": "upskill/fa_ask.png",
+     "x": 800,
+     "y": 1110,
+     "w": 380,
+     "enter": "slideLeft"
+    },
+    {
+     "type": "bubble",
+     "text": "เราจะสอนใคร\nและสอนเพื่ออะไร?",
+     "x": 680,
+     "y": 600,
+     "tail": "right",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 62.19,
+   "end": 68.61,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "workbench.jpg",
+   "heading": [
+    "เป้าหมายการสอน"
+   ],
+   "sub": "พนักงานฝ่ายผลิต · การใช้เวอร์เนียร์",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/worker_measure.png",
+     "x": 230,
+     "y": 1090,
+     "w": 340
+    },
+    {
+     "type": "checklist",
+     "title": "หลังสอน น้องต้อง",
+     "x": 700,
+     "y": 910,
+     "w": 580,
+     "items": [
+      {
+       "label": "วัดได้ถูกตำแหน่ง",
+       "showAt": 1.2,
+       "checkAt": 2.2
+      },
+      {
+       "label": "อ่านค่าได้ถูกต้อง",
+       "showAt": 3.3,
+       "checkAt": 4.0
+      },
+      {
+       "label": "ตัดสินผล OK / NG",
+       "showAt": 4.4,
+       "checkAt": 5.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 68.61,
+   "end": 73.51,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "training_room.jpg",
+   "heading": [
+    "รู้ผลลัพธ์ก่อนสอน"
+   ],
+   "sub": "หลังสอนแล้ว น้องต้องทำอะไรได้",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_point.png",
+     "x": 290,
+     "y": 1070,
+     "w": 370
+    },
+    {
+     "type": "sign",
+     "lines": [
+      "หลังสอนแล้ว น้องต้อง",
+      "วัด · อ่านค่า",
+      "ตัดสินผล"
+     ],
+     "x": 760,
+     "y": 880,
+     "rotate": 3,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "start": 73.51,
+   "end": 78.05,
+   "kind": "card",
+   "accent": "energy",
+   "eyebrow": "STEP 3",
+   "heading": [
+    "EXTRACT",
+    "มีข้อมูลอะไรบ้าง?"
+   ],
+   "note": "เริ่มจากข้อมูลที่ถูกต้อง",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/wi_binder.png",
+     "x": 390,
+     "y": 870,
+     "w": 300,
+     "rotate": -5,
+     "at": 0.4
+    },
+    {
+     "type": "img",
+     "src": "upskill/drawing.png",
+     "x": 680,
+     "y": 900,
+     "w": 340,
+     "rotate": 6,
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "start": 78.05,
+   "end": 82.71,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "office.jpg",
+   "heading": [
+    "ให้ AI คิดเลยดีไหม?"
+   ],
+   "sub": "เริ่มจากข้อมูลจริงของเราก่อน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_tablet.png",
+     "x": 290,
+     "y": 1110,
+     "w": 390
+    },
+    {
+     "type": "img",
+     "src": "upskill/fa_documents.png",
+     "x": 800,
+     "y": 1110,
+     "w": 400,
+     "at": 1.6,
+     "enter": "walkInRight"
+    },
+    {
+     "type": "bubble",
+     "text": "ให้ AI คิดเนื้อหา\nเลยดีไหม?",
+     "x": 400,
+     "y": 600,
+     "tail": "left",
+     "at": 0.2,
+     "until": 2.0
+    },
+    {
+     "type": "bubble",
+     "text": "เริ่มจากข้อมูลจริง\nของเราก่อน",
+     "x": 690,
+     "y": 600,
+     "tail": "right",
+     "tone": "accent",
+     "at": 2.1
+    }
+   ]
+  },
+  {
+   "start": 82.71,
+   "end": 89.27,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "workbench.jpg",
+   "heading": [
+    "รวบรวมแหล่งข้อมูล"
+   ],
+   "sub": "เอกสารและข้อมูลหน้างาน",
+   "layers": [
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 600,
+     "direction": "row",
+     "items": [
+      {
+       "label": "WI",
+       "showAt": 0.2
+      },
+      {
+       "label": "Drawing",
+       "showAt": 0.9
+      },
+      {
+       "label": "Standard",
+       "showAt": 1.6
+      }
+     ]
+    },
+    {
+     "type": "img",
+     "src": "upskill/wi_binder.png",
+     "x": 200,
+     "y": 900,
+     "w": 230,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "upskill/drawing.png",
+     "x": 470,
+     "y": 880,
+     "w": 300,
+     "rotate": -4,
+     "at": 0.9
+    },
+    {
+     "type": "img",
+     "src": "upskill/caliper.png",
+     "x": 790,
+     "y": 870,
+     "w": 280,
+     "at": 2.9
+    },
+    {
+     "type": "img",
+     "src": "upskill/flange.png",
+     "x": 640,
+     "y": 1100,
+     "w": 200,
+     "at": 4.6
+    },
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 1230,
+     "direction": "row",
+     "items": [
+      {
+       "label": "คู่มือเครื่องมือ",
+       "showAt": 2.9
+      },
+      {
+       "label": "ภาพหน้างาน",
+       "showAt": 3.9
+      },
+      {
+       "label": "ตัวอย่างชิ้นงาน",
+       "showAt": 4.9
+      }
+     ],
+     "at": 2.7
+    }
+   ]
+  },
+  {
+   "start": 89.27,
+   "end": 93.59,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "office.jpg",
+   "heading": [
+    "เลือกข้อมูลที่ใช่"
+   ],
+   "sub": "ถูกต้อง · เป็นปัจจุบัน · ได้รับอนุญาต",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/may_check_doc.png",
+     "x": 230,
+     "y": 1090,
+     "w": 340
+    },
+    {
+     "type": "checklist",
+     "title": "ข้อมูลที่ใช้ได้",
+     "x": 700,
+     "y": 910,
+     "w": 580,
+     "items": [
+      {
+       "label": "ถูกต้อง",
+       "showAt": 0.3,
+       "checkAt": 1.0
+      },
+      {
+       "label": "เป็นปัจจุบัน",
+       "showAt": 1.6,
+       "checkAt": 2.2
+      },
+      {
+       "label": "ได้รับอนุญาต",
+       "showAt": 2.4,
+       "checkAt": 3.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 93.59,
+   "end": 95.81,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "qc_room.jpg",
+   "heading": [
+    "เพิ่มประสบการณ์"
+   ],
+   "sub": "ความรู้ที่ไม่มีในเอกสาร",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_caliper.png",
+     "x": 290,
+     "y": 1080,
+     "w": 380
+    },
+    {
+     "type": "img",
+     "src": "upskill/notebook.png",
+     "x": 780,
+     "y": 1040,
+     "w": 360,
+     "rotate": 4,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 95.81,
+   "end": 99.6,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "qc_room.jpg",
+   "heading": [
+    "บันทึกเทคนิคของพี่"
+   ],
+   "sub": "เทคนิค · วิธีสังเกต · ข้อผิดพลาด",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_clipboard.png",
+     "x": 220,
+     "y": 1090,
+     "w": 340
+    },
+    {
+     "type": "checklist",
+     "title": "จากประสบการณ์",
+     "x": 700,
+     "y": 880,
+     "w": 580,
+     "items": [
+      {
+       "label": "เทคนิคการวัด",
+       "showAt": 0.1,
+       "checkAt": 0.9
+      },
+      {
+       "label": "วิธีสังเกต",
+       "showAt": 0.9,
+       "checkAt": 1.7
+      },
+      {
+       "label": "ข้อผิดพลาดที่พบบ่อย",
+       "showAt": 2.1,
+       "checkAt": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 99.6,
+   "end": 107.13,
+   "kind": "card",
+   "accent": "energy",
+   "eyebrow": "STEP 3",
+   "heading": [
+    "ความรู้ในเอกสาร",
+    "+ ประสบการณ์"
+   ],
+   "hero": "upskill/icon_book.png",
+   "note": "นำทั้งสองส่วนมาใช้สอนร่วมกัน"
+  },
+  {
+   "start": 107.13,
+   "end": 109.45,
+   "kind": "card",
+   "accent": "energy",
+   "eyebrow": "STEP 4",
+   "heading": [
+    "ORGANIZE",
+    "จัดกรอบความรู้"
+   ],
+   "note": "กำหนดขอบเขตและลำดับ",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/framework_board.png",
+     "x": 540,
+     "y": 880,
+     "w": 600,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "start": 109.45,
+   "end": 112.97,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "ข้อมูลเยอะ"
+   ],
+   "sub": "ไม่ได้แปลว่าพร้อมสอน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_think.png",
+     "x": 280,
+     "y": 1080,
+     "w": 360
+    },
+    {
+     "type": "img",
+     "src": "upskill/doc_pile.png",
+     "x": 770,
+     "y": 1000,
+     "w": 380,
+     "at": 0.2
+    },
+    {
+     "type": "bubble",
+     "text": "?",
+     "x": 470,
+     "y": 660,
+     "tail": "left",
+     "tone": "accent",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "start": 112.97,
+   "end": 116.41,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "จัดกรอบชุดความรู้"
+   ],
+   "sub": "เรียงจากง่ายไปยาก",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_clipboard.png",
+     "x": 250,
+     "y": 1090,
+     "w": 350
+    },
+    {
+     "type": "img",
+     "src": "upskill/framework_board.png",
+     "x": 730,
+     "y": 920,
+     "w": 500,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "start": 116.41,
+   "end": 121.25,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "เรียงจากง่ายไปยาก"
+   ],
+   "sub": "พื้นฐาน → ขั้นตอน → เทคนิค",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_clipboard.png",
+     "x": 180,
+     "y": 1120,
+     "w": 330
+    },
+    {
+     "type": "checklist",
+     "title": "กรอบชุดความรู้",
+     "x": 610,
+     "y": 890,
+     "w": 620,
+     "items": [
+      {
+       "label": "ความรู้พื้นฐาน",
+       "showAt": 0.1
+      },
+      {
+       "label": "ขั้นตอน",
+       "showAt": 2.3
+      },
+      {
+       "label": "เทคนิค",
+       "showAt": 3.7
+      },
+      {
+       "label": "จุดควบคุมคุณภาพ",
+       "showAt": 99
+      },
+      {
+       "label": "ข้อผิดพลาด",
+       "showAt": 99
+      },
+      {
+       "label": "ข้อควรระวัง",
+       "showAt": 99
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 121.25,
+   "end": 126.51,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "จุดสำคัญที่ต้องรู้"
+   ],
+   "sub": "คุณภาพ · ข้อผิดพลาด · ข้อควรระวัง",
+   "transitionIn": "cut",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_clipboard.png",
+     "x": 180,
+     "y": 1120,
+     "w": 330,
+     "enter": "none"
+    },
+    {
+     "type": "checklist",
+     "title": "กรอบชุดความรู้",
+     "x": 610,
+     "y": 890,
+     "w": 620,
+     "items": [
+      {
+       "label": "ความรู้พื้นฐาน",
+       "showAt": -1,
+       "checkAt": 0.3
+      },
+      {
+       "label": "ขั้นตอน",
+       "showAt": -1,
+       "checkAt": 0.6
+      },
+      {
+       "label": "เทคนิค",
+       "showAt": -1,
+       "checkAt": 0.9
+      },
+      {
+       "label": "จุดควบคุมคุณภาพ",
+       "showAt": 0.05,
+       "checkAt": 1.3
+      },
+      {
+       "label": "ข้อผิดพลาด",
+       "showAt": 1.75,
+       "checkAt": 2.3
+      },
+      {
+       "label": "ข้อควรระวัง",
+       "showAt": 3.3,
+       "checkAt": 3.9
+      }
+     ],
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 126.51,
+   "end": 133.65,
+   "kind": "scene",
+   "accent": "energy",
+   "bg": "meeting_room.jpg",
+   "heading": [
+    "กรอบพร้อมสอน"
+   ],
+   "sub": "หัวข้อ · เป้าหมาย · แหล่งข้อมูล · ขอบเขต",
+   "layers": [
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 590,
+     "direction": "row",
+     "items": [
+      {
+       "label": "หัวข้อ",
+       "showAt": 0.1
+      },
+      {
+       "label": "เป้าหมาย",
+       "showAt": 1.6
+      },
+      {
+       "label": "แหล่งข้อมูล",
+       "showAt": 2.7
+      },
+      {
+       "label": "ขอบเขต",
+       "showAt": 3.7
+      }
+     ]
+    },
+    {
+     "type": "img",
+     "src": "upskill/lead_clipboard.png",
+     "x": 290,
+     "y": 1110,
+     "w": 380
+    },
+    {
+     "type": "img",
+     "src": "upskill/fa_ok.png",
+     "x": 800,
+     "y": 1110,
+     "w": 370,
+     "at": 0.6
+    },
+    {
+     "type": "callout",
+     "title": "กรอบพร้อม แล้วจึงสร้างสื่อ",
+     "text": "ฝ่ายผลิต · เวอร์เนียร์     Office · PivotTable",
+     "at": 4.9
+    }
+   ]
+  },
+  {
+   "start": 133.65,
+   "end": 138.71,
+   "kind": "card",
+   "accent": "upskill",
+   "eyebrow": "STEP 5",
+   "heading": [
+    "CREATE",
+    "สร้างสื่อด้วย AI"
+   ],
+   "hero": "upskill/icon_ai.png",
+   "note": "NotebookLM",
+   "transitionIn": "wipe"
+  },
+  {
+   "start": 138.71,
+   "end": 143.69,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "office.jpg",
+   "heading": [
+    "เพิ่มแหล่งข้อมูล"
+   ],
+   "sub": "ให้ AI ทำงานจากข้อมูลของเรา",
+   "layers": [
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 590,
+     "direction": "row",
+     "items": [
+      {
+       "label": "WI",
+       "showAt": 0.4
+      },
+      {
+       "label": "Drawing",
+       "showAt": 0.9
+      },
+      {
+       "label": "คู่มือ",
+       "showAt": 1.4
+      },
+      {
+       "label": "กรอบความรู้",
+       "showAt": 1.9
+      }
+     ]
+    },
+    {
+     "type": "img",
+     "src": "upskill/monitor_ai.png",
+     "x": 760,
+     "y": 930,
+     "w": 440,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "upskill/lead_sit_laptop.png",
+     "x": 300,
+     "y": 1090,
+     "w": 560
+    }
+   ]
+  },
+  {
+   "start": 143.69,
+   "end": 151.01,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "office.jpg",
+   "heading": [
+    "สั่งงานด้วย Prompt"
+   ],
+   "sub": "บอก AI ว่าต้องเรียบเรียงอย่างไร",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_tablet.png",
+     "x": 220,
+     "y": 1090,
+     "w": 340
+    },
+    {
+     "type": "checklist",
+     "title": "PROMPT",
+     "x": 700,
+     "y": 900,
+     "w": 580,
+     "items": [
+      {
+       "label": "เรียบเรียงตามกรอบ",
+       "showAt": 0.8,
+       "checkAt": 1.6
+      },
+      {
+       "label": "ใช้ภาษาง่าย",
+       "showAt": 2.3,
+       "checkAt": 2.9
+      },
+      {
+       "label": "ห้ามสร้างค่ามาตรฐาน",
+       "showAt": 3.7,
+       "checkAt": 4.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 151.01,
+   "end": 155.51,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "office.jpg",
+   "heading": [
+    "เรากำหนดเนื้อหา"
+   ],
+   "sub": "AI เป็นผู้ช่วยเรียบเรียง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_point.png",
+     "x": 280,
+     "y": 1070,
+     "w": 370
+    },
+    {
+     "type": "img",
+     "src": "upskill/monitor_ai.png",
+     "x": 770,
+     "y": 960,
+     "w": 440,
+     "at": 0.3
+    },
+    {
+     "type": "ring",
+     "x": 770,
+     "y": 900,
+     "r": 200,
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "start": 155.51,
+   "end": 158.81,
+   "kind": "card",
+   "accent": "upskill",
+   "eyebrow": "STEP 5",
+   "heading": [
+    "ไม่ต้องสร้างทุกสื่อ",
+    "เลือกให้เหมาะ"
+   ],
+   "note": "เลือกสื่อให้เหมาะกับการสอน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/mindmap.png",
+     "x": 540,
+     "y": 820,
+     "w": 420,
+     "at": 0.3
+    },
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 1150,
+     "direction": "row",
+     "items": [
+      {
+       "label": "Slide Deck",
+       "showAt": 0.8
+      },
+      {
+       "label": "Infographic",
+       "showAt": 1.4
+      },
+      {
+       "label": "Mind Map",
+       "showAt": 2.0
+      }
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "start": 158.81,
+   "end": 163.61,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "heading": [
+    "ชุดสื่อที่เลือก"
+   ],
+   "sub": "สไลด์ · คู่มือทบทวน · แบบทดสอบ",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/slide_screen.png",
+     "x": 300,
+     "y": 870,
+     "w": 440,
+     "at": 0.1
+    },
+    {
+     "type": "img",
+     "src": "upskill/notebook.png",
+     "x": 560,
+     "y": 1160,
+     "w": 300,
+     "at": 2.0
+    },
+    {
+     "type": "img",
+     "src": "upskill/quiz_sheet.png",
+     "x": 820,
+     "y": 960,
+     "w": 300,
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "start": 163.61,
+   "end": 167.93,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "qc_room.jpg",
+   "transitionIn": "wipe",
+   "heading": [
+    "ตรวจก่อนสอน"
+   ],
+   "sub": "เทียบกับมาตรฐานและหน้างานจริง",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/wi_binder.png",
+     "x": 280,
+     "y": 960,
+     "w": 300,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "upskill/slide_screen.png",
+     "x": 740,
+     "y": 900,
+     "w": 420,
+     "at": 0.6
+    },
+    {
+     "type": "img",
+     "src": "upskill/magnifier.png",
+     "x": 760,
+     "y": 1010,
+     "w": 260,
+     "at": 1.4,
+     "idle": "float"
+    }
+   ]
+  },
+  {
+   "start": 167.93,
+   "end": 172.23,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "qc_room.jpg",
+   "heading": [
+    "AI ก็ผิดได้"
+   ],
+   "sub": "ต้องแก้ไขก่อนนำไปใช้",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/slide_screen.png",
+     "x": 340,
+     "y": 900,
+     "w": 460
+    },
+    {
+     "type": "ring",
+     "x": 300,
+     "y": 850,
+     "r": 120,
+     "at": 0.6
+    },
+    {
+     "type": "img",
+     "src": "upskill/fa_ask.png",
+     "x": 820,
+     "y": 1100,
+     "w": 370,
+     "enter": "walkInRight"
+    },
+    {
+     "type": "bubble",
+     "text": "ภาพนี้ยังไม่ถูก\nต้องแก้ก่อนนะ",
+     "x": 700,
+     "y": 600,
+     "tail": "right",
+     "at": 2.2
+    }
+   ]
+  },
+  {
+   "start": 172.23,
+   "end": 178.45,
+   "kind": "card",
+   "accent": "upskill",
+   "eyebrow": "REVIEW",
+   "heading": [
+    "AI ช่วยสร้าง",
+    "ผู้เชี่ยวชาญรับรอง"
+   ],
+   "hero": "upskill/icon_shield.png",
+   "note": "ตรวจสอบก่อนนำไปสอนทุกครั้ง"
+  },
+  {
+   "start": 178.45,
+   "end": 183.05,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "training_room.jpg",
+   "transitionIn": "wipe",
+   "heading": [
+    "STEP 6",
+    "TRANSFER"
+   ],
+   "sub": "สอนแบบ OJT หน้างาน",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/slide_screen.png",
+     "x": 320,
+     "y": 860,
+     "w": 440,
+     "at": 0.2
+    },
+    {
+     "type": "img",
+     "src": "upskill/lead_present.png",
+     "x": 790,
+     "y": 1080,
+     "w": 370,
+     "enter": "walkInRight"
+    }
+   ]
+  },
+  {
+   "start": 183.05,
+   "end": 189.51,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "workbench.jpg",
+   "heading": [
+    "สาธิตและฝึกปฏิบัติ"
+   ],
+   "sub": "พี่ทำให้ดู แล้วให้น้องลงมือทำ",
+   "layers": [
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 590,
+     "direction": "row",
+     "items": [
+      {
+       "label": "อธิบาย",
+       "showAt": 0.05
+      },
+      {
+       "label": "ทำให้ดู",
+       "showAt": 1.2
+      },
+      {
+       "label": "ลงมือทำ",
+       "showAt": 2.6
+      },
+      {
+       "label": "แนะนำ",
+       "showAt": 3.5
+      }
+     ]
+    },
+    {
+     "type": "img",
+     "src": "upskill/lead_caliper.png",
+     "x": 290,
+     "y": 1110,
+     "w": 390
+    },
+    {
+     "type": "img",
+     "src": "upskill/worker_caliper_confused.png",
+     "x": 800,
+     "y": 1110,
+     "w": 390,
+     "at": 2.5,
+     "enter": "slideLeft"
+    }
+   ]
+  },
+  {
+   "start": 189.51,
+   "end": 194.49,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "workbench.jpg",
+   "heading": [
+    "ฝึกซ้ำจนถูกต้อง"
+   ],
+   "sub": "ทักษะเกิดจากการลงมือทำ",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/worker_measure.png",
+     "x": 290,
+     "y": 1110,
+     "w": 390
+    },
+    {
+     "type": "img",
+     "src": "upskill/lead_thumbs.png",
+     "x": 800,
+     "y": 1110,
+     "w": 380
+    },
+    {
+     "type": "check",
+     "x": 520,
+     "y": 760,
+     "size": 120,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "start": 194.49,
+   "end": 198.39,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "qc_room.jpg",
+   "transitionIn": "wipe",
+   "heading": [
+    "STEP 7",
+    "VERIFY"
+   ],
+   "sub": "น้องทำได้จริงหรือไม่?",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/worker_measure.png",
+     "x": 290,
+     "y": 1080,
+     "w": 370
+    },
+    {
+     "type": "img",
+     "src": "upskill/quiz_sheet.png",
+     "x": 790,
+     "y": 960,
+     "w": 320,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "start": 198.39,
+   "end": 205.13,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "qc_room.jpg",
+   "heading": [
+    "ประเมินหน้างาน"
+   ],
+   "sub": "ตำแหน่งวัด · อ่านค่า · ตัดสินผล",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/fa_ok.png",
+     "x": 200,
+     "y": 1110,
+     "w": 330
+    },
+    {
+     "type": "checklist",
+     "title": "CHECKLIST",
+     "x": 680,
+     "y": 900,
+     "w": 600,
+     "items": [
+      {
+       "label": "ตำแหน่งการวัด",
+       "showAt": 0.2,
+       "checkAt": 1.4
+      },
+      {
+       "label": "การอ่านค่า",
+       "showAt": 0.4,
+       "checkAt": 2.8
+      },
+      {
+       "label": "ตัดสินผล OK / NG",
+       "showAt": 0.6,
+       "checkAt": 3.5
+      }
+     ]
+    },
+    {
+     "type": "bubble",
+     "text": "ผ่าน!",
+     "x": 330,
+     "y": 640,
+     "tail": "left",
+     "tone": "accent",
+     "at": 5.3
+    }
+   ]
+  },
+  {
+   "start": 205.13,
+   "end": 208.85,
+   "kind": "card",
+   "accent": "process",
+   "eyebrow": "VERIFY",
+   "heading": [
+    "ผ่านการอบรม",
+    "≠ ทำงานเป็น"
+   ],
+   "hero": "upskill/icon_target.png",
+   "hero3d": "clipboard",
+   "note": "ต้องพิสูจน์จากการปฏิบัติจริง"
+  },
+  {
+   "start": 208.85,
+   "end": 212.27,
+   "kind": "scene",
+   "accent": "process",
+   "bg": "workbench.jpg",
+   "heading": [
+    "ยังไม่ผ่าน?"
+   ],
+   "sub": "ฝึกเพิ่ม แล้วประเมินซ้ำ",
+   "layers": [
+    {
+     "type": "chips",
+     "x": 540,
+     "y": 590,
+     "direction": "row",
+     "items": [
+      {
+       "label": "ฝึกเพิ่ม",
+       "showAt": 0.1
+      },
+      {
+       "label": "ประเมินซ้ำ",
+       "showAt": 1.7
+      },
+      {
+       "label": "ผ่าน",
+       "showAt": 2.8
+      }
+     ]
+    },
+    {
+     "type": "img",
+     "src": "upskill/worker_measure.png",
+     "x": 290,
+     "y": 1110,
+     "w": 390
+    },
+    {
+     "type": "img",
+     "src": "upskill/fa_advise.png",
+     "x": 800,
+     "y": 1110,
+     "w": 390
+    }
+   ]
+  },
+  {
+   "start": 212.27,
+   "end": 215.03,
+   "kind": "card",
+   "accent": "upskill",
+   "eyebrow": "SUMMARY",
+   "heading": [
+    "สรุป 7 Steps",
+    "พี่พัฒนาน้อง"
+   ],
+   "note": "FIND → VERIFY",
+   "transitionIn": "wipe",
+   "layers": [
+    {
+     "type": "steps",
+     "x": 540,
+     "y": 845,
+     "w": 708,
+     "h": 591,
+     "count": 7,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "start": 215.03,
+   "end": 220.57,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "heading": [
+    "เตรียมความรู้"
+   ],
+   "sub": "สอนอะไร · เพื่ออะไร · จัดกรอบความรู้",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_point.png",
+     "x": 150,
+     "y": 1120,
+     "w": 290,
+     "z": 0
+    },
+    {
+     "type": "checklist",
+     "title": "7 STEPS",
+     "x": 640,
+     "y": 900,
+     "w": 680,
+     "items": [
+      {
+       "label": "สอนอะไร · เพื่ออะไร",
+       "showAt": 0.1,
+       "checkAt": 1.4
+      },
+      {
+       "label": "รวบรวม · จัดกรอบ",
+       "showAt": 2.4,
+       "checkAt": 3.6
+      },
+      {
+       "label": "สร้างสื่อ · ตรวจสอบ",
+       "showAt": 99
+      },
+      {
+       "label": "ถ่ายทอด · ประเมิน",
+       "showAt": 99
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 220.57,
+   "end": 226.65,
+   "kind": "scene",
+   "accent": "upskill",
+   "bg": "training_room.jpg",
+   "heading": [
+    "สร้าง สอน ประเมิน"
+   ],
+   "sub": "จนน้องทำงานได้จริง",
+   "transitionIn": "cut",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/lead_point.png",
+     "x": 150,
+     "y": 1120,
+     "w": 290,
+     "z": 0,
+     "enter": "none"
+    },
+    {
+     "type": "checklist",
+     "title": "7 STEPS",
+     "x": 640,
+     "y": 900,
+     "w": 680,
+     "items": [
+      {
+       "label": "สอนอะไร · เพื่ออะไร",
+       "showAt": -1,
+       "checkAt": -1
+      },
+      {
+       "label": "รวบรวม · จัดกรอบ",
+       "showAt": -1,
+       "checkAt": -1
+      },
+      {
+       "label": "สร้างสื่อ · ตรวจสอบ",
+       "showAt": 0.05,
+       "checkAt": 1.0
+      },
+      {
+       "label": "ถ่ายทอด · ประเมิน",
+       "showAt": 2.1,
+       "checkAt": 3.4
+      }
+     ],
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 226.65,
+   "end": 231.89,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "exterior.jpg",
+   "transitionIn": "wipe",
+   "heading": [
+    "จากคนทำงานเก่ง",
+    "สู่คนถ่ายทอดเก่ง"
+   ],
+   "sub": "APAT UP-SKILL",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/worker_happy.png",
+     "x": 290,
+     "y": 1110,
+     "w": 390
+    },
+    {
+     "type": "img",
+     "src": "upskill/lead_thumbs.png",
+     "x": 800,
+     "y": 1110,
+     "w": 390
+    }
+   ]
+  },
+  {
+   "start": 231.89,
+   "end": 234.83,
+   "kind": "scene",
+   "accent": "lime",
+   "bg": "training_room.jpg",
+   "heading": [
+    "เก่งคนเดียว"
+   ],
+   "sub": "คือความสามารถของบุคคล",
+   "layers": [
+    {
+     "type": "img",
+     "src": "upskill/may_laptop.png",
+     "x": 290,
+     "y": 1100,
+     "w": 360
+    },
+    {
+     "type": "img",
+     "src": "upskill/fa_ok.png",
+     "x": 800,
+     "y": 1110,
+     "w": 370
+    }
+   ]
+  },
+  {
+   "start": 234.83,
+   "end": 239.79,
+   "kind": "outro",
+   "accent": "lime",
+   "bg": "exterior.jpg",
+   "heading": [
+    "APAT",
+    "UP-SKILL"
+   ],
+   "sub": "ถ่ายทอดได้ คือความสามารถขององค์กร",
+   "layers": [
+    {
+     "type": "img",
+     "src": "char/worker_stand.png",
+     "x": 290,
+     "y": 1225,
+     "w": 240,
+     "enter": "fade",
+     "idle": "bob"
+    },
+    {
+     "type": "img",
+     "src": "char/lead_stand.png",
+     "x": 800,
+     "y": 1220,
+     "w": 250,
+     "enter": "fade",
+     "idle": "bob"
+    }
+   ]
+  }
+ ]
+}

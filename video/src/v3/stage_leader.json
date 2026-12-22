@@ -1,0 +1,305 @@
+{
+ "skins": {
+  "non": "non-L6",
+  "ton": "ton-L7"
+ },
+ "scenes": {
+  "1": {
+   "bg": "cnc_line",
+   "props": [
+    {
+     "src": "growth/hero_gear.png",
+     "x": 200,
+     "y": 560,
+     "w": 190,
+     "at": 17.58,
+     "label": "ยกระดับงาน"
+    },
+    {
+     "src": "growth/hero_book.png",
+     "x": 540,
+     "y": 560,
+     "w": 190,
+     "at": 19.64,
+     "label": "พัฒนาตัวเอง"
+    },
+    {
+     "src": "growth/hero_team.png",
+     "x": 880,
+     "y": 560,
+     "w": 190,
+     "at": 21.7,
+     "label": "คนรอบตัวเติบโต"
+    }
+   ]
+  },
+  "2": {
+   "bg": "office",
+   "props": [
+    {
+     "src": "growth/hero_gear.png",
+     "x": 200,
+     "y": 560,
+     "w": 190,
+     "at": 5.16,
+     "label": "2 Kaizen"
+    },
+    {
+     "src": "growth/hero_book.png",
+     "x": 540,
+     "y": 560,
+     "w": 190,
+     "at": 8.36,
+     "label": "2 Upskill"
+    },
+    {
+     "src": "growth/hero_team.png",
+     "x": 880,
+     "y": 560,
+     "w": 190,
+     "at": 11.55,
+     "label": "น้อง 1–3 คน"
+    }
+   ]
+  },
+  "3": {
+   "bg": "cnc_line",
+   "props": [
+    {
+     "src": "leader/lamp.png",
+     "x": 200,
+     "y": 560,
+     "w": 190,
+     "at": 5.55,
+     "label": "ไฟโซนว่าง"
+    },
+    {
+     "src": "kaizen/air_leak.png",
+     "x": 540,
+     "y": 560,
+     "w": 190,
+     "at": 7.9,
+     "label": "ลมอัดรั่ว"
+    },
+    {
+     "src": "leader/tap.png",
+     "x": 880,
+     "y": 560,
+     "w": 190,
+     "at": 10.24,
+     "label": "ก๊อกน้ำหยด"
+    }
+   ]
+  },
+  "4": {
+   "bg": "cnc_line",
+   "props": [
+    {
+     "src": "kaizen/icon_question.png",
+     "x": 200,
+     "y": 560,
+     "w": 190,
+     "at": 12.35,
+     "label": "เกิดเพราะอะไร"
+    },
+    {
+     "src": "leader/clock.png",
+     "x": 540,
+     "y": 560,
+     "w": 190,
+     "at": 14.04,
+     "label": "บ่อยแค่ไหน"
+    },
+    {
+     "src": "kaizen/icon_shield.png",
+     "x": 880,
+     "y": 560,
+     "w": 190,
+     "at": 15.74,
+     "label": "ป้องกันยังไง"
+    }
+   ]
+  },
+  "5": {
+   "bg": "qc_room",
+   "props": [
+    {
+     "src": "kaizen/ng_part.png",
+     "x": 200,
+     "y": 590,
+     "w": 200,
+     "at": 7.35,
+     "label": "ลดของเสีย"
+    },
+    {
+     "src": "leader/stopwatch.png",
+     "x": 540,
+     "y": 590,
+     "w": 200,
+     "at": 8.95,
+     "label": "ลดเวลา Set-up"
+    },
+    {
+     "src": "leader/paper_stack.png",
+     "x": 880,
+     "y": 590,
+     "w": 200,
+     "at": 14.61,
+     "label": "กรอกข้อมูลซ้ำ"
+    }
+   ]
+  },
+  "6": {
+   "bg": "office",
+   "props": [
+    {
+     "src": "leader/tablet_ai.png",
+     "x": 200,
+     "y": 590,
+     "w": 200,
+     "at": 5.86,
+     "label": "จุดเริ่มต้น"
+    },
+    {
+     "src": "leader/laptop_dash.png",
+     "x": 540,
+     "y": 590,
+     "w": 200,
+     "at": 15.07,
+     "label": "วิเคราะห์ข้อมูล"
+    },
+    {
+     "src": "upskill/magnifier.png",
+     "x": 880,
+     "y": 590,
+     "w": 200,
+     "at": 21.75,
+     "label": "ตรวจความถูกต้อง"
+    }
+   ]
+  },
+  "7": {
+   "bg": "meeting_room",
+   "props": [
+    {
+     "src": "leader/drawing_basic.png",
+     "x": 200,
+     "y": 590,
+     "w": 200,
+     "at": 4.53,
+     "label": "Drawing"
+    },
+    {
+     "src": "leader/drawing_gdt.png",
+     "x": 540,
+     "y": 590,
+     "w": 200,
+     "at": 6.6,
+     "label": "GD&T"
+    },
+    {
+     "src": "leader/sheet_query.png",
+     "x": 880,
+     "y": 590,
+     "w": 200,
+     "at": 11.0,
+     "label": "Power Query"
+    }
+   ]
+  },
+  "8": {
+   "bg": "workbench",
+   "points": [
+    "พี่เลี้ยง",
+    "ผู้เชี่ยวชาญ",
+    "ค้นคว้าเอง",
+    "ทดลองใช้"
+   ]
+  },
+  "9": {
+   "bg": "cnc_line",
+   "props": [
+    {
+     "src": "leader/magnifier.png",
+     "x": 200,
+     "y": 560,
+     "w": 190,
+     "at": 3.09,
+     "label": "หัวข้อ Kaizen"
+    },
+    {
+     "src": "leader/books.png",
+     "x": 540,
+     "y": 560,
+     "w": 190,
+     "at": 10.3,
+     "label": "แหล่งเรียนรู้"
+    },
+    {
+     "src": "leader/chart_up.png",
+     "x": 880,
+     "y": 560,
+     "w": 190,
+     "at": 12.02,
+     "label": "ติดตามผล"
+    }
+   ]
+  },
+  "10": {
+   "bg": "meeting_room",
+   "props": [
+    {
+     "src": "growth/hero_book.png",
+     "x": 330,
+     "y": 560,
+     "w": 200,
+     "at": 11.6,
+     "label": "ผู้เรียนรู้"
+    },
+    {
+     "src": "upskill/slide_screen.png",
+     "x": 750,
+     "y": 560,
+     "w": 200,
+     "at": 13.31,
+     "label": "ผู้ถ่ายทอด"
+    }
+   ]
+  },
+  "11": {
+   "bg": "workbench",
+   "props": [
+    {
+     "src": "kaizen/form.png",
+     "x": 540,
+     "y": 1120,
+     "w": 210,
+     "at": 1.92,
+     "label": "Kaizen"
+    },
+    {
+     "src": "kaizen/icon_question.png",
+     "x": 540,
+     "y": 560,
+     "w": 190,
+     "at": 8.27,
+     "label": "เกิดจากอะไร"
+    }
+   ]
+  },
+  "12": {
+   "bg": "exterior_logo",
+   "cast": [
+    "non",
+    "may",
+    "fa",
+    "ton"
+   ],
+   "points": [
+    "2 Kaizen",
+    "2 Upskill",
+    "พี่เลี้ยง"
+   ]
+  }
+ }
+}

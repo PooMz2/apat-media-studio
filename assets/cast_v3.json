@@ -1,0 +1,12 @@
+{
+ "_note": "Level and cap colour of each character in each clip. Cap colours follow company notice 028/2566. May works in the office and wears no cap.",
+ "levels": {"L1":"yellow","L2":"blue","L3":"green","L4":"sky","L5":"grey","L6":"grey","L7":"gold","L8+":"white"},
+ "default": {"non": 1, "ton": 6, "fa": 4, "may": 4},
+ "clips": {
+  "start":   {"non": 1, "ton": 6, "fa": 4, "may": 4},
+  "growth":  {"non": 3, "ton": 6, "fa": 4, "may": 4},
+  "leader":  {"non": 6, "ton": 7, "fa": 4, "may": 4},
+  "upskill": {"non": 1, "ton": 6, "fa": 4, "may": 4},
+  "kaizen":  {"non": 1, "ton": 6, "fa": 4, "may": 4}
+ }
+}

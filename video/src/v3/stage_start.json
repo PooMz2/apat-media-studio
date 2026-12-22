@@ -1,0 +1,230 @@
+{
+ "skins": {},
+ "scenes": {
+  "1": {
+   "bg": "workbench",
+   "props": [
+    {
+     "src": "growth/fan.png",
+     "x": 540,
+     "y": 1120,
+     "w": 230,
+     "at": 0.6,
+     "label": "พัดลม"
+    },
+    {
+     "src": "growth/hero_leaf.png",
+     "x": 860,
+     "y": 560,
+     "w": 180,
+     "at": 9.14,
+     "label": "Kaizen พลังงาน"
+    }
+   ]
+  },
+  "2": {
+   "bg": "exterior_logo",
+   "card": true,
+   "points": [
+    "ระดับ L1 ถึง L2",
+    "งานตามหน้าที่",
+    "Kaizen พลังงาน",
+    "ลดความสูญเปล่า"
+   ],
+   "props": [
+    {
+     "src": "growth/hero_leaf.png",
+     "x": 540,
+     "y": 1240,
+     "w": 380,
+     "at": 9.79
+    }
+   ]
+  },
+  "3": {
+   "bg": "cnc_line",
+   "points": [
+    "ไฟ",
+    "พัดลม",
+    "น้ำ",
+    "ลมอัดรั่ว"
+   ],
+   "props": [
+    {
+     "src": "kaizen/air_leak.png",
+     "x": 540,
+     "y": 1120,
+     "w": 230,
+     "at": 13.69
+    }
+   ]
+  },
+  "4": {
+   "bg": "workbench",
+   "props": [
+    {
+     "src": "kaizen/air_leak.png",
+     "x": 220,
+     "y": 560,
+     "w": 180,
+     "at": 1.7,
+     "label": "ลมรั่ว"
+    },
+    {
+     "src": "growth/hero_team.png",
+     "x": 540,
+     "y": 560,
+     "w": 180,
+     "at": 6.08,
+     "label": "หัวหน้างาน"
+    },
+    {
+     "src": "kaizen/icon_shield.png",
+     "x": 860,
+     "y": 560,
+     "w": 180,
+     "at": 11.8,
+     "label": "ความปลอดภัย"
+    }
+   ]
+  },
+  "5": {
+   "bg": "workbench",
+   "points": [
+    "ปิดพัดลม",
+    "เกิดซ้ำ",
+    "ลดลง",
+    "บันทึก",
+    "เสนอ",
+    "ปรับปรุง"
+   ],
+   "props": [
+    {
+     "src": "kaizen/notebook.png",
+     "x": 540,
+     "y": 1000,
+     "w": 220,
+     "at": 15.43
+    },
+    {
+     "src": "leader/chart_up.png",
+     "x": 540,
+     "y": 1250,
+     "w": 220,
+     "at": 23.39,
+     "label": "ก่อนและหลัง"
+    }
+   ]
+  },
+  "6": {
+   "bg": "cnc_line",
+   "card": true,
+   "points": [
+    "ไม่จำกัดจำนวนเรื่อง",
+    "ปรับได้อย่างต่อเนื่อง"
+   ],
+   "props": [
+    {
+     "src": "leader/hero_bolt.png",
+     "x": 320,
+     "y": 1200,
+     "w": 280,
+     "at": 21.05,
+     "label": "ลดการใช้พลังงาน"
+    },
+    {
+     "src": "kaizen/icon_network.png",
+     "x": 760,
+     "y": 1200,
+     "w": 280,
+     "at": 23.08,
+     "label": "รักษาสิ่งแวดล้อม"
+    }
+   ]
+  },
+  "7": {
+   "bg": "cnc_line",
+   "points": [
+    "ลดการเดิน",
+    "ลดเวลาค้นหา",
+    "ลดขั้นตอน",
+    "ลดข้อผิดพลาด"
+   ],
+   "props": [
+    {
+     "src": "growth/hero_gear.png",
+     "x": 540,
+     "y": 1000,
+     "w": 200,
+     "at": 8.78
+    },
+    {
+     "src": "kaizen/icon_bulb.png",
+     "x": 540,
+     "y": 1240,
+     "w": 200,
+     "at": 30.62,
+     "label": "เสนอแนวคิด"
+    }
+   ]
+  },
+  "8": {
+   "bg": "training_room",
+   "props": [
+    {
+     "src": "upskill/caliper.png",
+     "x": 300,
+     "y": 570,
+     "w": 200,
+     "at": 13.98,
+     "label": "เครื่องมือวัด"
+    },
+    {
+     "src": "upskill/drawing.png",
+     "x": 780,
+     "y": 570,
+     "w": 200,
+     "at": 15.46,
+     "label": "การอ่านแบบ"
+    },
+    {
+     "src": "upskill/wi_binder.png",
+     "x": 540,
+     "y": 1080,
+     "w": 220,
+     "at": 19.92,
+     "label": "คู่มือ"
+    }
+   ]
+  },
+  "9": {
+   "bg": "exterior_logo",
+   "props": [
+    {
+     "src": "growth/hero_leaf.png",
+     "x": 220,
+     "y": 480,
+     "w": 170,
+     "at": 1.91,
+     "label": "Energy"
+    },
+    {
+     "src": "growth/hero_gear.png",
+     "x": 540,
+     "y": 480,
+     "w": 170,
+     "at": 2.52,
+     "label": "Process"
+    },
+    {
+     "src": "upskill/icon_book.png",
+     "x": 860,
+     "y": 480,
+     "w": 170,
+     "at": 14.47,
+     "label": "Upskill"
+    }
+   ]
+  }
+ }
+}

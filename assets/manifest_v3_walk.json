@@ -1,0 +1,10 @@
+[
+ {
+  "id": "char_v3/non_walk_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_base.png"
+  ],
+  "prompt": "A complete WALK CYCLE of this character in 8 frames, arranged in 2 rows of 4 equal cells, read left to right, top row then bottom row. Three-quarter side view, the character walks toward the RIGHT. Frames: 1 right foot contact (right leg forward, left leg back, left arm forward), 2 down (weight on right leg, knee bent, body lowest), 3 passing (left leg passes under the body), 4 up (push off, body highest), 5 left foot contact (left leg forward, right arm forward), 6 down, 7 passing, 8 up. Arms swing opposite to the legs, natural relaxed walk, slight body bob. Every frame shows the FULL body from cap to shoes, same size in every cell, centred in its cell, feet resting on the same invisible baseline, generous green space between frames so they never touch. The character wears the same yellow cap, light blue short-sleeve shirt with navy collar, dark trousers and black shoes in every frame."
+ }
+]

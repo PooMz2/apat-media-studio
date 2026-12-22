@@ -1,0 +1,110 @@
+[
+ {
+  "id": "char_v3/ton_surprise_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_surprise_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character lifting BOTH hands beside the shoulders in surprise, palms open toward the viewer: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/ton_cheer_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_cheer_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the fist on the LEFT side of the picture beside the head in a happy cheer: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/ton_hips_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_hips_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character putting BOTH hands on the hips in a confident stance: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/ton_wave_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_wave_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the open hand on the LEFT side of the picture beside the head to wave hello: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_surprise_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_surprise_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character lifting BOTH hands beside the shoulders in surprise, palms open toward the viewer: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_cheer_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_cheer_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the fist on the LEFT side of the picture beside the head in a happy cheer: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_hips_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_hips_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character putting BOTH hands on the hips in a confident stance: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/fa_wave_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_wave_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the open hand on the LEFT side of the picture beside the head to wave hello: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters) in every frame."
+ },
+ {
+  "id": "char_v3/may_surprise_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_surprise_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character lifting BOTH hands beside the shoulders in surprise, palms open toward the viewer: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ },
+ {
+  "id": "char_v3/may_cheer_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_cheer_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the fist on the LEFT side of the picture beside the head in a happy cheer: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ },
+ {
+  "id": "char_v3/may_hips_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_hips_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character putting BOTH hands on the hips in a confident stance: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ },
+ {
+  "id": "char_v3/may_wave_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_wave_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 5-frame animation of a different character raising the open hand on the LEFT side of the picture beside the head to wave hello: copy its LAYOUT, its arm, hand and finger positions frame by frame, its mouth shapes frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 5 equal cells, read left to right. The character stands facing the viewer in the same place in every frame; only the moving arms, hands and mouth change. IMPORTANT: the head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, both ears and both sides of the hair equally visible; the head is NOT turned, NOT tilted and does not move. The eyebrows stay relaxed and in the SAME position in every frame, never raised; the eyes stay the same size and look at the viewer. The whole of both arms and hands stay fully visible and attached, never cropped, and no hand goes higher than the top of the head. The small white chest patch stays fully visible, never covered by a hand or arm. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ }
+]

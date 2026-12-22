@@ -1,0 +1,353 @@
+[
+ {
+  "id": "growth/worker_point",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing slightly right, one arm raised pointing up and to the right with the index finger, excited open-mouth smile."
+ },
+ {
+  "id": "growth/worker_think",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing slightly right, one hand on the chin, other arm folded under it, curious thinking expression, eyes looking up and right."
+ },
+ {
+  "id": "growth/worker_clipboard",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing slightly right, holding a clipboard with blank paper in one arm and writing on it with a pen, focused small smile."
+ },
+ {
+  "id": "growth/worker_thumbs",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing slightly right, giving a big thumbs up toward the viewer with one hand, confident smile."
+ },
+ {
+  "id": "growth/worker_trophy",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing the viewer, proudly holding up a small golden trophy with both hands at chest height, very proud beaming smile."
+ },
+ {
+  "id": "growth/worker_tablet",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing slightly right, holding a tablet computer in both hands and looking at its glowing screen, interested smile."
+ },
+ {
+  "id": "growth/worker_caliper",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing slightly right, holding a silver vernier caliper up in one hand measuring a small round metal flange part held in the other hand, concentrating."
+ },
+ {
+  "id": "growth/worker_book",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing slightly right, holding an open blue manual book in both hands and reading it, interested expression."
+ },
+ {
+  "id": "growth/worker_stop",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Standing, body facing slightly right, one hand raised palm forward in a polite 'stop, wait' gesture, serious but friendly expression."
+ },
+ {
+  "id": "growth/worker_close_note",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Close-up from the head down to the waist only (no legs). Body facing slightly right, holding a clipboard with blank paper at chest height and writing with a pen, focused expression."
+ },
+ {
+  "id": "growth/worker_close_idea",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Close-up from the head down to the waist only (no legs). Body facing slightly right, index finger raised beside the face as if he just had an idea, bright surprised smile."
+ },
+ {
+  "id": "growth/worker_wave",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes). Full body. Walking forward toward the viewer, waving one hand cheerfully, happy smile."
+ },
+ {
+  "id": "growth/may_laptop",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May from the references (no hard hat, dark brown hair in a low ponytail with a side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with a blank ID card, dark navy trousers, dark flat shoes). Full body. Standing, body facing slightly left, holding an open laptop on one forearm and typing on it with the other hand, looking at the screen with a small smile."
+ },
+ {
+  "id": "growth/may_think",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May from the references (no hard hat, dark brown hair in a low ponytail with a side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with a blank ID card, dark navy trousers, dark flat shoes). Full body. Standing, body facing slightly left, holding a few blank paper documents in one hand, the other hand on the chin, thoughtful expression."
+ },
+ {
+  "id": "growth/may_point",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May from the references (no hard hat, dark brown hair in a low ponytail with a side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with a blank ID card, dark navy trousers, dark flat shoes). Full body. Standing, body facing slightly left, one arm raised pointing up and to the left with the index finger, cheerful open-mouth smile."
+ },
+ {
+  "id": "growth/may_close_laptop",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May from the references (no hard hat, dark brown hair in a low ponytail with a side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with a blank ID card, dark navy trousers, dark flat shoes). Close-up from the head down to the waist only (no legs). Body facing slightly left, holding an open laptop with the screen facing away from the viewer, looking at it, focused smile."
+ },
+ {
+  "id": "growth/lead_explain",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The team leader / mentor from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes and a blank cream ID badge, dark trousers, dark shoes). Full body. Standing, body facing slightly left, one hand open palm up gesturing to the left as if explaining, warm encouraging smile."
+ },
+ {
+  "id": "growth/lead_thumbs",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The team leader / mentor from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes and a blank cream ID badge, dark trousers, dark shoes). Full body. Standing, body facing slightly left, giving a thumbs up with one hand, warm proud smile."
+ },
+ {
+  "id": "growth/lead_teach",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The team leader / mentor from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes and a blank cream ID badge, dark trousers, dark shoes). Full body. Standing, body facing slightly left, holding a silver vernier caliper out in one hand to demonstrate it, other hand pointing at it, kind teaching expression."
+ },
+ {
+  "id": "growth/lead_wave",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "The team leader / mentor from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes and a blank cream ID badge, dark trousers, dark shoes). Full body. Walking forward toward the viewer, waving one hand cheerfully, warm smile."
+ },
+ {
+  "id": "growth/fa_inspect",
+  "kind": "char",
+  "refs": [
+   "fa_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Fah from the references (light blue hard hat with APAT, shoulder-length dark hair, round glasses, white QC lab coat with light blue collar over a teal shirt, blank cream ID badge, dark navy trousers, dark shoes). Full body. Standing, body facing slightly left, holding a magnifying glass up to inspect a small round metal flange part held in the other hand, attentive expression."
+ },
+ {
+  "id": "growth/mentor_walk",
+  "kind": "char",
+  "refs": [
+   "both_full.jpg",
+   "worker_canon.jpg",
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Two characters together, full body. LEFT: the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes), walking toward the right holding a clipboard, smiling. RIGHT: the team leader / mentor from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes and a blank cream ID badge, dark trousers, dark shoes), walking beside him on his right, one hand on the young worker's shoulder in support, smiling at him. Both walk side by side toward the right of the picture."
+ },
+ {
+  "id": "growth/team",
+  "kind": "char",
+  "refs": [
+   "both_full.jpg",
+   "worker_canon.jpg",
+   "lead_canon.jpg",
+   "may_canon.jpg",
+   "fa_canon.jpg"
+  ],
+  "prompt": "Four characters standing side by side in a row, full body, all facing the viewer, happy, wide composition. From left to right: May from the references (no hard hat, dark brown hair in a low ponytail with a side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with a blank ID card, dark navy trousers, dark flat shoes) waving; the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes and a small blank white ID card, dark navy trousers, dark shoes) giving a thumbs up; the team leader / mentor from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes and a blank cream ID badge, dark trousers, dark shoes) with arms open proudly; Fah from the references (light blue hard hat with APAT, shoulder-length dark hair, round glasses, white QC lab coat with light blue collar over a teal shirt, blank cream ID badge, dark navy trousers, dark shoes) waving. Leave a little space between them."
+ },
+ {
+  "id": "growth/fan",
+  "kind": "prop",
+  "refs": [
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A teal desk fan on a round stand, front view, cream centre hub, mint blades."
+ },
+ {
+  "id": "growth/tap",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A chrome water tap mounted on a short teal pipe, with a stream of clear blue water and drops falling from the spout, side view."
+ },
+ {
+  "id": "growth/air_leak",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A section of blue compressed-air pipe with a brass fitting and a pressure gauge, a small white puff of air leaking from the joint, side view."
+ },
+ {
+  "id": "growth/bulb",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A glowing warm yellow light bulb, front view, soft glow lines around it."
+ },
+ {
+  "id": "growth/cnc",
+  "kind": "prop",
+  "refs": [
+   "bg_cnc.jpg"
+  ],
+  "prompt": "A small white-and-blue CNC machining centre with a dark window door and a control panel on its right side, three-quarter view, like the machines in the references."
+ },
+ {
+  "id": "growth/ng_bin",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A small grey plastic parts bin filled with dented, scratched silver machined metal parts, a red circle-X badge on its front."
+ },
+ {
+  "id": "growth/stopwatch",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A silver stopwatch with an orange button and a clean white dial, front view."
+ },
+ {
+  "id": "growth/warning",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A yellow warning triangle sign with a black exclamation mark on a small stand, next to a broken grey gear."
+ },
+ {
+  "id": "growth/laptop",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "An open silver laptop, three-quarter view, its screen showing a spreadsheet grid with green cells and a small rising bar chart."
+ },
+ {
+  "id": "growth/docs",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A messy tall stack of white paper reports and forms with a few yellow sticky notes, slightly leaning."
+ },
+ {
+  "id": "growth/plan_board",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A small whiteboard on a stand showing a production planning grid of coloured blocks (teal, orange, mint) and a calendar row at the top, no letters."
+ },
+ {
+  "id": "growth/drawing",
+  "kind": "prop",
+  "refs": [
+   "bg_training.jpg"
+  ],
+  "prompt": "A rolled-out engineering blueprint drawing of a round flange in white lines on blue paper, slightly curled corners, three-quarter view."
+ },
+ {
+  "id": "growth/books",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A stack of three thick hardcover books lying flat: top orange with the word 'Drawing' on the spine, middle green with 'Excel', bottom blue with 'ERP'."
+ },
+ {
+  "id": "growth/signpost",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg"
+  ],
+  "prompt": "A wooden-and-teal direction signpost with two arrow signs pointing in opposite directions, left arrow mint, right arrow sky blue, blank signs with no letters, on a small grassy base."
+ },
+ {
+  "id": "growth/hero_bulb",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A big glossy golden light bulb glowing warmly, with a small golden upward arrow inside the glass."
+ },
+ {
+  "id": "growth/hero_leaf",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A glossy mint-green leaf with a small golden lightning bolt on it."
+ },
+ {
+  "id": "growth/hero_gear",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A glossy orange gear with a white upward arrow in its centre."
+ }
+]

@@ -1,0 +1,273 @@
+{
+ "id": "start",
+ "title": "APAT Smart Start บทบาทน้อง L1–L2",
+ "tagline": "ยิ่งค้นหา ยิ่งเห็นโอกาส",
+ "scenes": [
+  {
+   "n": 1,
+   "chapter": "เริ่มจากรอบตัว",
+   "heading": "พัดลมหมุนให้ใคร",
+   "sub": "สิ่งเล็ก ๆ ที่เห็นทุกวัน",
+   "visual": "CNC line at lunch break, APAT factory. Non (orange helmet) points at a standing fan still blowing at an empty workbench; Ton (white helmet) walks over.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "อ้าว พี่ต้นครับ พักเที่ยงแล้ว พัดลมตรงโต๊ะงานยังหมุนอยู่เลย ไม่มีใครนั่งสักคน",
+     "mood": "surprised"
+    },
+    {
+     "who": "ton",
+     "text": "เห็นไหมล่ะ นนท์ตาไวจริง ๆ เรื่องแบบนี้แหละคือจุดเริ่มต้นของ Kaizen พลังงาน",
+     "mood": "proud"
+    },
+    {
+     "who": "non",
+     "text": "โห จริงเหรอครับ เรื่องแค่นี้ก็นับด้วย ผมนึกว่า Kaizen ต้องเป็นเรื่องใหญ่โต",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "chapter": "เริ่มจากรอบตัว",
+   "heading": "ภารกิจหลัก L1–L2",
+   "sub": "ENERGY KAIZEN",
+   "visual": "Full-screen card over APAT factory exterior and CNC line: L1–L2 level badge, then a green energy icon with the title 'ภารกิจหลัก : ENERGY KAIZEN'.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "เรื่องเล็กก็นับค่ะ สำหรับน้อง ๆ ระดับ L1 ถึง L2 นอกจากงานตามหน้าที่ที่ได้รับมอบหมายแล้ว",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "ยังมีอีกหนึ่งบทบาทสำคัญ คือการร่วมพัฒนาองค์กรผ่านการทำ Kaizen พลังงานค่ะ",
+     "mood": "warm"
+    },
+    {
+     "who": "ton",
+     "text": "หัวใจคือ ค้นหาแล้วลดความสูญเปล่าด้านพลังงานและทรัพยากร ในพื้นที่ทำงานของเรานี่แหละ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "chapter": "Energy Kaizen",
+   "heading": "ไม่ใช้ ให้ปิด",
+   "sub": "มองหาความสูญเปล่ารอบตัว",
+   "visual": "CNC line work area. Quick cuts as Non spots each waste: lights left on, a fan with nobody near, a dripping tap, a hissing compressed-air hose; green icons pop up for each.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "ไหนลองมองรอบ ๆ ซิ มีจุดไหนใช้พลังงานหรือทรัพยากรโดยไม่จำเป็นบ้าง",
+     "mood": "curious"
+    },
+    {
+     "who": "non",
+     "text": "เพียบเลยครับ ไฟเปิดทิ้ง พัดลมไม่มีคนใช้ น้ำไหลทิ้ง แล้วก็เสียงฟู่ตรงสายลมครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "เสียงฟู่นั่นคือลมอัดรั่วนะ ส่วนน้ำ ไฟ พัดลม ถ้าไม่ใช้งานก็ปิดตามมาตรฐานที่กำหนด",
+     "mood": "thoughtful"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "chapter": "Energy Kaizen",
+   "heading": "พบปัญหา ให้แจ้ง",
+   "sub": "ปิดเฉพาะที่ได้รับอนุญาต",
+   "visual": "Workbench near the air leak. Non reaches toward the hose, Ton stops him gently and points to a supervisor contact; safety card: only switch off permitted equipment.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "งั้นลมรั่วนี่ ผมจัดการซ่อมเองเลยได้ไหมครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "เดี๋ยวก่อนนะ จุดที่แก้เองไม่ได้ ให้แจ้งหัวหน้างานหรือผู้รับผิดชอบช่วยดำเนินการ",
+     "mood": "serious"
+    },
+    {
+     "who": "narrator",
+     "text": "และต้องปิดเฉพาะอุปกรณ์ที่ได้รับอนุญาต ไม่ให้กระทบการผลิต คุณภาพ และระบบความปลอดภัยค่ะ",
+     "mood": "serious"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "chapter": "Energy Kaizen",
+   "heading": "สู่ผลงานจริง",
+   "sub": "ค้นหา เสนอ ปรับปรุง เห็นผล",
+   "visual": "Workbench, next day at break. Non writes in a notebook beside the fan, then shows Ton; a 4-step graphic 'ค้นหา • เสนอ • ปรับปรุง • เห็นผลจริง' and a before/after comparison.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "พี่ครับ ผมปิดพัดลมไปแล้ว แต่พักวันต่อมาก็เปิดทิ้งไว้อีก เป็นแบบนี้ทุกวัน ทำไงดีครับ",
+     "mood": "worried"
+    },
+    {
+     "who": "ton",
+     "text": "นี่แหละเก่งมาก เห็นแล้วว่ามันเกิดเป็นประจำ ทีนี้คิดต่อว่าทำยังไงให้ลดลง หรือไม่เกิดซ้ำอีก",
+     "mood": "proud"
+    },
+    {
+     "who": "ton",
+     "text": "เริ่มจากจดบันทึกสิ่งที่พบ แล้วเสนอวิธีควบคุมการเปิดปิดให้เหมาะสม",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "จากนั้นมาปรึกษาพี่ เราจะร่วมกันปรับปรุง แล้วตรวจสอบผลก่อนและหลังด้วยกันนะ",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "และเมื่อลดความสูญเปล่าได้จริง สิ่งที่ลงมือทำก็กลายเป็นผลงาน Energy Kaizen ของเราค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "chapter": "Energy Kaizen",
+   "heading": "ไม่จำกัดจำนวน",
+   "sub": "ยิ่งทำมาก ยิ่งสร้างผลงาน",
+   "visual": "Full-screen card: waste markers multiply across the floor plan, result counter rises, energy and cost bars go down, ending on a Net Zero icon.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "แล้วถ้าผมเจอหลายจุดล่ะครับ ทำได้กี่เรื่อง",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "เจอเท่าไหร่ทำเท่านั้น L1 ถึง L2 ทำ Kaizen พลังงานได้ไม่จำกัดจำนวนเรื่อง ปรับได้ต่อเนื่อง",
+     "mood": "laughs"
+    },
+    {
+     "who": "narrator",
+     "text": "ยิ่งค้นพบและปรับปรุงได้มาก ก็ยิ่งสร้างผลงาน และเป็นประโยชน์กับองค์กรมากขึ้นค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "ทั้งลดต้นทุน ลดการใช้พลังงาน และช่วยรักษาสิ่งแวดล้อมไปพร้อมกัน",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "chapter": "Process Kaizen",
+   "heading": "Process Kaizen",
+   "sub": "สามารถทำเพิ่มเติมได้",
+   "visual": "CNC line. Non walks back and forth to a far tool cabinet; Ton shows him tools re-placed at the machine; orange before/after comparison of walking path.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "พี่ครับ ผมเดินไปหยิบเครื่องมือที่ตู้ไกล ๆ วันละหลายรอบ ขาแทบลาก แบบนี้ปรับได้ไหมครับ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "ได้สิ ถามดีเลย แบบนี้คือ Kaizen ปรับปรุงกระบวนการทำงาน ทำเพิ่มเติมจาก Kaizen พลังงานได้",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "เช่น ลดการเดินหยิบเครื่องมือ ลดเวลาค้นหาอุปกรณ์ ลดขั้นตอนซ้ำซ้อน หรือลดข้อผิดพลาด",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "ถ้ามีแนวคิดที่ทำให้งานสะดวกขึ้น เร็วขึ้น คุณภาพดีขึ้น หรือปลอดภัยขึ้น",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "ก็เสนอแนวคิด แล้วปรึกษาหัวหน้างาน เพื่อร่วมกันปรับปรุงได้เลยค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "chapter": "Upskill",
+   "heading": "Upskill ไม่บังคับ",
+   "sub": "เรียนรู้เอง หรือจากหัวหน้างาน",
+   "visual": "Training room. Non holds a drawing and a caliper; blue icons for measuring tools, Drawing, part inspection, WI manual, learning media, and an ask-your-supervisor icon.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "ผมอยากอ่านแบบให้เป็นครับ แต่เดี๋ยวนะ Upskill นี่เป็นงานบังคับหรือเปล่าครับ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "ไม่ต้องกังวล สำหรับ L1 ถึง L2 Upskill ไม่ใช่ภารกิจบังคับ แต่ถ้าสนใจ เลือกเรียนได้เลย",
+     "mood": "warm"
+    },
+    {
+     "who": "ton",
+     "text": "อย่างการใช้เครื่องมือวัด การอ่านแบบ การตรวจสอบชิ้นงาน หรือทักษะอื่นที่ช่วยงาน",
+     "mood": "cheerful"
+    },
+    {
+     "who": "ton",
+     "text": "จะศึกษาเองจากคู่มือ สื่อการเรียนรู้ หรือแหล่งความรู้ต่าง ๆ ก็ได้",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "ton",
+     "text": "ไม่เข้าใจตรงไหนก็ถามพี่ได้เลย พี่ไม่หวงวิชาหรอก",
+     "mood": "laughs"
+    },
+    {
+     "who": "narrator",
+     "text": "หรือจะสอบถามและขอคำแนะนำจากหัวหน้างานโดยตรงก็ได้ค่ะ",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "เพื่อเพิ่มความสามารถ และโอกาสเติบโตของตัวเองนะคะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "chapter": "ทุกคนสร้างผลงานได้",
+   "heading": "ทุกคนสร้างผลงานได้",
+   "sub": "Energy • Process • Upskill",
+   "visual": "APAT factory exterior at the end of shift, Non and Ton walking out; summary card with three icons: green Energy Kaizen, orange Process Kaizen, blue Upskill, then the project name.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "อ๋อ เข้าใจแล้ว ปิดพัดลมตัวเดียวก็เป็นจุดเริ่มได้จริง ๆ ใช่ไหมครับพี่",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "ใช่เลย การพัฒนาไม่ต้องเริ่มจากเรื่องใหญ่ แค่สังเกตรอบตัว กล้าคิด กล้าเสนอ แล้วลงมือทำ",
+     "mood": "proud"
+    },
+    {
+     "who": "narrator",
+     "text": "และอย่าลืมเปิดโอกาสให้ตัวเองได้เรียนรู้สิ่งใหม่ ๆ ด้วยนะคะ",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "เพราะทุกความคิดและทุกการปรับปรุงของน้อง ๆ สร้างคุณค่าให้ทั้งตนเองและองค์กรได้ค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  }
+ ]
+}

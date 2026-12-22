@@ -1,0 +1,10 @@
+[
+ {
+  "id": "char_v3/non_walk2_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_base.png"
+  ],
+  "prompt": "A complete calm, natural WALK CYCLE of this character in 8 frames, arranged in 2 rows of 4 equal cells, read left to right, top row then bottom row. Pure side view, the character walks toward the RIGHT at a relaxed everyday pace (a stroll, NOT running, NOT marching, NOT jogging). IMPORTANT: the legs stay low. Knees bend only slightly, the thigh never rises more than about 25 degrees from vertical, and a lifted foot stays close to the ground, never higher than the other ankle. No high knees, no kicked-up heels, no bouncing. Frames: 1 right heel touches ground in front, left toe behind (widest stride, moderate length). 2 right foot flat taking the weight, left foot just leaving the ground behind. 3 left leg swings past the right leg, foot skimming just above the ground. 4 left leg reaching forward, right heel starting to lift. 5 left heel touches ground in front, right toe behind (mirror of frame 1). 6 left foot flat taking the weight, right foot just leaving the ground. 7 right leg swings past the left leg, skimming the ground. 8 right leg reaching forward. Arms hang relaxed and swing gently opposite to the legs, hands open, elbows almost straight, not pumping. Body upright, very slight bob. Every frame shows the FULL body from cap to shoes, same size in every cell, centred in its cell, feet on the same invisible baseline, generous green space between frames so they never touch. Same yellow cap (blank, no label needed), light blue short-sleeve shirt with navy collar, dark trousers and black shoes in every frame."
+ }
+]

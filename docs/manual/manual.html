@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>คู่มือทำคลิปอบรม APAT</title>
+<style>
+@font-face{font-family:Kanit;font-weight:600;src:url(../../video/public/fonts/kanit-600-thai.woff2) format('woff2');unicode-range:U+0E00-0E7F}
+@font-face{font-family:Kanit;font-weight:600;src:url(../../video/public/fonts/kanit-600-latin.woff2) format('woff2')}
+@font-face{font-family:Kanit;font-weight:800;src:url(../../video/public/fonts/kanit-800-thai.woff2) format('woff2');unicode-range:U+0E00-0E7F}
+@font-face{font-family:Kanit;font-weight:800;src:url(../../video/public/fonts/kanit-800-latin.woff2) format('woff2')}
+@page{size:A4;margin:14mm 15mm 13mm 15mm}
+@page :first{margin:0}
+*{box-sizing:border-box}
+body{font-family:'Noto Sans Thai','Noto Sans',sans-serif;font-size:10.5pt;line-height:1.6;color:#1c2433;margin:0}
+h1,h2,h3,.k{font-family:Kanit,'Noto Sans Thai',sans-serif}
+h1{font-size:23pt;font-weight:800;color:#0b3a6f;margin:0 0 4mm;line-height:1.45;border-bottom:1.2mm solid #18a0d8;padding-bottom:2.5mm}
+h2{font-size:13.5pt;font-weight:600;color:#0b3a6f;margin:4.5mm 0 1.6mm;break-after:avoid}
+h3{font-size:12pt;font-weight:600;color:#12527f;margin:4mm 0 1mm;break-after:avoid}
+p{margin:0 0 2.6mm}
+ul,ol{margin:0 0 3mm;padding-left:6mm}
+li{margin-bottom:1.1mm}
+section{break-before:page;padding-top:3mm}
+section.tight{font-size:9.7pt;line-height:1.5}section.tight table{font-size:9.2pt;margin-bottom:2mm}section.tight td{padding:1mm 2.6mm}section.tight h2{margin-top:3mm}
+.lead{font-size:12.2pt;color:#33415a}
+.say{background:#eef7fd;border-left:1.4mm solid #18a0d8;border-radius:1.5mm;padding:2.6mm 4mm;margin:2mm 0 3.2mm;break-inside:avoid}
+.say b.t{display:block;font-family:Kanit;font-size:9.6pt;color:#0f6ea0;letter-spacing:.2pt;margin-bottom:.6mm}
+.say span{font-size:10.6pt;color:#0d2740}
+.warn{background:#fff5e6;border-left:1.4mm solid #f29f05;border-radius:1.5mm;padding:2.6mm 4mm;margin:2mm 0 3.2mm;break-inside:avoid}
+.ok{background:#ecf9f0;border-left:1.4mm solid #2faa5f;border-radius:1.5mm;padding:2.6mm 4mm;margin:2mm 0 3.2mm;break-inside:avoid}
+.warn b.t,.ok b.t{display:block;font-family:Kanit;font-size:9.6pt;margin-bottom:.6mm}
+.warn b.t{color:#a86400}.ok b.t{color:#1f7a44}
+table{border-collapse:collapse;width:100%;margin:1.5mm 0 3mm;font-size:9.8pt;break-inside:avoid}
+th{background:#0b3a6f;color:#fff;font-family:Kanit;font-weight:600;text-align:left;padding:1.8mm 2.6mm}
+td{border-bottom:.25mm solid #cfd8e6;padding:1.3mm 2.6mm;vertical-align:top}
+tr:nth-child(even) td{background:#f6f9fc}
+code{font-family:'DejaVu Sans Mono',monospace;font-size:9.2pt;background:#eef1f6;padding:.3mm 1.2mm;border-radius:1mm}
+  .cover{height:297mm;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(160deg,#0b2a55 0%,#0b3a6f 55%,#146aa6 100%);color:#fff;margin:0;padding:24mm 20mm}
+.cover h1{color:#fff;border:0;font-size:38pt;line-height:1.18;margin:0}
+.cover .sub{font-family:Kanit;font-size:16pt;color:#bfe6fa;margin-top:4mm}
+.cover .imgs{display:flex;gap:5mm;justify-content:center}
+.cover .imgs img{width:43mm;border-radius:3mm;box-shadow:0 2mm 6mm rgba(0,0,0,.45)}
+.cover .foot{font-size:10.5pt;color:#cfe3f3}
+.logo{background:#fff;display:inline-block;padding:2.5mm 4mm;border-radius:2mm}
+.logo img{height:11mm;display:block}
+.flow{display:flex;flex-wrap:wrap;gap:2.4mm;margin:3mm 0 4mm}
+.step{flex:1 1 23%;background:#f2f7fc;border:.3mm solid #c5d8ea;border-radius:2mm;padding:2.4mm 2.6mm;position:relative;min-height:27mm}
+.step .n{font-family:Kanit;font-weight:800;font-size:17pt;color:#18a0d8;line-height:1}
+.step .h{font-family:Kanit;font-weight:600;font-size:10.8pt;color:#0b3a6f;line-height:1.3;margin:.6mm 0}
+.step .d{font-size:8.9pt;line-height:1.45;color:#44536b}
+.cast{display:flex;gap:3mm;margin:3mm 0}
+.cast div{flex:1;text-align:center;background:#f2f7fc;border-radius:2mm;padding:2.5mm 1.5mm 2mm}
+.cast img{height:42mm}
+.cast b{display:block;font-family:Kanit;font-size:11.5pt;color:#0b3a6f}
+.cast span{font-size:9pt;color:#44536b;line-height:1.4;display:block}
+.sw{display:inline-block;width:5.5mm;height:5.5mm;border-radius:50%;border:.3mm solid #8793a6;vertical-align:middle;margin-right:2mm}
+.shots{display:flex;gap:4mm;margin:3mm 0}
+.shots figure{margin:0;flex:1;text-align:center}
+.shots img{width:auto;max-width:100%;height:64mm;border-radius:2mm;border:.3mm solid #c5d8ea}
+figcaption{font-size:9pt;color:#44536b;line-height:1.4;margin-top:1mm}
+.poses{display:flex;gap:2mm;align-items:flex-end;justify-content:space-between;background:#f2f7fc;border-radius:2mm;padding:3mm}
+.poses figure{margin:0;text-align:center;flex:1}
+.poses img{height:24mm}
+.sheet{width:60%;display:block;margin:0 auto;border-radius:2mm;border:.3mm solid #c5d8ea}
+.bgs{display:flex;gap:3mm;margin:2mm 0}.bgs figure{margin:0;flex:1;text-align:center}.bgs img{width:100%;border-radius:2mm;border:.3mm solid #c5d8ea;display:block}.cardbg{aspect-ratio:4/3;border-radius:2mm;background:linear-gradient(160deg,#1a1440,#3a2a6a);color:#f4e36a;font-family:Kanit;font-weight:600;font-size:10pt;display:flex;align-items:center;justify-content:center;line-height:1.3}
+.posetab{margin:0;font-size:9.4pt}.posetab th{text-align:center;padding:1.2mm}.posetab th:first-child{text-align:left}.posetab td{text-align:center;padding:.6mm 1mm;vertical-align:middle}.posetab td.pn{text-align:left;line-height:1.35}.posetab td.pn span{color:#5a6577;font-size:8.6pt}.posetab img{height:19.5mm;display:block;margin:0 auto}.posetab td.pn span.new{color:#fff;font-size:7pt}.new{display:inline-block;background:#e8590c;color:#fff;font-size:7pt;font-weight:700;border-radius:1mm;padding:0 1.2mm;vertical-align:middle}.posepage{break-before:page;padding-top:0}
+.two{display:flex;gap:6mm}.two>div{flex:1}
+.chk li{list-style:none;position:relative;padding-left:1mm}
+.chk li:before{content:"";position:absolute;left:-5.5mm;top:1.7mm;width:3.4mm;height:3.4mm;border:.45mm solid #0b3a6f;border-radius:.7mm}
+.small{font-size:9.4pt;color:#55627a}
+.num{font-family:Kanit;font-weight:800;color:#fff;background:#18a0d8;border-radius:50%;display:inline-block;width:8mm;height:8mm;line-height:8mm;text-align:center;margin-right:2mm;font-size:12pt}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div>
+    <div class="logo"><img src="../../assets/brand/apat_logo.svg" alt="Asia Precision"></div>
+    <h1 style="margin-top:14mm">คู่มือทำคลิปอบรม<br>APAT แบบ v3</h1>
+    <div class="sub">ทำคลิปการ์ตูนสอนงาน ด้วยการพิมพ์สั่งเป็นภาษาไทย<br>สำหรับทีมงานที่ไม่ต้องเขียนโปรแกรม</div>
+  </div>
+  <div class="imgs">
+    <img src="img/cover.jpg"><img src="img/close.jpg"><img src="img/wide.jpg"><img src="img/upskill.jpg">
+  </div>
+  <div class="foot">ฉบับที่ 1 · ธันวาคม 2026 · อ้างอิงจากคลิปชุด v3 จำนวน 5 เรื่องที่ทีมงานอนุมัติแล้ว<br>Smart Start · Smart Growth · Smart Leader · Up-Skill · Smart Kaizen</div>
+</div>
+
+<section>
+<h1>1. คู่มือนี้ใช้ทำอะไร</h1>
+<p class="lead">คู่มือนี้สอนให้คุณทำคลิปอบรมแนวตั้งแบบเดียวกับคลิปชุด v3 ได้เอง ตั้งแต่มีแค่เนื้อหาที่อยากสอน จนได้ไฟล์คลิปพร้อมส่งใน LINE</p>
+<p>คุณไม่ต้องเขียนโปรแกรม งานทั้งหมดทำผ่านผู้ช่วยชื่อ <b>Claude Code</b> บนเครื่องทำคลิป คุณพิมพ์บอกเป็นภาษาไทยว่าต้องการอะไร ผู้ช่วยจะเขียนบท ทำเสียงพากย์ จัดฉาก สร้างคลิป และตรวจงานให้ หน้าที่ของคุณคือ <b>ให้เนื้อหาที่ถูกต้อง</b> และ <b>ดูกับฟังผลงานก่อนอนุมัติ</b></p>
+
+<h2>คลิป 1 เรื่องประกอบด้วยอะไร</h2>
+<div class="shots">
+  <figure><img src="img/cover.jpg"><figcaption><b>เปิดเรื่อง</b><br>โลโก้ ชื่อเรื่อง และตัวละครเดินเข้าฉาก</figcaption></figure>
+  <figure><img src="img/close.jpg"><figcaption><b>ฉากสนทนา</b><br>ตัวละครคุยกัน มีของประกอบและคำบรรยาย</figcaption></figure>
+  <figure><img src="img/card.jpg"><figcaption><b>การ์ดสรุป</b><br>รายการที่อยากให้จำ ขึ้นทีละข้อตามเสียง</figcaption></figure>
+  <figure><img src="img/leader.jpg"><figcaption><b>ภาพใกล้</b><br>กล้องเข้าหาคนพูดเพื่อเน้นประโยคสำคัญ</figcaption></figure>
+</div>
+
+<h2>ใช้เวลาเท่าไร</h2>
+<table>
+<tr><th style="width:44%">งาน</th><th>เวลาโดยประมาณ</th></tr>
+<tr><td>เตรียมเนื้อหาและตรวจบท (คุณทำ)</td><td>1 ถึง 2 ชั่วโมง ขึ้นกับความยาวเรื่อง</td></tr>
+<tr><td>ผู้ช่วยเขียนบท 1 เรื่อง</td><td>ราว 5 นาที</td></tr>
+<tr><td>ทำเสียงพากย์ 1 เรื่อง</td><td>ราว 2 ถึง 5 นาที</td></tr>
+<tr><td>สร้างคลิป 1 เรื่อง (ยาว 4 ถึง 8 นาที)</td><td>ราว 3 ถึง 6 นาที</td></tr>
+<tr><td>ตรวจอัตโนมัติและส่งไฟล์</td><td>ราว 5 ถึง 10 นาที</td></tr>
+<tr><td>วาดท่าทางใหม่ของตัวละคร (ถ้าต้องใช้)</td><td>ราว 3 นาทีต่อ 1 ท่า และต้องดูผลทุกครั้ง</td></tr>
+</table>
+<div class="ok"><b class="t">สรุปสั้น</b>ถ้าเนื้อหาพร้อมและไม่ต้องวาดท่าใหม่ คลิป 1 เรื่องทำจบได้ภายในครึ่งวัน เวลาส่วนใหญ่อยู่ที่การตรวจบทและการฟังผลงานของคุณเอง</div>
+</section>
+
+<section>
+<h1>2. ภาพรวม 7 ขั้นตอน</h1>
+<p>ทุกคลิปเดินตามลำดับนี้ ขั้นที่มีตัวหนาคือขั้นที่คุณต้องทำหรือตัดสินใจเอง ผู้ช่วยทำแทนไม่ได้</p>
+<div class="flow">
+  <div class="step"><div class="n">1</div><div class="h">เตรียมเนื้อหา</div><div class="d">เขียนสิ่งที่ต้องสอนเป็นข้อ ๆ ลงไฟล์ข้อความ <b>คุณทำ</b></div></div>
+  <div class="step"><div class="n">2</div><div class="h">เขียนบท</div><div class="d">ผู้ช่วยแต่งบทสนทนา <b>คุณตรวจข้อเท็จจริง</b></div></div>
+  <div class="step"><div class="n">3</div><div class="h">ดูตัวอย่าง 1 ฉาก</div><div class="d">ฟังเสียง ดูการขยับ <b>คุณอนุมัติ</b> ก่อนทำทั้งเรื่อง</div></div>
+  <div class="step"><div class="n">4</div><div class="h">ทำเสียงทั้งเรื่อง</div><div class="d">ผู้ช่วยอัดเสียงทุกประโยคด้วยเสียงประจำตัวละคร</div></div>
+  <div class="step"><div class="n">5</div><div class="h">จัดฉากและสร้างคลิป</div><div class="d">วางตัวละคร ของประกอบ การ์ด แล้วสร้างไฟล์วิดีโอ</div></div>
+  <div class="step"><div class="n">6</div><div class="h">ตรวจงาน</div><div class="d">ผู้ช่วยตรวจอัตโนมัติ แล้ว <b>คุณดูและฟังทั้งเรื่อง</b></div></div>
+  <div class="step"><div class="n">7</div><div class="h">ส่งไฟล์</div><div class="d">ไฟล์เต็ม ไฟล์เล็กสำหรับ LINE และโฟลเดอร์แชร์</div></div>
+  <div class="step" style="background:#fff5e6;border-color:#f2c26b"><div class="n" style="color:#f29f05">!</div><div class="h">มีจุดต้องแก้</div><div class="d">บอกผู้ช่วยว่าเรื่องไหน นาทีไหน แล้ววนกลับไปขั้นที่ 5 หรือ 6</div></div>
+</div>
+
+<h2>ทำไมต้องมีขั้นที่ 3</h2>
+<p>ตอนทำชุดแรก เราสร้างคลิปครบ 5 เรื่องก่อนแล้วค่อยให้คนฟัง ผลคือต้องสร้างใหม่ทั้งชุดถึง 5 รอบ เพราะความเห็นเรื่องเพลง น้ำเสียง และการขยับ มาทีละเรื่อง ตั้งแต่นั้นจึงมีกฎว่า <b>ต้องดูตัวอย่าง 1 ฉากและอนุมัติก่อนเสมอ</b></p>
+
+<h2>ใครรับผิดชอบอะไร</h2>
+<table>
+<tr><th style="width:50%">คุณ</th><th>ผู้ช่วย Claude Code</th></tr>
+<tr><td>เนื้อหาถูกต้องตามนโยบายบริษัท</td><td>แต่งคำพูดให้สนุกโดยไม่เพิ่มข้อเท็จจริงเอง</td></tr>
+<tr><td>ฟังเสียง: คำอ่าน น้ำเสียง จังหวะ</td><td>วัดช่วงเงียบ ระดับเสียง และถอดเสียงกลับมาตรวจคำ</td></tr>
+<tr><td>ดูภาพ: ตัวละคร ชุด สีหมวก ถูกคนถูกระดับ</td><td>ตรวจสีหมวกทุกเฟรม การกะพริบตา ภาพไม่กระตุก</td></tr>
+<tr><td>อนุมัติ และตัดสินใจเรื่องที่มีค่าใช้จ่ายหรือลบไฟล์</td><td>ถามก่อนทุกครั้งที่จะใช้เงินหรือลบอะไร</td></tr>
+</table>
+<div class="warn"><b class="t">ข้อจำกัดที่ต้องรู้</b>ผู้ช่วยฟังเสียงไม่ได้ และดูวิดีโอแบบคนดูไม่ได้ มันวัดและตรวจจากตัวเลขกับภาพนิ่ง เรื่องวรรณยุกต์ น้ำเสียงเป็นธรรมชาติไหม และสนุกไหม ต้องให้คนฟังเท่านั้น</div>
+</section>
+
+<section>
+<h1>3. ตัวละคร เสียง และสีหมวก</h1>
+<p>ตัวละครชุดนี้ใช้ซ้ำทุกเรื่อง เพื่อให้พนักงานจำได้ แต่ละคนมีเสียงประจำตัวที่ตั้งค่าไว้แล้ว ห้ามสลับเสียง</p>
+<div class="cast">
+  <div><img src="img/c_non.png"><b>นนท์</b><span>น้องใหม่ ช่างสงสัย<br>ถามแทนคนดู พูด "ครับ"</span></div>
+  <div><img src="img/c_ton.png"><b>พี่ต้น</b><span>หัวหน้าทีม ใจเย็น<br>อธิบายด้วยตัวอย่างหน้างาน</span></div>
+  <div><img src="img/c_fa.png"><b>พี่ฟ้า</b><span>QC อาวุโส แม่นข้อมูล<br>เน้นสาเหตุและมาตรฐาน</span></div>
+  <div><img src="img/c_may.png"><b>เมย์</b><span>ฝ่ายวางแผน Office<br>ไม่สวมหมวก เรียกตัวเองว่าเมย์</span></div>
+</div>
+<p>มีอีก 1 เสียงคือ <b>ผู้บรรยาย</b> (เสียงผู้หญิง) ใช้สรุปประเด็น ไม่ปรากฏตัวในฉาก</p>
+
+<h2>สีหมวกตามระดับพนักงาน</h2>
+<p>สีหมวกต้องตรงกับประกาศบริษัทที่ 028/2566 ชุดพนักงานเหมือนกันทุกระดับ ต่างกันแค่สีหมวก และหน้าหมวกมีโลโก้บริษัทบนพื้นขาว</p>
+<div class="two">
+<div>
+<table>
+<tr><th>ระดับ</th><th>สีหมวก</th></tr>
+<tr><td>L1</td><td><span class="sw" style="background:#f6c628"></span>เหลือง</td></tr>
+<tr><td>L2</td><td><span class="sw" style="background:#1f3a7a"></span>น้ำเงินเข้ม</td></tr>
+<tr><td>L3</td><td><span class="sw" style="background:#3aa655"></span>เขียว</td></tr>
+<tr><td>L4</td><td><span class="sw" style="background:#8fd3f4"></span>ฟ้า</td></tr>
+<tr><td>L5 ถึง L6</td><td><span class="sw" style="background:#a9adb3"></span>เทา</td></tr>
+<tr><td>L7</td><td><span class="sw" style="background:#c9a04a"></span>ทอง</td></tr>
+<tr><td>L8 ขึ้นไป</td><td><span class="sw" style="background:#ffffff"></span>ขาว</td></tr>
+</table>
+</div>
+<div>
+<p><b>ตัวอย่างในคลิปชุด v3</b></p>
+<div class="cast" style="margin-top:0">
+  <div><img src="img/c_non-L3.png" style="height:36mm"><b style="font-size:10pt">นนท์ L3</b><span>Smart Growth</span></div>
+  <div><img src="img/c_non-L6.png" style="height:36mm"><b style="font-size:10pt">นนท์ L6</b><span>Smart Leader</span></div>
+  <div><img src="img/c_ton-L7.png" style="height:36mm"><b style="font-size:10pt">พี่ต้น L7</b><span>Smart Leader</span></div>
+</div>
+<p class="small">ตัวละครคนเดิมเปลี่ยนระดับได้ตามเนื้อเรื่อง บอกผู้ช่วยว่าเรื่องนี้ใครอยู่ระดับไหน</p>
+</div>
+</div>
+
+<h2>ท่าทาง</h2>
+<p>ตัวละครทุกคนมีท่าทางครบ 11 ท่าเท่ากัน ดูภาพทั้งหมดได้ในหน้าถัดไป</p>
+</section>
+
+<section class="first posepage">
+<h2 style="margin-top:0">ท่าทางทั้งหมดของตัวละคร 11 ท่า</h2>
+<table class="posetab">
+<tr><th style="width:27%">ท่า และใช้เมื่อไร</th><th>นนท์</th><th>พี่ต้น</th><th>พี่ฟ้า</th><th>เมย์</th></tr>
+<tr><td class="pn"><b>เดินเข้าฉาก</b><br><span>เปิดเรื่อง หรือมีคนเข้ามาร่วมวง</span></td><td><img src="img/q_non_walk.png"></td><td><img src="img/q_ton_walk.png"></td><td><img src="img/q_fa_walk.png"></td><td><img src="img/q_may_walk.png"></td></tr><tr><td class="pn"><b>ยกมืออธิบาย</b><br><span>พูดอธิบายทั่วไป (ท่าหลัก)</span></td><td><img src="img/q_non_explain.png"></td><td><img src="img/q_ton_explain.png"></td><td><img src="img/q_fa_explain.png"></td><td><img src="img/q_may_explain.png"></td></tr><tr><td class="pn"><b>ยกมืออีกข้าง</b><br><span>อธิบายเมื่อยืนฝั่งซ้ายของจอ</span></td><td><img src="img/q_non_explainL.png"></td><td><img src="img/q_ton_explainL.png"></td><td><img src="img/q_fa_explainL.png"></td><td><img src="img/q_may_explainL.png"></td></tr><tr><td class="pn"><b>ชี้</b><br><span>ชี้ให้ดูของประกอบหรือจุดสำคัญ</span></td><td><img src="img/q_non_point.png"></td><td><img src="img/q_ton_point.png"></td><td><img src="img/q_fa_point.png"></td><td><img src="img/q_may_point.png"></td></tr><tr><td class="pn"><b>คิด</b><br><span>สงสัย ครุ่นคิด ก่อนตอบคำถาม</span></td><td><img src="img/q_non_think.png"></td><td><img src="img/q_ton_think.png"></td><td><img src="img/q_fa_think.png"></td><td><img src="img/q_may_think.png"></td></tr><tr><td class="pn"><b>ยกนิ้ว</b><br><span>ชม เห็นด้วย ภูมิใจ</span></td><td><img src="img/q_non_thumbs.png"></td><td><img src="img/q_ton_thumbs.png"></td><td><img src="img/q_fa_thumbs.png"></td><td><img src="img/q_may_thumbs.png"></td></tr><tr><td class="pn"><b>ตกใจ <span class="new">ใหม่</span></b><br><span>สะดุ้ง เจอเรื่องไม่คาดคิด เตือนอันตราย</span></td><td><img src="img/q_non_surprise.png"></td><td><img src="img/q_ton_surprise.png"></td><td><img src="img/q_fa_surprise.png"></td><td><img src="img/q_may_surprise.png"></td></tr><tr><td class="pn"><b>อ๋อ ไม่รู้มาก่อน <span class="new">ใหม่</span></b><br><span>เพิ่งรู้เรื่องใหม่ ไม่เคยรู้ว่ามีแบบนี้</span></td><td><img src="img/q_non_realize.png"></td><td><img src="img/q_ton_realize.png"></td><td><img src="img/q_fa_realize.png"></td><td><img src="img/q_may_realize.png"></td></tr><tr><td class="pn"><b>ดีใจ ชูมือ <span class="new">ใหม่</span></b><br><span>ทำสำเร็จ ให้กำลังใจ ปิดเรื่อง</span></td><td><img src="img/q_non_cheer.png"></td><td><img src="img/q_ton_cheer.png"></td><td><img src="img/q_fa_cheer.png"></td><td><img src="img/q_may_cheer.png"></td></tr><tr><td class="pn"><b>เท้าเอว <span class="new">ใหม่</span></b><br><span>พูดจริงจัง เตือนเรื่องความปลอดภัย</span></td><td><img src="img/q_non_hips.png"></td><td><img src="img/q_ton_hips.png"></td><td><img src="img/q_fa_hips.png"></td><td><img src="img/q_may_hips.png"></td></tr><tr><td class="pn"><b>โบกมือ <span class="new">ใหม่</span></b><br><span>ทักทายตอนเปิด ลาตอนปิด</span></td><td><img src="img/q_non_wave.png"></td><td><img src="img/q_ton_wave.png"></td><td><img src="img/q_fa_wave.png"></td><td><img src="img/q_may_wave.png"></td></tr>
+</table>
+<p class="small" style="margin:1.5mm 0 0">ทุกท่าปากขยับตามเสียงและกะพริบตาเอง สีหมวกเปลี่ยนตามระดับของเรื่องนั้น ปกติผู้ช่วยเลือกท่าจากอารมณ์ของประโยคให้เอง ถ้าอยากกำหนดเอง ให้บอกเช่น <b>"ฉาก 1 ประโยคแรกให้นนท์โบกมือ"</b> หรือ <b>"ตอนพี่ฟ้าเตือนเรื่องเครื่องจักรให้ใช้ท่าเท้าเอว"</b> ท่าใหม่ 5 ท่าจะขึ้นเฉพาะเมื่อสั่งเท่านั้น</p>
+</section>
+
+<section>
+<h1>4. เตรียมตัวก่อนเริ่ม</h1>
+<h2>สิ่งที่ต้องมี</h2>
+<table>
+<tr><th style="width:30%">สิ่งที่ต้องมี</th><th style="width:38%">ใช้ทำอะไร</th><th>หมายเหตุ</th></tr>
+<tr><td>เครื่องทำคลิป</td><td>ระบบ ภาพ เสียง และกฎทั้งหมดอยู่ในโฟลเดอร์ <code>Documents/KAIZEN</code></td><td>ต้องทำบนเครื่องนี้ เพราะผู้ช่วยจำกฎของงานไว้ที่นี่</td></tr>
+<tr><td>Claude Code</td><td>ผู้ช่วยที่รับคำสั่งภาษาไทย</td><td>ติดตั้งและล็อกอินไว้แล้ว</td></tr>
+<tr><td>บัญชี ElevenLabs</td><td>เสียงพากย์</td><td>คิดตามจำนวนตัวอักษร คลิปยาว 5 นาทีใช้ราว 3,000 ตัวอักษร</td></tr>
+<tr><td>Codex (บัญชี ChatGPT)</td><td>วาดภาพตัวละคร ของประกอบ และพื้นหลัง</td><td>ใช้โควตาของบัญชี ไม่มีค่าใช้จ่ายเพิ่มต่อภาพ</td></tr>
+<tr><td>โฟลเดอร์แชร์ <code>APAT_สื่อ</code></td><td>ที่เก็บคลิปให้ทีมงาน</td><td>หลังเปิดเครื่องใหม่อาจต้องเชื่อมต่ออีกครั้ง ผู้ช่วยทำให้ได้</td></tr>
+</table>
+
+<h2>วิธีเปิดผู้ช่วย</h2>
+<ol>
+<li>เปิดโปรแกรม Terminal บนเครื่องทำคลิป</li>
+<li>พิมพ์ <code>cd ~/Documents/KAIZEN</code> แล้วกด Enter</li>
+<li>พิมพ์ <code>claude</code> แล้วกด Enter</li>
+<li>พิมพ์ข้อความเป็นภาษาไทยได้เลย ผู้ช่วยจะตอบเป็นภาษาไทย</li>
+</ol>
+<div class="say"><b class="t">ลองพิมพ์ประโยคแรก</b><span>สวัสดี ผมจะทำคลิปอบรม APAT แบบ v3 เรื่องใหม่ ช่วยบอกหน่อยว่าตอนนี้มีคลิปอะไรอยู่แล้วบ้าง และต้องเตรียมอะไร</span></div>
+
+<h2>วิธีพูดกับผู้ช่วยให้ได้งานดี</h2>
+<ul>
+<li><b>บอกเป้าหมาย และบอกว่าแบบไหนถึงเรียกว่าเสร็จ</b> เช่น "ทำคลิปเรื่อง 5ส ยาวไม่เกิน 4 นาที สำหรับพนักงาน L1 ถึง L2"</li>
+<li><b>ติเป็นจุด</b> บอกชื่อเรื่อง ฉากหรือนาที และสิ่งที่ผิด เช่น "Smart Leader นาทีที่ 1 พี่ต้นพูดช้าไป"</li>
+<li><b>ถามความคืบหน้าได้ตลอด</b> พิมพ์ว่า "เสร็จยัง" หรือ "เหลืออีกนานไหม"</li>
+<li><b>ต้องไปทำอย่างอื่นหรือปิดเครื่อง</b> พิมพ์ว่า "หยุดไว้ก่อน" แล้วกลับมาพิมพ์ "ทำต่อ"</li>
+</ul>
+<div class="warn"><b class="t">ห้ามทำ</b>ห้ามพิมพ์รหัส key ของ ElevenLabs หรือบริการใดลงในช่องแชต รหัสทั้งหมดเก็บในไฟล์ <code>.env</code> ถ้าต้องเปลี่ยนรหัส ให้บอกผู้ช่วยว่า "เตรียมไฟล์ .env ให้หน่อย" แล้วเปิดไฟล์นั้นใส่เอง</div>
+</section>
+
+<section>
+<h1>5. ชุดคำสั่ง apat-media</h1>
+<p class="lead">คำสั่งลัดคือขั้นตอนงานที่บันทึกไว้ในเครื่องแล้ว พิมพ์ชื่อคำสั่งครั้งเดียว ผู้ช่วยจะทำตามลำดับเดิมทุกครั้ง ใช้กฎเดียวกันทุกครั้ง และหยุดถามคุณที่จุดตรวจเสมอ</p>
+<p><b>ครั้งแรกของแต่ละเครื่อง</b> พิมพ์ <code>/setup-apat-media</code> ผู้ช่วยจะตรวจว่าเครื่องพร้อม แล้วติดตั้งกฎการใช้งานของทีม จากนั้นเปิด session ใหม่ <b>ทุกครั้งที่เริ่มงาน</b> พิมพ์ <code>/apat-media-factory</code> ผู้ช่วยจะบอกสถานะคลิปทั้งหมด แล้วพาไปยังคำสั่งที่ตรงกับงาน หรือจะเรียกคำสั่งในตารางนี้โดยตรงก็ได้ ให้พิมพ์ <code>/</code> ชื่อคำสั่ง ตามด้วยรายละเอียดเป็นภาษาไทย</p>
+<p class="small">ชุดคำสั่งเก็บไว้ใน GitHub ชื่อ apat-media ถ้าจะติดตั้งบนเครื่องใหม่ ให้ทำตาม README ในนั้น ถ้าต้องการอัปเดต ให้บอกผู้ช่วยว่า "อัปเดตชุดคำสั่ง apat-media"</p>
+<table>
+<tr><th style="width:22%">คำสั่ง</th><th style="width:30%">ใช้เมื่อ</th><th style="width:28%">หยุดให้คุณตรวจตอน</th><th>ตัวอย่างที่พิมพ์</th></tr>
+<tr><td><code>/apat-new-clip</code><br>ทำคลิปใหม่</td><td>มีเนื้อหาใหม่ อยากได้คลิปเรื่องใหม่ทั้งเรื่อง</td><td>1 บทเสร็จ<br>2 ตัวอย่างฉากแรก<br>3 คลิปเต็มเรื่อง</td><td>/apat-new-clip เรื่อง 5ส จากไฟล์ inputs/5s/เนื้อหา.txt ผู้ชม L1–L2 ยาว 4 นาที ใช้นนท์กับพี่ต้น</td></tr>
+<tr><td><code>/apat-edit-clip</code><br>แก้คลิป</td><td>ดูแล้วเจอจุดผิด เช่น พูดผิด อ่านชื่อผิด ท่าไม่เหมาะ ของประกอบผิด</td><td>ก่อนแก้ (ทวนว่าเข้าใจถูกจุด) และหลังแก้ (ให้ดูวินาทีที่เปลี่ยน)</td><td>/apat-edit-clip Smart Leader นาที 1:20 พี่ต้นพูดตัวเลขผิด ต้องเป็น 3 ขั้นตอน</td></tr>
+<tr><td><code>/apat-new-pose</code><br>วาดท่าใหม่</td><td>อยากได้ท่าทางที่ยังไม่มีใน 11 ท่า หรือท่าเดิมดูไม่เหมือน</td><td>เลือกแบบท่า ดูภาพนนท์ก่อนวาดคนอื่น และดูคลิปทดสอบท่า</td><td>/apat-new-pose ท่าไหว้ขอบคุณ ใช้ตอนปิดเรื่อง</td></tr>
+<tr><td><code>/apat-deliver</code><br>ส่งไฟล์</td><td>คลิปผ่านแล้ว ต้องส่งให้ทีม</td><td>ก่อนส่ง ผู้ช่วยจะถามยืนยันทุกครั้ง</td><td>/apat-deliver ส่ง Smart Leader ที่แก้แล้ว</td></tr>
+<tr><td><code>/apat-media-help</code><br>ขอความช่วยเหลือ</td><td>ไม่แน่ใจว่าจะใช้คำสั่งไหน อยากรู้กฎ หรือติดปัญหา</td><td>ไม่ได้ทำงานแทน ตอบคำถามแล้วเสนอคำสั่งที่ควรใช้</td><td>/apat-media-help ส่งไฟล์แล้วแต่ทีมยังเห็นคลิปเก่า</td></tr>
+</table>
+<h2>คำสั่งลัดช่วยอะไร</h2>
+<ul>
+<li><b>ไม่ลืมขั้นตอน</b> เช่น เพิ่มคำอ่านชื่อเฉพาะก่อนอัดเสียง ตรวจอัตโนมัติก่อนส่ง และส่งครบทั้ง 4 ที่</li>
+<li><b>ไม่เปลืองโควตา</b> แก้ประโยคเดียว ระบบอัดเสียงใหม่เฉพาะประโยคนั้น และสร้างคลิปใหม่เฉพาะเรื่องที่เปลี่ยน</li>
+<li><b>ผลงานเหมือนชุดที่อนุมัติแล้ว</b> น้ำเสียง เพลง การขยับ และสีหมวก ใช้ค่าเดิมของชุด v3</li>
+<li><b>มีหน้าเว็บประกอบ</b> ดูตัวอย่างการใช้คำสั่ง และท่าทางตัวละครทุกท่าแบบขยับได้ ในลิงก์ที่แชร์ให้ทีม</li>
+</ul>
+<div class="warn"><b class="t">ทุกจุดตรวจต้องมีคนตัดสิน</b>ผู้ช่วยฟังเสียงเองไม่ได้ เรื่องน้ำเสียงและคำอ่านต้องให้คนฟัง ถ้ายังไม่แน่ใจ ตอบว่า "ยังไม่ผ่าน" แล้วบอกจุดที่ไม่ชอบ ผู้ช่วยจะแก้แล้วกลับมาถามใหม่</div>
+</section>
+
+<section>
+<h1>6. ทำคลิปใหม่ทีละขั้น</h1>
+
+<h2><span class="num">1</span>เตรียมเนื้อหา</h2>
+<p>เขียนสิ่งที่ต้องสอนลงไฟล์ข้อความธรรมดา ไม่ต้องแต่งเป็นบทพูด ขอแค่ครบและถูกต้อง</p>
+<ul>
+<li>ชื่อเรื่อง กลุ่มผู้ชม (ระดับไหน ฝ่ายไหน) และความยาวที่ต้องการ</li>
+<li>ประเด็นที่ต้องจำ ชื่อขั้นตอน คำย่อ กฎ และข้อควรระวังด้านความปลอดภัย</li>
+<li>ตัวเลขทุกตัว พร้อมบอกว่าตัวไหนเป็นข้อมูลจริง ตัวไหนเป็นตัวอย่างสมมติ</li>
+<li>ตัวละครที่อยากให้อยู่ในเรื่อง และแต่ละคนอยู่ระดับไหน</li>
+</ul>
+<div class="warn"><b class="t">สำคัญ</b>ผู้ช่วยถูกสั่งไม่ให้แต่งข้อเท็จจริงเพิ่มเอง ถ้าเนื้อหาที่ให้ไปขาด บทที่ได้ก็จะขาด ถ้าเนื้อหาผิด บทก็จะผิดตาม</div>
+
+<h2><span class="num">2</span>ให้ผู้ช่วยเขียนบท แล้วตรวจ</h2>
+<div class="say"><b class="t">พิมพ์บอกผู้ช่วย</b><span>ทำคลิป v3 เรื่องใหม่ชื่อ "…" จากเนื้อหาในไฟล์ … ผู้ชมคือ … ยาวราว … นาที ใช้ตัวละคร … เขียนบทตามกฎเดิมของชุด v3 ให้คุยกันสนุก แล้วเอาบทมาให้ผมตรวจก่อนทำเสียง</span></div>
+<p>ผู้ช่วยจะส่งบทมาเป็นฉาก แต่ละฉากมีหัวข้อบนจอ คนพูด คำพูด และอารมณ์ของประโยค ให้ตรวจตามนี้</p>
+<ul class="chk">
+<li>ประเด็นที่ต้องสอนอยู่ครบ ไม่มีข้อไหนหาย (นับจำนวนขั้นตอนเทียบกับเนื้อหา)</li>
+<li>ตัวเลข ชื่อระดับ ชื่อขั้นตอน ถูกต้องทุกตัว</li>
+<li>คำเตือนด้านความปลอดภัยและคุณภาพ พูดด้วยน้ำเสียงจริงจัง ไม่เล่นมุก</li>
+<li>คำพูดเหมาะกับวัฒนธรรมบริษัท ไม่มีมุกที่อาจทำให้ใครไม่สบายใจ</li>
+<li>ตัวเลขเป็นเลขอารบิกทั้งหมด ไม่มีเลขไทย</li>
+</ul>
+
+<h2><span class="num">3</span>ขอดูตัวอย่าง 1 ฉาก</h2>
+<div class="say"><b class="t">พิมพ์บอกผู้ช่วย</b><span>บทผ่านแล้ว ทำตัวอย่างฉากแรกให้ดูก่อน 1 ฉาก ยังไม่ต้องทำทั้งเรื่อง</span></div>
+<p>เปิดไฟล์ตัวอย่างแล้วตัดสิน 4 เรื่องนี้ ถ้าเรื่องไหนไม่ใช่ ให้บอกตอนนี้ จะแก้ได้เร็วและไม่เปลืองโควตาเสียง</p>
+<table>
+<tr><th style="width:26%">เรื่อง</th><th>ค่าที่ทีมงานอนุมัติไว้ในชุด v3</th></tr>
+<tr><td>น้ำเสียง</td><td>คุยกันสนุก มีอารมณ์ ไม่อ่านเรียบ ๆ</td></tr>
+<tr><td>เสียงเพลง</td><td>เบากว่าเสียงพูดชัดเจน ฟังคำพูดได้สบาย</td></tr>
+<tr><td>การขยับ</td><td>ตัวละครไม่เด้งตอนพูด ขยับแค่ปาก แขน และกะพริบตา</td></tr>
+<tr><td>กล้อง</td><td>เข้าใกล้คนพูด ถอยออกเมื่อมีของประกอบ ภาพไม่นิ่งค้าง</td></tr>
+</table>
+
+<h2><span class="num">4</span><span class="num" style="margin-left:-1mm">5</span>ทำเสียงทั้งเรื่อง จัดฉาก และสร้างคลิป</h2>
+<div class="say"><b class="t">พิมพ์บอกผู้ช่วย</b><span>ตัวอย่างผ่านแล้ว ทำให้เสร็จทั้งเรื่องได้เลย เสร็จแล้วบอกด้วย</span></div>
+<p>ผู้ช่วยจะบอกเวลาที่ต้องรอ ระหว่างนี้ปล่อยให้ทำงานได้ ถ้าเครื่องดับหรือโปรแกรมหลุด เปิดใหม่แล้วพิมพ์ว่า "ทำต่อ" ระบบจะข้ามส่วนที่เสร็จแล้วและทำต่อจากจุดที่ค้าง</p>
+<h3>ผู้ช่วยทำอะไรในขั้นนี้</h3>
+<table>
+<tr><th style="width:24%">งาน</th><th>รายละเอียด</th><th style="width:30%">คุณต้องทำอะไร</th></tr>
+<tr><td>อัดเสียง</td><td>อัดทุกประโยคด้วยเสียงประจำตัวละคร ปรับความดังให้เท่ากัน และตัดช่วงเงียบที่ยาวเกิน</td><td>ไม่ต้องทำ</td></tr>
+<tr><td>จัดฉาก</td><td>เลือกฉากหลัง วางตัวละคร กำหนดของประกอบและการ์ดให้ขึ้นตรงกับคำพูด</td><td>บอกถ้าอยากได้ฉากหรือของประกอบเฉพาะ</td></tr>
+<tr><td>วาดภาพที่ยังไม่มี</td><td>ของประกอบใหม่ หรือท่าทางใหม่ของตัวละคร</td><td>ดูภาพที่วาดใหม่ทุกภาพ</td></tr>
+<tr><td>สร้างคลิป</td><td>รวมภาพ เสียง เพลง และคำบรรยายเป็นไฟล์วิดีโอแนวตั้ง 1080×1920</td><td>รอ ผู้ช่วยจะแจ้งเมื่อเสร็จ</td></tr>
+</table>
+
+<h3>ฉากหลังที่มีให้ใช้แล้ว</h3>
+<p>ทุกฉากวาดในสไตล์เดียวกัน เลือกใช้ได้เลยโดยไม่ต้องวาดใหม่ ถ้าต้องการสถานที่อื่น ให้บอกผู้ช่วยวาดเพิ่มและขอดูภาพก่อน</p>
+<div class="bgs">
+  <figure><img src="img/bg_exterior_logo.jpg"><figcaption>หน้าโรงงาน</figcaption></figure>
+  <figure><img src="img/bg_cnc_line.jpg"><figcaption>ไลน์ CNC</figcaption></figure>
+  <figure><img src="img/bg_workbench.jpg"><figcaption>โต๊ะทำงานช่าง</figcaption></figure>
+  <figure><img src="img/bg_qc_room.jpg"><figcaption>ห้อง QC</figcaption></figure>
+</div>
+<div class="bgs">
+  <figure><img src="img/bg_training_room.jpg"><figcaption>ห้องอบรม</figcaption></figure>
+  <figure><img src="img/bg_office.jpg"><figcaption>สำนักงาน</figcaption></figure>
+  <figure><img src="img/bg_meeting_room.jpg"><figcaption>ห้องประชุม</figcaption></figure>
+  <figure><div class="cardbg">การ์ดสรุป<br>เต็มจอ</div><figcaption>การ์ดรายการ</figcaption></figure>
+</div>
+
+<div class="ok"><b class="t">เรื่องเสียงที่ควรรู้</b>ประโยคที่อัดแล้วจะถูกเก็บไว้ ถ้าแก้บทเพียงบางประโยค ระบบจะอัดใหม่เฉพาะประโยคที่เปลี่ยน จึงไม่เสียโควตาซ้ำทั้งเรื่อง</div>
+</section>
+
+<section>
+<h1>7. ตรวจงานและส่งไฟล์</h1>
+<h2><span class="num">6</span>ตรวจงาน 2 ชั้น</h2>
+<h3>ชั้นที่ 1 ผู้ช่วยตรวจอัตโนมัติ</h3>
+<div class="say"><b class="t">พิมพ์บอกผู้ช่วย</b><span>รันสคริปต์ตรวจก่อนส่งให้ครบทุกข้อ รวมตรวจจากคลิปที่สร้างแล้วและตรวจคำอ่าน แล้วสรุปผลให้หน่อย</span></div>
+<table>
+<tr><th style="width:30%">สิ่งที่ตรวจ</th><th>จับปัญหาแบบไหน (เคยเกิดจริงทุกข้อ)</th></tr>
+<tr><td>กฎของงาน</td><td>มีเลขไทยหลุดเข้ามาในบทหรือบนจอ</td></tr>
+<tr><td>ภาพตัวละคร</td><td>หมวกเปลี่ยนสีชั่วขณะตอนกะพริบตา</td></tr>
+<tr><td>ช่วงเงียบในประโยค</td><td>เสียงพากย์หยุดกลางประโยคนานจนฟังสะดุด</td></tr>
+<tr><td>ภาพกระตุก</td><td>ตัวละครเด้งหรือภาพกระโดดระหว่างพูด</td></tr>
+<tr><td>คำอ่านชื่อเฉพาะ</td><td>อ่าน APAT ว่า "เอแพท" หรือคำว่า Kaizen ไม่ชัดจนฟังไม่ออก</td></tr>
+</table>
+
+<h3>ชั้นที่ 2 คุณดูและฟังเองทั้งเรื่อง</h3>
+<p>เปิดคลิปดูตั้งแต่ต้นจนจบอย่างน้อย 1 รอบ พร้อมเสียง แล้วไล่ตามรายการนี้</p>
+<div class="two">
+<div>
+<ul class="chk">
+<li>APAT อ่านว่า "เอ พี เอ ที"</li>
+<li>Kaizen อ่านว่า "ไคเซ็น" ไม่ใช่ "ไคเส้น"</li>
+<li>ไม่มีประโยคที่เว้นจังหวะแปลก</li>
+<li>เพลงไม่กลบเสียงพูด</li>
+<li>น้ำเสียงเข้ากับเนื้อหา ตอนเตือนฟังจริงจัง</li>
+</ul>
+</div>
+<div>
+<ul class="chk">
+<li>สีหมวกถูกระดับ และไม่เปลี่ยนสีกลางเรื่อง</li>
+<li>ของประกอบและการ์ดขึ้นตรงกับคำพูด</li>
+<li>ข้อความบนจอสะกดถูก ไม่ทับหน้าตัวละคร</li>
+<li>ต้นเรื่องและท้ายเรื่องเล่นเรียบร้อย มีโลโก้</li>
+<li>ให้คนในทีมอีก 1 คนดู ก่อนเผยแพร่</li>
+</ul>
+</div>
+</div>
+<p>เจอจุดต้องแก้ ให้จดชื่อเรื่อง นาที และสิ่งที่ผิด แล้วบอกผู้ช่วยทีเดียวหลายจุด จะได้สร้างคลิปใหม่รอบเดียว</p>
+
+<h2><span class="num">7</span>ส่งไฟล์</h2>
+<div class="say"><b class="t">พิมพ์บอกผู้ช่วย</b><span>ผ่านแล้ว ส่งไฟล์ไปทุกที่ และทำไฟล์ขนาดเล็กสำหรับ LINE ด้วย</span></div>
+<table>
+<tr><th style="width:34%">ที่เก็บ</th><th style="width:30%">ใช้ทำอะไร</th><th>ขนาดต่อเรื่อง</th></tr>
+<tr><td><code>output/V3</code> และแชร์ <code>APAT_สื่อ/V3</code></td><td>ไฟล์เต็ม สำหรับเปิดจอใหญ่หรือเก็บถาวร</td><td>ราว 150 ถึง 310 MB</td></tr>
+<tr><td><code>output/V3-LINE</code> และแชร์ <code>APAT_สื่อ/V3-LINE</code></td><td>ส่งให้ทีมงานดูใน LINE</td><td>ราว 19 ถึง 37 MB</td></tr>
+<tr><td><code>output/V2</code> และแชร์ <code>APAT_สื่อ/V2</code></td><td>คลิปรุ่นเก่า เก็บไว้เหมือนเดิม ห้ามแก้</td><td>ไม่เปลี่ยน</td></tr>
+</table>
+<p class="small">ระบบจะเทียบไฟล์บนโฟลเดอร์แชร์กับต้นฉบับทุกครั้ง ถ้าผู้ช่วยรายงานว่า "แชร์ไม่ได้เชื่อมต่อ" ให้บอกว่า "เชื่อมต่อแชร์แล้วส่งใหม่"</p>
+</section>
+
+<section>
+<h1>8. แก้คลิปที่มีอยู่แล้ว</h1>
+<p>งานส่วนใหญ่หลังจากนี้คือการแก้เล็กน้อย ใช้ประโยคตัวอย่างด้านล่างได้เลย เปลี่ยนชื่อเรื่องและรายละเอียดให้ตรงกับของคุณ</p>
+<table>
+<tr><th style="width:27%">อยากแก้อะไร</th><th>พิมพ์บอกผู้ช่วย</th><th style="width:22%">ผลที่ตามมา</th></tr>
+<tr><td>คำอ่านผิด</td><td>"คลิป Smart Growth ตอนท้ายอ่าน APAT ผิด ให้อ่านว่า เอ พี เอ ที บันทึกไว้ใช้กับทุกคลิปด้วย"</td><td>อัดเสียงใหม่เฉพาะประโยคที่มีคำนั้น</td></tr>
+<tr><td>แก้คำพูดบางประโยค</td><td>"Smart Start ฉาก 3 ประโยคของนนท์ เปลี่ยนเป็น …"</td><td>อัดใหม่ 1 ประโยค และสร้างคลิปเรื่องนั้นใหม่</td></tr>
+<tr><td>จังหวะพูดสะดุด</td><td>"Up-Skill ราวนาทีที่ 2 พี่ต้นเว้นช่วงแปลก แก้เฉพาะจุดนั้น"</td><td>ตัดช่วงเงียบ ไม่ต้องอัดใหม่</td></tr>
+<tr><td>เพลงดังหรือเบาไป</td><td>"ลดเสียงเพลงลงอีกนิด ทำตัวอย่าง 1 ฉากให้ฟังก่อน"</td><td>มีผลทุกเรื่อง ต้องสร้างใหม่ทั้งชุด</td></tr>
+<tr><td>เปลี่ยนระดับตัวละคร</td><td>"เรื่องนี้ให้นนท์เป็น L4 เปลี่ยนสีหมวกให้ตรงนโยบาย"</td><td>สร้างภาพหมวกสีใหม่ แล้วสร้างคลิปใหม่</td></tr>
+<tr><td>เพิ่มของประกอบ</td><td>"ฉาก 5 ตอนพูดถึงเวอร์เนียร์ ให้มีรูปเวอร์เนียร์ขึ้น"</td><td>วาดภาพใหม่ 1 ภาพ</td></tr>
+<tr><td>กำหนดท่าเอง</td><td>"Smart Start ฉาก 1 ประโยคแรกให้นนท์โบกมือ"</td><td>สร้างคลิปเรื่องนั้นใหม่ ไม่ต้องอัดเสียงใหม่</td></tr>
+<tr><td>เพิ่มท่าทางใหม่</td><td>"อยากให้พี่ฟ้ามีท่ากอดอก วาดให้ดูก่อน"</td><td>วาดหลายภาพ ต้องดูและอนุมัติทุกท่า</td></tr>
+<tr><td>ย้อนกลับ</td><td>"ย้อนบทเรื่อง … กลับไปเป็นรุ่นที่อนุมัติ"</td><td>ระบบเก็บประวัติไฟล์ไว้ ย้อนได้</td></tr>
+</table>
+
+<h2>ตัวละครวาดอย่างไร</h2>
+<p>ตัวละครไม่ได้สร้างด้วยวิดีโอสำเร็จรูป แต่วาดเป็นแผ่นภาพ 5 ช่องต่อ 1 ท่า แล้วระบบตัดเป็นเฟรม ใส่โลโก้ เปลี่ยนสีหมวก ทำปากขยับ และทำภาพหลับตาสำหรับกะพริบ</p>
+<img class="sheet" src="img/sheet.jpg">
+<p class="small" style="margin-top:1.5mm">แผ่นภาพท่ายกมืออธิบายของนนท์ ป้ายขาวบนหมวกและหน้าอกคือที่ว่างสำหรับใส่โลโก้จริงทีหลัง</p>
+<div class="warn"><b class="t">เมื่อขอท่าใหม่ ต้องดูผลทุกครั้ง</b>ตัววาดภาพมักหันหน้าตัวละครเอง หรือวาดแขนหลุดกรอบ ให้ขอดูภาพก่อนเสมอ และตรวจว่าหน้ามองตรง แขนครบ ชุดและหมวกถูกต้อง</div>
+</section>
+
+<section>
+<h1>9. กฎที่ห้ามพลาด</h1>
+<p>กฎเหล่านี้ผู้ช่วยบนเครื่องทำคลิปจำไว้แล้ว และบางข้อมีระบบตรวจบังคับ แต่คุณควรรู้ไว้ เพื่อจับได้เมื่อมีอะไรหลุด</p>
+<table>
+<tr><th style="width:5%">ข้อ</th><th style="width:43%">กฎ</th><th>เหตุผล</th></tr>
+<tr><td>1</td><td>ใช้เลขอารบิกเท่านั้น ไม่ใช้เลขไทย ทั้งในบท บนจอ และในเอกสาร</td><td>ข้อกำหนดของงาน มีระบบตรวจอัตโนมัติ</td></tr>
+<tr><td>2</td><td>APAT อ่านว่า "เอ พี เอ ที" และ Kaizen อ่านว่า "ไคเซ็น"</td><td>เป็นชื่อบริษัทและคำหลักของหลักสูตร</td></tr>
+<tr><td>3</td><td>สีหมวกตามประกาศ 028/2566 ชุดเหมือนกันทุกระดับ โลโก้บนพื้นขาวกลางหน้าหมวก</td><td>ภาพต้องตรงกับของจริงในโรงงาน</td></tr>
+<tr><td>4</td><td>OpenRouter ใช้กับงานเสียงเท่านั้น ห้ามใช้ทำภาพ วิดีโอ หรือภาพเคลื่อนไหว แม้เป็นการทดสอบ</td><td>เคยเปลืองค่าใช้จ่ายโดยไม่จำเป็น มีระบบบล็อกอัตโนมัติ</td></tr>
+<tr><td>5</td><td>เสียงพากย์ใช้ ElevenLabs รุ่น v4 และเสียงประจำตัวละครเท่านั้น</td><td>เพื่อให้พนักงานจำเสียงตัวละครได้</td></tr>
+<tr><td>6</td><td>ไม่พิมพ์รหัส key ลงแชต และไม่ส่งรูปพนักงานจริงออกนอกบริษัท</td><td>ความปลอดภัยของข้อมูล</td></tr>
+<tr><td>7</td><td>คลิปรุ่นเก่าใน V2 เก็บไว้เหมือนเดิม ไม่แก้ ไม่ลบ</td><td>ใช้อ้างอิงและยังมีคนใช้อยู่</td></tr>
+<tr><td>8</td><td>ดูตัวอย่าง 1 ฉากก่อนทำทั้งเรื่องหรือทั้งชุด</td><td>ประหยัดเวลาและโควตาเสียง</td></tr>
+<tr><td>9</td><td>ข้อเท็จจริงและตัวเลขมาจากเนื้อหาที่คุณให้เท่านั้น ตัวอย่างสมมติต้องบอกว่าเป็นตัวอย่าง</td><td>คลิปอบรมต้องไม่สอนผิด</td></tr>
+</table>
+
+<h2>เรื่องที่ผู้ช่วยต้องถามคุณก่อนเสมอ</h2>
+<ul>
+<li>การใช้บริการที่คิดเงินตามการใช้ ซึ่งยังไม่เคยอนุมัติ ผู้ช่วยจะบอกค่าใช้จ่ายโดยประมาณก่อน</li>
+<li>การลบไฟล์ ผู้ช่วยจะแสดงรายการให้ดูก่อน ถ้าไฟล์ไหนอธิบายไม่ได้ว่าคืออะไร จะเก็บไว้</li>
+<li>การส่งข้อมูลออกนอกเครื่อง เช่น การเผยแพร่หน้าเว็บ</li>
+</ul>
+<div class="ok"><b class="t">ถ้าผู้ช่วยไม่ถาม</b>ให้หยุดและถามกลับว่า "อันนี้มีค่าใช้จ่ายไหม" หรือ "จะลบอะไรบ้าง ขอดูรายการก่อน" คุณมีสิทธิ์ปฏิเสธได้ทุกครั้ง</div>
+</section>
+
+<section>
+<h1>10. ปัญหาที่พบบ่อย</h1>
+<table>
+<tr><th style="width:30%">อาการ</th><th style="width:30%">สาเหตุที่เคยเจอ</th><th>บอกผู้ช่วยว่า</th></tr>
+<tr><td>คลิปดูนิ่ง ไม่สนุก</td><td>ไม่มีกล้องขยับ หรือบทเป็นการบรรยายยาว</td><td>"ทำให้การเล่ามีชีวิตขึ้น และให้ตัวละครคุยกันสนุกกว่านี้ ทำตัวอย่างให้ดูก่อน"</td></tr>
+<tr><td>ตัวละครเด้งตอนพูด</td><td>ค่าการขยับตอนพูดถูกเปิด หรือดูไฟล์รุ่นเก่าอยู่</td><td>"ตัวละครไม่ต้องเด้งตอนพูด" และถามว่าไฟล์ที่ดูเป็นรุ่นล่าสุดไหม</td></tr>
+<tr><td>หมวกเปลี่ยนสีแวบ ๆ</td><td>ภาพหลับตาเป็นสีหมวกของอีกระดับ</td><td>"หมวกของ … ในเรื่อง … สลับสี ตรวจภาพทุกคนทุกเรื่องด้วย"</td></tr>
+<tr><td>อ่านชื่อเฉพาะผิด</td><td>ระบบเสียงอ่านตัวอังกฤษเอง</td><td>"คำว่า … ให้อ่านว่า … บันทึกไว้ใช้ทุกคลิป"</td></tr>
+<tr><td>พูดแล้วเว้นช่วงแปลก</td><td>ระบบเสียงหยุดกลางประโยค</td><td>"เรื่อง … นาที … เว้นช่วงแปลก แก้เฉพาะจุดนั้น"</td></tr>
+<tr><td>ของประกอบถูกขอบจอตัด</td><td>กล้องเข้าใกล้ขณะมีของอยู่แถวบน</td><td>"ฉาก … ของประกอบโดนตัดตอนกล้องซูม"</td></tr>
+<tr><td>แก้แล้วแต่ยังเห็นของเดิม</td><td>ไฟล์ปลายทางบางที่ยังเป็นรุ่นเก่า</td><td>"ส่งไฟล์รุ่นล่าสุดไปทุกที่ใหม่ แล้วบอกว่าที่ไหนอัปเดตแล้วบ้าง"</td></tr>
+<tr><td>งานค้างเพราะเครื่องดับ</td><td>งานยาวถูกตัดกลางทาง</td><td>"ทำต่อ"</td></tr>
+<tr><td>วาดภาพไม่ได้</td><td>โควตาภาพของ Codex หมดชั่วคราว (ราว 150 ภาพ)</td><td>รอโควตากลับมา แล้วบอก "ทำต่อ"</td></tr>
+<tr><td>ผู้ช่วยทำงานนานมาก</td><td>กำลังสร้างคลิปหลายเรื่อง</td><td>"เสร็จยัง เหลืออีกกี่เรื่อง"</td></tr>
+</table>
+
+<h2>เมื่อไม่แน่ใจ</h2>
+<div class="say"><b class="t">ถามได้เสมอ</b><span>ตอนนี้งานอยู่ขั้นไหน ตรวจอะไรไปแล้วบ้าง และมีอะไรที่ต้องให้ผมตัดสินใจ</span></div>
+<p>ผู้ช่วยถูกตั้งให้รายงานตามจริง รวมถึงบอกว่าส่วนไหนยังไม่ได้ตรวจ ถ้าคำตอบไม่ชัด ให้ถามซ้ำว่า "ตรวจจากไฟล์จริงหรือยัง"</p>
+</section>
+
+<section class="tight">
+<h1>11. ภาคผนวก</h1>
+<h2>ไฟล์อยู่ที่ไหน</h2>
+<table>
+<tr><th style="width:36%">ที่อยู่ในโฟลเดอร์ KAIZEN</th><th>คืออะไร</th></tr>
+<tr><td><code>scripts_v3/</code></td><td>บทของแต่ละเรื่อง และกฎการเขียนบท</td></tr>
+<tr><td><code>assets/voices.json</code></td><td>เสียงประจำตัวละครและระดับเสียง</td></tr>
+<tr><td><code>assets/pronounce.json</code></td><td>ตารางคำอ่าน เช่น APAT และ Kaizen</td></tr>
+<tr><td><code>video/public/assets/char_v3/</code></td><td>ภาพตัวละครทุกท่า ทุกสีหมวก</td></tr>
+<tr><td><code>assets/brand/</code></td><td>โลโก้บริษัท</td></tr>
+<tr><td><code>output/</code></td><td>คลิปที่เสร็จแล้ว แยก V2, V3 และ V3-LINE</td></tr>
+<tr><td><code>docs/manual/</code></td><td>คู่มือฉบับนี้ และไฟล์ต้นฉบับสำหรับแก้ไข</td></tr>
+</table>
+
+<h2>คำสั่งสำหรับคนที่ใช้ Terminal เป็น</h2>
+<p class="small">ไม่จำเป็นต้องใช้ ผู้ช่วยรันให้ได้ทั้งหมด แทน <code>ชื่อเรื่อง</code> ด้วย start, growth, leader, upskill หรือ kaizen</p>
+<table>
+<tr><th style="width:52%">คำสั่ง (รันในโฟลเดอร์ KAIZEN)</th><th>ทำอะไร</th></tr>
+<tr><td><code>.venv/bin/python tools/audio_v3.py ชื่อเรื่อง</code></td><td>ทำเสียงพากย์ อัดเฉพาะประโยคที่เปลี่ยน</td></tr>
+<tr><td><code>tools/render_v3.sh</code></td><td>สร้างคลิป ข้ามเรื่องที่ไม่มีอะไรเปลี่ยน</td></tr>
+<tr><td><code>.venv/bin/python tools/check_v3.py --video --speech</code></td><td>ตรวจก่อนส่งครบทุกข้อ</td></tr>
+<tr><td><code>tools/deliver_v3.sh</code></td><td>ส่งไฟล์เต็ม ไฟล์ LINE และโฟลเดอร์แชร์</td></tr>
+</table>
+<div class="warn"><b class="t">การเพิ่มเรื่องใหม่</b>เครื่องมือชุดนี้รู้จักชื่อเรื่อง 5 เรื่องเดิม เรื่องที่ 6 ต้องลงทะเบียนชื่อในระบบก่อน ให้บอกผู้ช่วยว่า "ลงทะเบียนเรื่องใหม่ชื่อ … ให้ครบทุกเครื่องมือ" อย่าแก้ไฟล์ระบบเอง</div>
+
+<h2>คำศัพท์</h2>
+<div class="two"><div><table><tr><th style="width:30%">คำ</th><th>ความหมาย</th></tr><tr><td>Claude Code</td><td>ผู้ช่วยที่รับคำสั่งเป็นข้อความและทำงานบนเครื่องให้</td></tr><tr><td>บท</td><td>ไฟล์ที่บอกว่าใครพูดอะไร ด้วยอารมณ์ไหน ในฉากไหน</td></tr><tr><td>จัดฉาก</td><td>กำหนดฉากหลัง ตำแหน่งตัวละคร ของประกอบ และจังหวะที่ขึ้น</td></tr><tr><td>เรนเดอร์</td><td>ขั้นตอนที่เครื่องสร้างไฟล์วิดีโอจากบท เสียง และภาพ</td></tr></table></div><div><table><tr><th style="width:30%">คำ</th><th>ความหมาย</th></tr><tr><td>ของประกอบ</td><td>รูปสิ่งของที่ลอยขึ้นมาในฉาก เช่น พัดลม เวอร์เนียร์</td></tr><tr><td>การ์ด</td><td>ฉากเต็มจอที่แสดงรายการสรุป</td></tr><tr><td>โควตา</td><td>ปริมาณที่ใช้บริการได้ตามแพ็กเกจ เช่น จำนวนตัวอักษรของเสียงพากย์</td></tr><tr><td>จุดย้อนกลับ</td><td>สถานะของไฟล์ทั้งหมดที่บันทึกไว้ ชุดที่อนุมัติชื่อ <code>v3-approved</code></td></tr></table></div></div>
+<p class="small">คู่มือนี้เขียนจากงานจริงของคลิปชุด v3 ขั้นตอน "ทำคลิปเรื่องใหม่ตั้งแต่ต้น" อ้างอิงจากวิธีที่ใช้ทำ 5 เรื่องแรก หากพบว่าขั้นตอนไหนไม่ตรงกับที่เจอ ให้บอกผู้ช่วยแก้คู่มือได้</p>
+</section>
+
+</body>
+</html>

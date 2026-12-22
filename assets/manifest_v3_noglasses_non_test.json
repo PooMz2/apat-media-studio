@@ -1,0 +1,20 @@
+[
+ {
+  "id": "char_v3/non_explain_nga",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished 5-frame animation sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same 5 cells in one row, the same poses, the same arm, hand and finger positions, the same mouth shapes, the same eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look exactly like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, looking straight at the viewer, in the same place and size in every frame. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Keep the blank white label on the cap and the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/non_explain_ngb",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished 5-frame animation sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same 5 cells in one row, the same poses, the same arm, hand and finger positions, the same mouth shapes, the same eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look exactly like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, looking straight at the viewer, in the same place and size in every frame. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Keep the blank white label on the cap and the small blank white chest patch. No text."
+ }
+]

@@ -1,0 +1,8 @@
+{
+ "_note": "For each on-screen name: what the transcript of the recorded line must contain (must) and must not contain (never). Transcripts are made with Latin letters switched off, so the model writes the sounds in Thai script. Tones are not reliable in a transcript; 'never' lists only the wrong readings the user has reported.",
+ "APAT": {"must": "เอ\\s*พี\\s*เอ\\s*ที", "never": "แพ[ทตด]|เอแ"},
+ "Kaizen": {"must": "เซ็น|เซน|เซ็ง", "never": "เส้น"},
+ "KAIZEN": {"must": "เซ็น|เซน|เซ็ง", "never": "เส้น"},
+ "Smart Growth": {"must": "โกร|โกล|โก[ธทดต]"},
+ "SMART GROWTH": {"must": "โกร|โกล|โก[ธทดต]"}
+}

@@ -1,0 +1,7 @@
+#!/bin/bash
+# The project's Python on Linux (.venv/bin/python) and on Windows in Git Bash (.venv/Scripts/python.exe).
+# usage: tools/py <script.py> [args...]      e.g. tools/py tools/check_v3.py
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+export PYTHONUTF8=1  # Thai text in every file: never fall back to the Windows code page
+for p in "$ROOT/.venv/bin/python" "$ROOT/.venv/Scripts/python.exe"; do [ -x "$p" ] && exec "$p" "$@"; done
+echo "no .venv in $ROOT: run /setup-apat-media" >&2; exit 1

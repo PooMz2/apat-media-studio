@@ -1,0 +1,38 @@
+[
+ {
+  "id": "char_v3/non_explainL_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character. The SECOND reference picture is a finished 5-frame animation sheet of the same character: match its drawing style, character size, frame size and spacing exactly. Draw a NEW 5-frame animation in ONE row of 5 equal cells, read left to right: he raises his LEFT hand (the hand on the RIGHT side of the picture) to explain something toward the right side of the picture: the mirror image of the gesture in the second reference. Frame 1: relaxed, both arms at his sides, mouth closed in a smile. Frame 2: left forearm starting to lift, hand at hip height. Frame 3: hand at waist height, palm turning up, mouth slightly open. Frame 4: hand at chest height out to the right side of the picture, palm open facing up, mouth open as if talking. Frame 5: the same gesture, hand slightly higher, mouth open wider. He stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached in every frame, never cropped. FULL body from cap to shoes in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames so nothing touches. Same yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters), light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes."
+ },
+ {
+  "id": "char_v3/non_point_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character. The SECOND reference picture is a finished 5-frame animation sheet of the same character: match its drawing style, character size, frame size and spacing exactly. Draw a NEW 5-frame animation in ONE row of 5 equal cells, read left to right: he raises his LEFT arm (on the RIGHT side of the picture) to POINT at something off to the right side of the picture. Frame 1: relaxed, both arms at his sides, mouth closed in a smile. Frame 2: left arm starting to lift, elbow bent, hand at hip height. Frame 3: arm half way up, index finger starting to extend, mouth slightly open. Frame 4: arm stretched out to the right at shoulder height, index finger pointing clearly to the right, mouth open as if talking. Frame 5: the same pointing pose held, mouth open wider. He stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached in every frame, never cropped. FULL body from cap to shoes in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames so nothing touches. Same yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters), light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes."
+ },
+ {
+  "id": "char_v3/non_think_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character. The SECOND reference picture is a finished 5-frame animation sheet of the same character: match its drawing style, character size, frame size and spacing exactly. Draw a NEW 5-frame animation in ONE row of 5 equal cells, read left to right: he brings his RIGHT hand (on the LEFT side of the picture) up to his chin to THINK. Frame 1: relaxed, both arms at his sides, mouth closed in a smile. Frame 2: right forearm lifting, hand at waist height. Frame 3: hand at chest height moving toward the chin, mouth closed. Frame 4: thinking pose, index finger and thumb resting on the chin, the other arm folded across the body supporting the elbow, mouth closed in a small thoughtful line, eyes looking up to the side. Frame 5: the same thinking pose, mouth slightly open as if saying 'hmm'. He stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached in every frame, never cropped. FULL body from cap to shoes in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames so nothing touches. Same yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters), light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes."
+ },
+ {
+  "id": "char_v3/non_thumbs_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character. The SECOND reference picture is a finished 5-frame animation sheet of the same character: match its drawing style, character size, frame size and spacing exactly. Draw a NEW 5-frame animation in ONE row of 5 equal cells, read left to right: he raises his RIGHT hand (on the LEFT side of the picture) to give a THUMBS UP. Frame 1: relaxed, both arms at his sides, mouth closed in a smile. Frame 2: right forearm lifting, hand closing into a fist at waist height. Frame 3: fist at chest height, thumb starting to stick up, mouth slightly open in a smile. Frame 4: clear thumbs-up held at chest height beside the body, thumb pointing straight up, happy open smile. Frame 5: the same thumbs-up pushed slightly forward and higher, bigger happy open smile. He stands facing the viewer in the same place in every frame; only the moving arm, hand and mouth change. IMPORTANT: the eyebrows stay relaxed and in the SAME position in every frame, never raised; the head does not move. The whole arm and hand stay fully visible and attached in every frame, never cropped. FULL body from cap to shoes in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames so nothing touches. Same yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters), light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes."
+ }
+]

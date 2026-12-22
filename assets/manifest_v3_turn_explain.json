@@ -1,0 +1,37 @@
+[
+ {
+  "id": "char_v3/ton_turn_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_turn_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the older male team leader with moustache and glasses), standing and facing the viewer. The SECOND reference picture is a finished 4-frame turnaround of a different character: copy its LAYOUT, its four body angles frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 4 equal cells, read left to right. Frame 1: pure side view facing right, standing still, feet together, arms at sides. Frame 2: turned one third toward the viewer. Frame 3: three-quarter view. Frame 4: fully facing the viewer, exactly like the first reference picture. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap in every frame; when the front of the cap is visible it carries a blank white rectangular fabric label on its centre front (no letters)."
+ },
+ {
+  "id": "char_v3/fa_turn_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fa_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_turn_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the woman with shoulder-length dark hair and blue glasses), standing and facing the viewer. The SECOND reference picture is a finished 4-frame turnaround of a different character: copy its LAYOUT, its four body angles frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 4 equal cells, read left to right. Frame 1: pure side view facing right, standing still, feet together, arms at sides. Frame 2: turned one third toward the viewer. Frame 3: three-quarter view. Frame 4: fully facing the viewer, exactly like the first reference picture. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. A yellow cloth baseball cap in every frame; when the front of the cap is visible it carries a blank white rectangular fabric label on its centre front (no letters)."
+ },
+ {
+  "id": "char_v3/may_turn_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/may_base.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_turn_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture is the character to draw (the young woman with a brown ponytail and glasses), standing and facing the viewer. The SECOND reference picture is a finished 4-frame turnaround of a different character: copy its LAYOUT, its four body angles frame by frame, its frame size and spacing EXACTLY, but draw the character from the first picture instead. ONE row of 4 equal cells, read left to right. Frame 1: pure side view facing right, standing still, feet together, arms at sides. Frame 2: turned one third toward the viewer. Frame 3: three-quarter view. Frame 4: fully facing the viewer, exactly like the first reference picture. FULL body in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Clothes: light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes. No cap, no hat."
+ },
+ {
+  "id": "char_v3/non_explain_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap.png"
+  ],
+  "prompt": "A 5-frame animation of this character raising his right hand to explain something, in ONE row of 5 equal cells, read left to right. He stands facing the viewer in the same place in every frame; only the arm, hand and face change. Frame 1: standing relaxed, both arms at his sides, mouth closed in a smile, exactly like the reference picture. Frame 2: right forearm starting to lift, elbow bending, hand at hip height. Frame 3: forearm half way up, hand at waist height, palm turning upward, mouth slightly open. Frame 4: hand at chest height, palm open and facing up toward the side in a friendly explaining gesture, mouth open as if talking. Frame 5: the same explaining gesture held, hand slightly higher and further out, mouth open wider, eyebrows raised. The whole arm and hand stay fully visible and attached in every frame, never cropped. FULL body from cap to shoes in every frame, same height in every cell, feet on the same invisible baseline, generous green space between frames. Same yellow cloth baseball cap with a blank white rectangular fabric label on its centre front (no letters), light blue short-sleeve shirt with dark navy collar, thin navy line across the chest, small blank white chest patch, very dark navy trousers, black shoes."
+ }
+]

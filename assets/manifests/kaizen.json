@@ -1,0 +1,461 @@
+[
+ {
+  "id": "kaizen/worker_think",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Worried and unsure, one hand on chin, the other holding a clipboard with a blank form, eyebrows raised, facing slightly right."
+ },
+ {
+  "id": "kaizen/worker_notebook",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Writing in a small open notebook with a pencil, focused, facing slightly right."
+ },
+ {
+  "id": "kaizen/worker_ask",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Talking politely with one open hand raised in a questioning gesture, small notebook in the other hand, curious face, facing right."
+ },
+ {
+  "id": "kaizen/worker_idea",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Excited realisation, index finger raised up, big smile, eyes bright, facing slightly right."
+ },
+ {
+  "id": "kaizen/worker_point",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Pointing to the right with arm outstretched, determined smile, facing right."
+ },
+ {
+  "id": "kaizen/worker_walk",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Walking confidently mid-stride to the right, holding an open notebook, happy confident smile, side three-quarter view facing right."
+ },
+ {
+  "id": "kaizen/worker_thumbs",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Big happy smile giving a thumbs up with one hand, facing slightly right."
+ },
+ {
+  "id": "kaizen/worker_bend",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Bending forward at the waist and reaching down low to pick something up from the floor, slightly strained face, facing right."
+ },
+ {
+  "id": "kaizen/worker_present",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Presenting proudly, one open palm extended to the right as if showing a chart, confident smile, facing slightly right."
+ },
+ {
+  "id": "kaizen/worker_surprised",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Surprised, both hands raised near the face, mouth open in an 'oh!', facing slightly right."
+ },
+ {
+  "id": "kaizen/worker_holdpart",
+  "kind": "char",
+  "refs": [
+   "worker_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Non, the young worker from the references (orange hard hat with APAT, round glasses, dark bob hair, teal work jacket with lime reflective stripes, blank white ID card, dark navy trousers, dark shoes). Holding up a shiny round machined metal flange part in both hands and looking at it with a puzzled frown, facing slightly right."
+ },
+ {
+  "id": "kaizen/lead_point",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Ton, the team leader from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes, blank cream ID badge, dark trousers, dark shoes). Pointing forward to the left with arm outstretched, encouraging confident smile, facing left."
+ },
+ {
+  "id": "kaizen/lead_explain",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Ton, the team leader from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes, blank cream ID badge, dark trousers, dark shoes). Explaining kindly with one open hand gesture, mouth open talking, facing slightly left."
+ },
+ {
+  "id": "kaizen/lead_thumbs",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Ton, the team leader from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes, blank cream ID badge, dark trousers, dark shoes). Proud smile giving a thumbs up, facing slightly left."
+ },
+ {
+  "id": "kaizen/lead_clipboard",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Ton, the team leader from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes, blank cream ID badge, dark trousers, dark shoes). Holding a clipboard against his chest and nodding thoughtfully, facing slightly left."
+ },
+ {
+  "id": "kaizen/lead_proud",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Ton, the team leader from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes, blank cream ID badge, dark trousers, dark shoes). Arms crossed, proud warm smile, facing front."
+ },
+ {
+  "id": "kaizen/lead_stop",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Ton, the team leader from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes, blank cream ID badge, dark trousers, dark shoes). Serious careful face, raising one palm forward in a firm 'wait, be careful' gesture, facing left."
+ },
+ {
+  "id": "kaizen/lead_walk",
+  "kind": "char",
+  "refs": [
+   "lead_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Ton, the team leader from the references (white hard hat with APAT, round glasses, short dark hair, small moustache, tan skin, navy blue work jacket with orange and white stripes, blank cream ID badge, dark trousers, dark shoes). Walking mid-stride to the right and gesturing forward with one hand as if leading the way, smiling, side three-quarter view facing right."
+ },
+ {
+  "id": "kaizen/may_laptop",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May, the office planner from the references (no hard hat, dark brown low ponytail with side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with blank ID card, dark navy trousers, dark flat shoes). Holding an open laptop in one arm and looking at it stressed, slight frown, facing right."
+ },
+ {
+  "id": "kaizen/may_phone",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May, the office planner from the references (no hard hat, dark brown low ponytail with side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with blank ID card, dark navy trousers, dark flat shoes). Talking on a mobile phone held to her ear, worried face, other hand holding papers, facing right."
+ },
+ {
+  "id": "kaizen/may_frustrated",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May, the office planner from the references (no hard hat, dark brown low ponytail with side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with blank ID card, dark navy trousers, dark flat shoes). Holding a messy stack of papers, sighing with a tired frustrated face, facing slightly right."
+ },
+ {
+  "id": "kaizen/may_explain",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May, the office planner from the references (no hard hat, dark brown low ponytail with side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with blank ID card, dark navy trousers, dark flat shoes). Talking with one open hand gesture, friendly, facing right."
+ },
+ {
+  "id": "kaizen/may_happy",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May, the office planner from the references (no hard hat, dark brown low ponytail with side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with blank ID card, dark navy trousers, dark flat shoes). Cheerful big smile, holding a tablet in one arm and giving a thumbs up with the other hand, facing slightly right."
+ },
+ {
+  "id": "kaizen/may_think",
+  "kind": "char",
+  "refs": [
+   "may_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "May, the office planner from the references (no hard hat, dark brown low ponytail with side fringe, round glasses, cream-white long-sleeve shirt under a teal sleeveless APAT vest, lanyard with blank ID card, dark navy trousers, dark flat shoes). Thinking, one hand on chin, looking up, facing slightly right."
+ },
+ {
+  "id": "kaizen/fa_inspect",
+  "kind": "char",
+  "refs": [
+   "fa_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Fah, the QC senior from the references (light blue hard hat with APAT, shoulder-length dark hair, round glasses, white QC lab coat with light blue collar over a teal shirt, blank badge, dark navy trousers, dark shoes). Holding a round machined metal part in one hand and a digital caliper in the other, examining it carefully, facing left."
+ },
+ {
+  "id": "kaizen/fa_explain",
+  "kind": "char",
+  "refs": [
+   "fa_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Fah, the QC senior from the references (light blue hard hat with APAT, shoulder-length dark hair, round glasses, white QC lab coat with light blue collar over a teal shirt, blank badge, dark navy trousers, dark shoes). Explaining with one open hand gesture, calm confident face, facing left."
+ },
+ {
+  "id": "kaizen/fa_tablet",
+  "kind": "char",
+  "refs": [
+   "fa_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Fah, the QC senior from the references (light blue hard hat with APAT, shoulder-length dark hair, round glasses, white QC lab coat with light blue collar over a teal shirt, blank badge, dark navy trousers, dark shoes). Holding a tablet turned outward to show its screen (screen shows a simple bar chart), facing left."
+ },
+ {
+  "id": "kaizen/fa_happy",
+  "kind": "char",
+  "refs": [
+   "fa_canon.jpg",
+   "chars_closeup.jpg"
+  ],
+  "prompt": "Fah, the QC senior from the references (light blue hard hat with APAT, shoulder-length dark hair, round glasses, white QC lab coat with light blue collar over a teal shirt, blank badge, dark navy trousers, dark shoes). Happy smile giving a thumbs up, facing slightly left."
+ },
+ {
+  "id": "kaizen/form",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A clipboard holding a blank improvement proposal form with empty boxes and lines, a yellow pencil on it. No writing."
+ },
+ {
+  "id": "kaizen/invention",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A wildly complicated imaginary invention machine: tangled gears, robot arms, coiled tubes, springs, blinking lamps, a funnel on top, looks over-engineered and silly."
+ },
+ {
+  "id": "kaizen/oldsign",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A faded old rectangular wall sign board, blank (no text), with a paint brush and three paint swatches (yellow, teal, orange) beside it."
+ },
+ {
+  "id": "kaizen/ng_part",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A round machined steel flange part with a red circular badge containing a white X mark, showing it is a rejected defective part."
+ },
+ {
+  "id": "kaizen/notebook",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "An open spiral notebook with neat handwritten scribble lines (no readable letters) and a pencil lying on it."
+ },
+ {
+  "id": "kaizen/air_leak",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A grey compressed-air pipe with a brass joint that is leaking: white puffs of air with motion lines spray out of the joint."
+ },
+ {
+  "id": "kaizen/fan",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A teal standing pedestal electric fan seen from the front three-quarter, metal guard, round base."
+ },
+ {
+  "id": "kaizen/consumables",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "An overflowing teal waste bin with too many used work gloves, cloth rags and spray cans piled on top and spilling out."
+ },
+ {
+  "id": "kaizen/calendar",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A wall calendar showing a two-week grid, the days ticked with green check marks, no letters or numbers."
+ },
+ {
+  "id": "kaizen/monitor",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A computer monitor on a stand with many overlapping spreadsheet windows and charts open at once on the screen, cluttered, no readable text."
+ },
+ {
+  "id": "kaizen/papers",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A messy stack of printed planning sheets with red pen correction marks and crossed-out lines, a few sheets sliding off."
+ },
+ {
+  "id": "kaizen/endmill",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A close-up of a worn CNC end mill cutting tool: silver spiral flutes with a chipped, dull tip, small sparks of wear marked by a red circle."
+ },
+ {
+  "id": "kaizen/counter",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A small industrial digital counter box with a green LED display showing 0000 and a red warning lamp, mounted on a bracket."
+ },
+ {
+  "id": "kaizen/wi_book",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A thick blue ring binder manual standing upright, with big white letters 'WI' on the cover."
+ },
+ {
+  "id": "kaizen/board",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A cork notice board covered with many colourful sticky notes (yellow, teal, orange, white), no writing on the notes."
+ },
+ {
+  "id": "kaizen/checksheet",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A clipboard holding a check sheet with a grid of tally marks and small ticks, a pen clipped on top, no readable words."
+ },
+ {
+  "id": "kaizen/material_cart",
+  "kind": "prop",
+  "refs": [
+   "prop_toolboard.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "An empty steel material trolley with an empty blue plastic parts bin on it, waiting, a small hourglass sitting on top."
+ },
+ {
+  "id": "kaizen/icon_bulb",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A glowing golden light bulb with warm light inside."
+ },
+ {
+  "id": "kaizen/icon_question",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A big glossy golden question mark."
+ },
+ {
+  "id": "kaizen/icon_target",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A round red-and-white target board with a golden arrow hitting the centre."
+ },
+ {
+  "id": "kaizen/icon_shield",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A glossy teal shield with a golden check mark on it."
+ },
+ {
+  "id": "kaizen/icon_hourglass",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A glossy golden hourglass with teal sand."
+ },
+ {
+  "id": "kaizen/icon_network",
+  "kind": "icon",
+  "refs": [
+   "card_bolt.jpg",
+   "card_trophy.jpg"
+  ],
+  "prompt": "A glossy teal globe surrounded by golden connected nodes and lines, showing spreading out."
+ }
+]

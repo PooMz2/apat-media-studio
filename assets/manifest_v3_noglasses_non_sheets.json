@@ -1,0 +1,101 @@
+[
+ {
+  "id": "char_v3/non_explainL_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_explainL_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_point_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_point_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_think_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_think_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_thumbs_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_thumbs_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_surprise_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_surprise_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_cheer_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_cheer_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_hips_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_hips_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_wave_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_wave_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_realize_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_realize_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. The head faces the viewer STRAIGHT ON in a symmetric front view in EVERY frame, the cap brim points straight at the viewer, both ears equally visible; the head is NOT turned, NOT tilted and does not move. FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_walk_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_walk2_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. Keep each frame's head direction and body direction EXACTLY as in the SECOND picture (side views stay side views, front views stay front views). FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ },
+ {
+  "id": "char_v3/non_turn_ng",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cap_nga.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/non_turn_sheet.png"
+  ],
+  "prompt": "The FIRST reference picture shows the character WITHOUT glasses: this is how his face must look. The SECOND reference picture is a finished animation sprite sheet of the same character, but wearing glasses. Redraw the SECOND picture EXACTLY, frame by frame: the same number of frames in the same layout and order, the same poses, the same arm, hand, leg and finger positions, the same mouth shapes and eyebrows, the same cap, clothes, colours, proportions, frame size, spacing and art style. The ONLY change: he does NOT wear glasses in any frame. No frames, no lenses, no marks on the nose or beside the eyes. His bare eyes look like in the FIRST picture: big round friendly cartoon eyes, dark navy irises with white highlights, in the same place and size as the eyes in the SECOND picture. Keep each frame's head direction and body direction EXACTLY as in the SECOND picture (side views stay side views, front views stay front views). FULL body from cap to shoes in every frame, same height in every frame, feet on the same invisible baseline, generous green space between frames so nothing touches. Keep the blank white label on the cap and the small blank white chest patch where they are visible. No text."
+ }
+]

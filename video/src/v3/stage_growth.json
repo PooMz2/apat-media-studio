@@ -1,0 +1,302 @@
+{
+ "skins": {
+  "non": "non-L3"
+ },
+ "scenes": {
+  "1": {
+   "bg": "cnc_line",
+   "props": [
+    {
+     "src": "growth/cnc.png",
+     "x": 200,
+     "y": 590,
+     "w": 200,
+     "at": 2.02,
+     "label": "CNC"
+    },
+    {
+     "src": "growth/laptop.png",
+     "x": 540,
+     "y": 590,
+     "w": 200,
+     "at": 7.29,
+     "label": "Office"
+    },
+    {
+     "src": "growth/bulb.png",
+     "x": 880,
+     "y": 590,
+     "w": 200,
+     "at": 17.21,
+     "label": "พัฒนาได้"
+    }
+   ]
+  },
+  "2": {
+   "bg": "training_room",
+   "props": [
+    {
+     "src": "growth/hero_gear.png",
+     "x": 290,
+     "y": 590,
+     "w": 210,
+     "at": 10.89,
+     "label": "Kaizen 2 เรื่อง"
+    },
+    {
+     "src": "growth/hero_book.png",
+     "x": 790,
+     "y": 590,
+     "w": 210,
+     "at": 14.1,
+     "label": "Upskill 2 เรื่อง"
+    },
+    {
+     "src": "growth/hero_four.png",
+     "x": 540,
+     "y": 1080,
+     "w": 240,
+     "at": 2.44,
+     "label": "ภารกิจ 4 เรื่อง"
+    }
+   ]
+  },
+  "3": {
+   "bg": "cnc_line",
+   "props": [
+    {
+     "src": "growth/fan.png",
+     "x": 220,
+     "y": 590,
+     "w": 200,
+     "at": 2.38,
+     "label": "พัดลม"
+    },
+    {
+     "src": "kaizen/air_leak.png",
+     "x": 860,
+     "y": 590,
+     "w": 200,
+     "at": 5.32,
+     "label": "ลมอัดรั่ว"
+    },
+    {
+     "src": "growth/tap.png",
+     "x": 540,
+     "y": 590,
+     "w": 200,
+     "at": 17.11,
+     "label": "น้ำ"
+    }
+   ]
+  },
+  "4": {
+   "bg": "workbench",
+   "props": [
+    {
+     "src": "growth/warning.png",
+     "x": 290,
+     "y": 590,
+     "w": 210,
+     "at": 5.25,
+     "label": "ดูป้ายก่อน"
+    },
+    {
+     "src": "kaizen/notebook.png",
+     "x": 790,
+     "y": 590,
+     "w": 210,
+     "at": 10.86,
+     "label": "บันทึกข้อมูล"
+    },
+    {
+     "src": "growth/hero_shield.png",
+     "x": 540,
+     "y": 1080,
+     "w": 230,
+     "at": 17.77,
+     "label": "ปลอดภัย"
+    }
+   ]
+  },
+  "5": {
+   "bg": "qc_room",
+   "props": [
+    {
+     "src": "growth/ng_bin.png",
+     "x": 200,
+     "y": 600,
+     "w": 210,
+     "at": 7.52,
+     "label": "ลดงานเสีย"
+    },
+    {
+     "src": "kaizen/papers.png",
+     "x": 540,
+     "y": 600,
+     "w": 210,
+     "at": 19.23,
+     "label": "ลดการกรอกข้อมูลซ้ำ"
+    },
+    {
+     "src": "leader/chart_up.png",
+     "x": 880,
+     "y": 600,
+     "w": 210,
+     "at": 26.79,
+     "label": "วัดผลได้"
+    }
+   ]
+  },
+  "6": {
+   "bg": "meeting_room",
+   "props": [
+    {
+     "src": "leader/tablet_ai.png",
+     "x": 200,
+     "y": 600,
+     "w": 210,
+     "at": 1.87,
+     "label": "AI"
+    },
+    {
+     "src": "leader/sheet_basic.png",
+     "x": 540,
+     "y": 600,
+     "w": 210,
+     "at": 23.13,
+     "label": "สูตร Excel"
+    },
+    {
+     "src": "growth/hero_shield.png",
+     "x": 880,
+     "y": 600,
+     "w": 210,
+     "at": 30.52,
+     "label": "รักษาข้อมูล"
+    }
+   ]
+  },
+  "7": {
+   "bg": "workbench",
+   "props": [
+    {
+     "src": "upskill/drawing.png",
+     "x": 290,
+     "y": 590,
+     "w": 210,
+     "at": 7.99,
+     "label": "Drawing"
+    },
+    {
+     "src": "upskill/caliper.png",
+     "x": 540,
+     "y": 1080,
+     "w": 230,
+     "at": 9.58,
+     "label": "เครื่องมือวัด"
+    },
+    {
+     "src": "growth/books.png",
+     "x": 790,
+     "y": 590,
+     "w": 210,
+     "at": 14.34,
+     "label": "Excel ระบบ ERP"
+    }
+   ]
+  },
+  "8": {
+   "bg": "training_room",
+   "props": [
+    {
+     "src": "growth/signpost.png",
+     "x": 200,
+     "y": 590,
+     "w": 200,
+     "at": 4.41,
+     "label": "2 แบบ"
+    },
+    {
+     "src": "upskill/slide_screen.png",
+     "x": 880,
+     "y": 590,
+     "w": 200,
+     "at": 6.82,
+     "label": "เรียนจากพี่เลี้ยง"
+    },
+    {
+     "src": "leader/online_learn.png",
+     "x": 540,
+     "y": 590,
+     "w": 200,
+     "at": 12.66,
+     "label": "ค้นคว้าด้วยตัวเอง"
+    }
+   ]
+  },
+  "9": {
+   "bg": "cnc_line",
+   "props": [
+    {
+     "src": "growth/hero_team.png",
+     "x": 790,
+     "y": 590,
+     "w": 210,
+     "at": 5.43,
+     "label": "มีพี่เลี้ยง"
+    },
+    {
+     "src": "kaizen/form.png",
+     "x": 540,
+     "y": 1080,
+     "w": 230,
+     "at": 12.27,
+     "label": "หัวข้อ Kaizen"
+    },
+    {
+     "src": "growth/hero_bulb.png",
+     "x": 290,
+     "y": 590,
+     "w": 210,
+     "at": 19.86,
+     "label": "เจ้าของการพัฒนา"
+    }
+   ]
+  },
+  "10": {
+   "card": true,
+   "points": [
+    "พลังงานอะไรที่ลดได้",
+    "ปรับปรุงกระบวนการอะไร",
+    "งานไหนที่ AI ช่วยได้",
+    "อยากเรียนรู้ทักษะอะไร",
+    "คุยกับพี่เลี้ยง"
+   ],
+   "props": [
+    {
+     "src": "growth/hero_four.png",
+     "x": 540,
+     "y": 1385,
+     "w": 200,
+     "at": 1.71
+    }
+   ]
+  },
+  "11": {
+   "bg": "exterior_logo",
+   "cast": [
+    "non",
+    "may",
+    "fa",
+    "ton"
+   ],
+   "points": [
+    "2 Kaizen",
+    "2 Upskill",
+    "มีพี่เลี้ยง",
+    "เป็นเจ้าของ"
+   ]
+  }
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "id": "growth",
+ "title": "APAT Smart Growth บทบาทน้อง L3–L5",
+ "tagline": "พัฒนางาน พัฒนาตน โตไปด้วยกัน",
+ "scenes": [
+  {
+   "n": 1,
+   "chapter": "เริ่มต้น",
+   "heading": "ทุกคนพัฒนาได้",
+   "sub": "ไลน์ผลิตหรือ Office ก็ได้",
+   "visual": "APAT factory exterior, then CNC line where Non sighs at his machine, then office where May looks at her computer. A lightbulb icon pops above both.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "เฮ้อ พี่ต้นครับ ผมอยู่หน้าเครื่อง CNC ทุกวัน งานเดิม ๆ แบบนี้ จะเก่งขึ้นได้ยังไงครับ",
+     "mood": "worried"
+    },
+    {
+     "who": "may",
+     "text": "เดี๋ยวนะ เมย์อยู่ Office ก็สงสัยเหมือนกันเลยค่ะ งานเราไม่เหมือนกันสักนิด",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "ไลน์ผลิตหรือ Office ก็ไม่ต่างกันหรอก ทุกคนพัฒนาได้เหมือนกันนะ",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "สิ่งที่ทุกคนทำได้ คือพัฒนางานที่ทำอยู่ และพัฒนาตัวเองให้เก่งขึ้นกว่าเดิมค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "chapter": "เริ่มต้น",
+   "heading": "2 KAIZEN+2 UPSKILL",
+   "sub": "ภารกิจ 4 เรื่องของน้อง L3–L5",
+   "visual": "Training room. Ton points to a board where two green/orange Kaizen icons and two blue/purple Upskill icons slide in and join into one 4-mission graphic.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "น้อง ๆ ระดับ L3 ถึง L5 มีภารกิจสำคัญ 4 เรื่องรออยู่นะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "non",
+     "text": "โห ตั้ง 4 เรื่องเลยเหรอครับ อะไรบ้างครับพี่ต้น",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "ก็คือ Kaizen 2 เรื่อง ให้งานของเราดีขึ้น และ Upskill 2 เรื่อง ให้ตัวเราเก่งขึ้นค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "chapter": "2 Kaizen",
+   "heading": "Kaizen 1 พลังงาน",
+   "sub": "ปิดน้ำ ปิดไฟ ปิดพัดลม",
+   "visual": "CNC line during a break. Non spots a fan running at an empty bench, a dripping tap and a hissing air hose; green icons show water, light and fan being switched off and the air leak being reported.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "พี่ต้นครับ ดูสิ พัดลมเปิดทิ้งไว้ ไม่มีใครอยู่เลย แล้วสายลมอัดก็มีเสียงรั่วด้วย",
+     "mood": "surprised"
+    },
+    {
+     "who": "ton",
+     "text": "ตาไวมาก นั่นแหละ Kaizen เรื่องแรก คือลดความสูญเปล่าของพลังงานและทรัพยากร",
+     "mood": "proud"
+    },
+    {
+     "who": "narrator",
+     "text": "ให้สังเกตไฟ พัดลม น้ำ และลมอัดที่สูญเปล่า ไม่ใช้ให้ปิด ถ้าลมอัดรั่วให้แจ้งค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "chapter": "2 Kaizen",
+   "heading": "เครื่องจักร ดูป้าย",
+   "sub": "พบปัญหา บันทึกแล้วปรึกษา",
+   "visual": "CNC line. Non reaches for a machine switch; Ton stops him and points at the on/off label. Then Non writes in a notebook while Ton and a maintenance technician look on. Safety card at the end.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "งั้นเครื่องจักรที่เดินเครื่องเปล่าอยู่ ผมปิดเลยได้ไหมครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "เดี๋ยวก่อน ดูป้ายก่อนว่าเครื่องไหนเปิดปิดได้ตามมาตรฐาน เครื่องไหนเปิดปิดแล้วเกิดปัญหา",
+     "mood": "serious"
+    },
+    {
+     "who": "ton",
+     "text": "ถ้าพบปัญหาให้บันทึกข้อมูล แล้วปรึกษาพี่เลี้ยงหรือซ่อมบำรุง อย่าทดลองปิดเองโดยพลการนะ",
+     "mood": "serious"
+    },
+    {
+     "who": "narrator",
+     "text": "เราจะปิดเฉพาะอุปกรณ์ที่ได้รับอนุญาต ไม่ให้กระทบการผลิต ระบบระบายอากาศ หรือระบบความปลอดภัย",
+     "mood": "serious"
+    },
+    {
+     "who": "narrator",
+     "text": "แล้วร่วมกันหาวิธีลดความสูญเปล่า และป้องกันไม่ให้ปัญหาเกิดซ้ำอย่างปลอดภัยนะคะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "chapter": "2 Kaizen",
+   "heading": "Kaizen 2 กระบวนการ",
+   "sub": "ปัญหาจริง มี Data วัดผลได้",
+   "visual": "Split screen: CNC line with NG parts, Set-up and Breakdown icons; office with repeated data entry and a production plan. Fa holds a Before–After chart with orange accents.",
+   "lines": [
+    {
+     "who": "ton",
+     "text": "ต่อเลย Kaizen เรื่องที่ 2 คือปรับปรุงกระบวนการทำงานของตัวเราเอง",
+     "mood": "cheerful"
+    },
+    {
+     "who": "non",
+     "text": "อ๋อ ฝั่งผลิตก็ลดงานเสีย ลดเวลา Set-up และลดเวลา Breakdown ที่เครื่องหยุดเสีย ใช่ไหมครับ",
+     "mood": "excited"
+    },
+    {
+     "who": "ton",
+     "text": "ใช่เลย แล้วก็ลดการเดินหยิบเครื่องมือ หรือลดเวลารอคอยก็ได้นะ",
+     "mood": "proud"
+    },
+    {
+     "who": "may",
+     "text": "ฝั่ง Office ก็มีค่ะ ลดกรอกข้อมูลซ้ำ ลดเวลาทำรายงาน ลดเวลาวางแผนผลิตและแก้แผนซ้ำ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "fa",
+     "text": "แต่จำไว้นะคะ ต้องเป็นปัญหาจริง มีข้อมูลสนับสนุน แก้ตรงสาเหตุ และวัดผลได้ค่ะ",
+     "mood": "serious"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "chapter": "2 Upskill",
+   "heading": "Upskill 1 ใช้ AI",
+   "sub": "รู้จักไม่พอ ต้องใช้กับงานจริง",
+   "visual": "Office meeting room with a friendly blue AI robot icon. Non's tablet shows a defect-data chart and a checklist; May's screen shows a report summary and an Excel formula. Fa taps a lock icon for company data.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "อีกบทบาทสำคัญคือพัฒนาทักษะตัวเอง และ Upskill เรื่องแรกก็คือ AI ค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "non",
+     "text": "ผมรู้จัก AI แล้วครับ แค่นี้ก็ผ่านแล้วใช่ไหมครับ",
+     "mood": "proud"
+    },
+    {
+     "who": "ton",
+     "text": "ยังหรอกนนท์ แค่รู้จักยังไม่พอ ต้องเอาไปใช้กับงานจริงด้วยนะ",
+     "mood": "laughs"
+    },
+    {
+     "who": "ton",
+     "text": "เช่น ใช้วิเคราะห์ข้อมูลของเสีย ช่วยคิดแนวทาง Kaizen หรือทำ Checklist ก็ได้",
+     "mood": "warm"
+    },
+    {
+     "who": "may",
+     "text": "ฝั่ง Office ก็ใช้ได้เยอะเลยค่ะ ช่วยสรุปรายงาน วิเคราะห์ข้อมูล แนะนำสูตร Excel และทำเอกสาร",
+     "mood": "excited"
+    },
+    {
+     "who": "fa",
+     "text": "แต่ระวังค่ะ ต้องตรวจสอบความถูกต้องทุกครั้ง และรักษาข้อมูลของบริษัทด้วยนะคะ",
+     "mood": "serious"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "chapter": "2 Upskill",
+   "heading": "Upskill 2 ทักษะ",
+   "sub": "เลือกทักษะที่อยากพัฒนา",
+   "visual": "Workbench: Non with a drawing and a caliper, purple skill icons around him. Office: May with Excel and an ERP screen. A skill bar fills up above both.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "ส่วน Upskill เรื่องที่ 2 เลือกพัฒนาทักษะอื่นที่เกี่ยวกับงานของตัวเองได้เลยค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "non",
+     "text": "ผมขอเลยครับ อ่าน Drawing ใช้เครื่องมือวัด ตรวจสอบคุณภาพ แล้วก็ Set-up เครื่องจักรให้เป็น",
+     "mood": "excited"
+    },
+    {
+     "who": "may",
+     "text": "เมย์ก็ไม่ยอมแพ้ค่ะ อยากเก่งทั้ง Excel ระบบ ERP การวิเคราะห์ข้อมูล และทักษะอื่นที่ช่วยงาน",
+     "mood": "laughs"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "chapter": "2 Upskill",
+   "heading": "เรียนได้ 2 แบบ",
+   "sub": "จากพี่เลี้ยง หรือด้วยตัวเอง",
+   "visual": "A path splits in two: on one side Ton demonstrates at a CNC machine, on the other May reads a manual and an online lesson. Both paths merge into a 'use it for real' sign.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "แล้วผมจะไปเรียนจากไหนดีล่ะครับพี่ต้น",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "เรียนได้ 2 แบบนะ แบบแรกคือเรียนจากพี่เลี้ยง ให้พี่ถ่ายทอดความรู้ สาธิต และแนะนำวิธีปฏิบัติ",
+     "mood": "warm"
+    },
+    {
+     "who": "may",
+     "text": "แบบที่สองเมย์ชอบเลยค่ะ ค้นคว้าเองจากคู่มือ บทเรียนออนไลน์ AI หรือแหล่งความรู้อื่น",
+     "mood": "excited"
+    },
+    {
+     "who": "narrator",
+     "text": "จะเรียนแบบไหนก็ได้ แต่สำคัญที่สุดคือต้องนำความรู้ไปใช้ได้จริงค่ะ",
+     "mood": "warm"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "chapter": "พี่เลี้ยง",
+   "heading": "ทุกคนมีพี่เลี้ยง",
+   "sub": "น้องเป็นเจ้าของการพัฒนา",
+   "visual": "CNC line: several juniors each with a mentor beside them, support icons appear. Ends on Non proudly holding his own improvement sheet while Ton stands behind him.",
+   "lines": [
+    {
+     "who": "non",
+     "text": "เดี๋ยวนะครับ ทั้งหมดนี้ ผมต้องทำคนเดียวเหรอ",
+     "mood": "worried"
+    },
+    {
+     "who": "ton",
+     "text": "สบายใจได้ น้อง L3 ถึง L5 ทุกคน มีพี่เลี้ยงคอยช่วยเหลือและสนับสนุนอยู่แล้ว",
+     "mood": "warm"
+    },
+    {
+     "who": "ton",
+     "text": "ตั้งแต่ปรึกษาเรื่องเลือกหัวข้อ Kaizen แนะนำแนวทาง ถ่ายทอดความรู้ ไปจนถึงสนับสนุนทักษะเลย",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "พี่เลี้ยงจะเดินไปด้วยกัน แต่คนที่ลงมือทำและเป็นเจ้าของการพัฒนา ก็คือตัวน้องเองค่ะ",
+     "mood": "proud"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "chapter": "ลงมือ",
+   "heading": "เริ่มจาก 4 คำถาม",
+   "sub": "แล้วคุยกับพี่เลี้ยง",
+   "visual": "Full-screen card with four question icons appearing one by one: energy (green), process (orange), AI (blue), skill (purple). Then Non and May walk over to Ton.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "เริ่มง่าย ๆ มองงานของตัวเอง แล้วถาม 4 คำถามนี้ค่ะ",
+     "mood": "cheerful"
+    },
+    {
+     "who": "non",
+     "text": "อืม พลังงานอะไรที่ผมลดได้ แล้วกระบวนการไหนที่ผมปรับปรุงได้บ้างนะ",
+     "mood": "thoughtful"
+    },
+    {
+     "who": "may",
+     "text": "ส่วนเมย์ งานไหนที่ AI ช่วยได้ และทักษะอะไรที่อยากเรียนรู้เพิ่มคะ",
+     "mood": "curious"
+    },
+    {
+     "who": "ton",
+     "text": "ได้คำตอบแล้วมาหาพี่เลี้ยงเลย เราวางแนวทางพัฒนาไปด้วยกันนะ",
+     "mood": "excited"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "chapter": "ลงมือ",
+   "heading": "APAT SMART GROWTH",
+   "sub": "พัฒนางาน พัฒนาตนเอง",
+   "visual": "The four mission icons gather, the whole cast stands together in front of the factory, then the project name appears and fades out.",
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "สรุปง่าย ๆ 2 Kaizen ให้งานดีขึ้น และ 2 Upskill ให้เราเก่งขึ้น",
+     "mood": "cheerful"
+    },
+    {
+     "who": "narrator",
+     "text": "โดยมีพี่เลี้ยงคอยช่วย และเราเป็นเจ้าของการพัฒนาเอง",
+     "mood": "warm"
+    },
+    {
+     "who": "narrator",
+     "text": "APAT SMART GROWTH พัฒนางาน พัฒนาตนเอง เติบโตไปด้วยกันค่ะ",
+     "mood": "cheerful"
+    }
+   ]
+  }
+ ]
+}
