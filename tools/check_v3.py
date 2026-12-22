@@ -2,6 +2,7 @@
   rules   no Thai numerals in scripts, staging or on-screen text; every tool that calls OpenRouter goes through the audio-only guard
   art     every frame of a pose set has the same cap colour, and a blink frame differs from its open-eye frame only at the eyes
   pauses  no pause of PAUSE_LIMIT seconds or more inside a spoken line
+  brand   the owner's locked choices (voices, cap colours, art, logo, music, style) are unchanged (tools/brand_lock.py)
   speech  the special names (APAT, Kaizen, Smart Growth) are said as assets/pronounce_check.json requires (--speech, slow the first time)
   jumps   in the rendered clip, no frame-to-frame vertical jump of a character while a line is spoken (--video)
 usage: check_v3.py [--video] [--speech] [clip...]      exit code 1 when anything fails"""
@@ -71,7 +72,8 @@ def jumps(clips):
     return bad
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('--')]; clips = args or list(CLIPS)
-    bad = rules() + art() + pauses(clips) + (jumps(clips) if '--video' in sys.argv else [])
+    import brand_lock
+    bad = rules() + art() + brand_lock.check() + pauses(clips) + (jumps(clips) if '--video' in sys.argv else [])
     if '--speech' in sys.argv:
         import speech_check; bad += speech_check.run(clips)[0]
     for b in bad: print('FAIL', b)

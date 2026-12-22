@@ -7,6 +7,7 @@ case "$(uname -s)" in
   MINGW*|MSYS*|CYGWIN*) SHARE="//192.168.0.6/activity/APAT_สื่อ" ;;   # Windows (Git Bash): the UNC path
   *) SHARE="/run/user/$(id -u)/gvfs/smb-share:server=192.168.0.6,share=activity/APAT_สื่อ" ;;
 esac
+SHARE_URI="smb://192.168.0.6/activity/APAT_สื่อ"
 declare -A NAME; while IFS== read -r k v; do NAME[$k]=$v; done < <("$ROOT/tools/py" -c "import json;[print(f'{k}={v}') for k,v in json.load(open('$ROOT/assets/clips_v3.json')).items() if not k.startswith('_')]")
 mkdir -p ../output/V3 ../output/V3-LINE ../output/web_v3
 for c in "${@:-${!NAME[*]}}"; do for c in $c; do
@@ -18,5 +19,7 @@ for c in "${@:-${!NAME[*]}}"; do for c in $c; do
   if [ -d "$SHARE" ]; then
     mkdir -p "$SHARE/V3" "$SHARE/V3-LINE"
     for p in "$full:V3" "$line:V3-LINE"; do f=${p%%:*}; d="$SHARE/${p##*:}/$(basename "$f")"; cp "$f" "$d" && [ "$(sha256sum < "$f")" = "$(sha256sum < "$d")" ] && echo "$c: share copy ok ${p##*:}" || echo "$c: SHARE COPY FAILED ${p##*:}"; done
+  elif command -v gio >/dev/null && gio list "$SHARE_URI" >/dev/null 2>&1; then   # mounted, but the gvfs folder view is not working
+    for p in "$full:V3" "$line:V3-LINE"; do f=${p%%:*}; d="$SHARE_URI/${p##*:}/$(basename "$f")"; gio copy -p "$f" "$d" < /dev/null >/dev/null && [ "$(sha256sum < "$f")" = "$(gio cat "$d" | sha256sum)" ] && echo "$c: share copy ok ${p##*:} (gio)" || echo "$c: SHARE COPY FAILED ${p##*:}"; done
   else echo "$c: share not connected, local copies only"; fi
 done; done
