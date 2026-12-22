@@ -5,13 +5,15 @@ import {FitLine} from '../text';
 import {loadFonts} from '../fonts';
 import {theme} from '../theme';
 import {clamp01, easeInOut, easeOut, popSpring, ramp} from '../anim';
+import {Hero3D} from '../hero3d/Hero3D';
 loadFonts();
 
 // A v3 clip is a timeline (who says what, when: written by tools/audio_v3.py) plus a stage (what each scene shows).
 export type Line = {who: string; text: string; mood?: string; action?: Action; file: string; start: number; end: number; mouth: number[]};
 export type Scene = {n: number; chapter: string; heading: string; sub: string; start: number; end: number; lines: Line[]};
 export type Timeline = {id: string; title: string; tagline: string; intro: number; outroStart: number; dur: number; mouthHz: number; scenes: Scene[]};
-export type Prop = {src: string; x: number; y: number; w: number; at?: number; label?: string};
+// A prop is a picture (src, under public/assets) or a three.js model (model3d, a name from hero3d/models.tsx).
+export type Prop = {src?: string; model3d?: string; x: number; y: number; w: number; at?: number; label?: string};
 // points: short phrases that light up one by one through the scene (steps, questions, a checklist)
 export type StageScene = {bg?: string; card?: boolean; cast?: string[]; props?: Prop[]; points?: string[]};
 export type Stage = {skins?: Record<string, string>; scenes: Record<string, StageScene>};
@@ -152,8 +154,12 @@ const PropView: React.FC<{p: Prop; local: number; fps: number; hide?: number}> =
   const s = popSpring(t, fps);
   const bob = Math.sin(t * 1.8 + p.x) * 6;
   return (
-    <div style={{position: 'absolute', left: p.x - p.w / 2, top: p.y - p.w / 2 + bob, width: p.w, opacity: 1 - hide, transform: `scale(${s})`, display: 'flex', flexDirection: 'column', alignItems: 'center', fontFamily: theme.font.family}}>
-      <Img src={staticFile(`assets/${p.src}`)} style={{width: p.w, height: p.w, objectFit: 'contain', filter: 'drop-shadow(0 12px 22px rgba(8,8,30,0.45))'}} />
+    <div style={{position: 'absolute', left: p.x - p.w / 2, top: p.y - p.w / 2 + bob, width: p.w, opacity: 1 - hide, transform: `scale(${p.model3d ? 1 : s})`, display: 'flex', flexDirection: 'column', alignItems: 'center', fontFamily: theme.font.family}}>
+      {p.model3d ? (
+        <div style={{width: p.w, height: p.w, filter: 'drop-shadow(0 12px 22px rgba(8,8,30,0.45))'}}><Hero3D model={p.model3d} t={t} appear={Math.min(s, 1)} size={p.w} decor={false} /></div>
+      ) : (
+        <Img src={staticFile(`assets/${p.src}`)} style={{width: p.w, height: p.w, objectFit: 'contain', filter: 'drop-shadow(0 12px 22px rgba(8,8,30,0.45))'}} />
+      )}
       {p.label ? <div style={{marginTop: 8, padding: '4px 20px', borderRadius: 30, background: 'rgba(11,11,37,0.8)', color: theme.colors.text, fontWeight: 600, fontSize: 34, whiteSpace: 'nowrap'}}>{p.label}</div> : null}
     </div>
   );

@@ -4,7 +4,8 @@ import blinkFiles from './charV3Blink.json';
 // A standing character made of hand-drawn frames (assets/char_v3/<action>_<who>/0..4 and talk_<action>_<who>/0..2).
 // For each cue it raises into the action over 4 drawings, holds the pose still while only the mouth changes,
 // then lowers again. It blinks now and then wherever a closed-eye frame exists.
-export type Action = 'explain' | 'explainL' | 'point' | 'think' | 'thumbs' | 'surprise' | 'cheer' | 'hips' | 'wave' | 'realize';
+import type {Action} from './poses';
+export type {Action};
 export type Cue = {from: number; to: number; action: Action; silent?: boolean};
 const HAS_BLINK = new Set(blinkFiles as string[]);
 const MOUTH = [1, 2, 1, 0, 1, 1, 2, 1, 0, 0, 1, 2, 1, 1, 0, 1, 2, 2, 1, 0, 0, 0, 1, 1, 2, 1, 0, 1, 1, 0];

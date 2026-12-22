@@ -1,6 +1,7 @@
 """Checks to run before a v3 clip goes out. Each one caught a real fault once.
   rules   no Thai numerals in scripts, staging or on-screen text; every tool that calls OpenRouter goes through the audio-only guard
   art     every frame of a pose set has the same cap colour, and a blink frame differs from its open-eye frame only at the eyes
+  props   every staged prop is an existing picture (src) or a known three.js model (model3d in video/src/hero3d/models.tsx)
   pauses  no pause of PAUSE_LIMIT seconds or more inside a spoken line
   brand   the owner's locked choices (voices, cap colours, art, logo, music, style) are unchanged (tools/brand_lock.py)
   speech  the special names (APAT, Kaizen, Smart Growth) are said as assets/pronounce_check.json requires (--speech, slow the first time)
@@ -47,6 +48,17 @@ def rules():
         if 'openrouter.ai' in s and name not in ('openrouter_guard.py', 'check_v3.py') and 'openrouter_guard.allow(' not in s and 'raise SystemExit("blocked: OpenRouter' not in s:
             bad.append(f'{name} calls OpenRouter without the audio-only guard')
     return bad
+def props(clips):
+    models = set(re.findall(r'^  (\w+): \{C:', open(f'{ROOT}/video/src/hero3d/models.tsx', encoding='utf-8').read(), re.M)); bad = []
+    for c in clips:
+        st = f'{ROOT}/video/src/v3/stage_{c}.json'
+        if not os.path.exists(st): continue
+        for n, sc in json.load(open(st, encoding='utf-8'))['scenes'].items():
+            for p in sc.get('props', []):
+                if p.get('model3d'):
+                    if p['model3d'] not in models: bad.append(f'{c} scene {n}: unknown 3D model "{p["model3d"]}" (known: {", ".join(sorted(models))})')
+                elif not p.get('src') or not os.path.exists(f'{ROOT}/video/public/assets/{p["src"]}'): bad.append(f'{c} scene {n}: prop picture missing: {p.get("src")}')
+    return bad
 def pauses(clips):
     bad = []
     for c in clips:
@@ -73,7 +85,7 @@ def jumps(clips):
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('--')]; clips = args or list(CLIPS)
     import brand_lock
-    bad = rules() + art() + brand_lock.check() + pauses(clips) + (jumps(clips) if '--video' in sys.argv else [])
+    bad = rules() + art() + brand_lock.check() + props(clips) + pauses(clips) + (jumps(clips) if '--video' in sys.argv else [])
     if '--speech' in sys.argv:
         import speech_check; bad += speech_check.run(clips)[0]
     for b in bad: print('FAIL', b)

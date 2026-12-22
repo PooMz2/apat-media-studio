@@ -14,6 +14,7 @@ FILES = [  # glob patterns, relative to the project folder
     'assets/voices.json',                       # which voice each character speaks with
     'tools/cap_colour.py',                      # cap colour per employee level (notice 028/2566)
     'tools/tts.py',                             # voice model and settings
+    'video/src/hero3d/Hero3D.tsx', 'video/src/hero3d/parts.tsx',  # 3D look: lights, materials, framing (new models may be added to models.tsx)
     'video/src/v3/StoryV3.tsx', 'video/src/Speaker.tsx', 'video/src/theme.ts', 'video/src/fonts.ts',  # layout, camera, motion, music level
     'docs/STYLE.md', 'scripts_v3/BRIEF.md', 'scripts_v3/LIVELY_BRIEF.md', 'scripts_v3/EAR_BRIEF.md', 'scripts_v3/STAGE_BRIEF.md',
     'audio_v3/music/theme_b.mp3', 'video/public/audio/v3/music.mp3',
