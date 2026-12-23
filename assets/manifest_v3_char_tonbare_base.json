@@ -1,0 +1,10 @@
+[
+ {
+  "id": "char_v3/tonbare_cap_a",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cap.png"
+  ],
+  "prompt": "This is the SAME person as the reference picture, not a new one: identical face, eyes, eyebrows, mouth, skin, body, uniform, pose, framing, size and art style. The ONLY change: he takes the cap off. Draw the top of the head with his short neat black hair, combed, a mature team lead, the hair fully visible, the head a natural round shape (the hair at the sides stays as it is in the reference). Keep the glasses exactly as they are. No cap, no hat, nothing on the head. Head faces the viewer straight on. FULL body from head to shoes. No text."
+ }
+]

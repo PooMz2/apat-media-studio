@@ -17,7 +17,8 @@ export type Timeline = {id: string; title: string; tagline: string; intro: numbe
 export type Prop = {src?: string; model3d?: string; x: number; y: number; w: number; at?: number; label?: string};
 // points: short phrases that light up one by one through the scene (steps, questions, a checklist)
 export type StageScene = {bg?: string; card?: boolean; cast?: string[]; props?: Prop[]; points?: string[]};
-export type Stage = {skins?: Record<string, string>; scenes: Record<string, StageScene>};
+// music and sfx are optional per clip: a clip that names neither plays the approved theme and effects unchanged
+export type Stage = {skins?: Record<string, string>; music?: string; sfx?: Record<string, string>; scenes: Record<string, StageScene>};
 
 // The cast comes from characters.json, so a new character needs no change to this locked renderer.
 type CharDef = {name: string; color: string; order: number; drawn?: boolean};
@@ -309,8 +310,8 @@ export const StoryV3: React.FC<{tl: Timeline; stage: Stage}> = ({tl, stage}) => 
       <div style={{position: 'absolute', left: 0, bottom: 0, height: 10, width: `${(100 * t) / tl.dur}%`, background: theme.colors.mint}} />
       <Intro tl={tl} t={t} />
       <Outro tl={tl} t={t} fps={fps} />
-      <Audio src={staticFile('audio/v3/music.mp3')} loop volume={volume} />
-      {sfx.map((x, i) => <Sequence key={i} from={Math.max(0, Math.round(x.at * fps))} durationInFrames={40}><Audio src={staticFile(`audio/v3/sfx_${x.name}.wav`)} volume={x.name === 'tick' ? 0.25 : 0.4} /></Sequence>)}
+      <Audio src={staticFile(stage.music ?? 'audio/v3/music.mp3')} loop volume={volume} />
+      {sfx.map((x, i) => <Sequence key={i} from={Math.max(0, Math.round(x.at * fps))} durationInFrames={40}><Audio src={staticFile(`audio/v3/sfx_${stage.sfx?.[x.name] ?? x.name}.wav`)} volume={x.name === 'tick' ? 0.25 : 0.4} /></Sequence>)}
       {lines.map((l) => <Sequence key={l.file} from={Math.round(l.start * fps)} durationInFrames={Math.ceil((l.end - l.start) * fps) + 2}><Audio src={staticFile(l.file)} /></Sequence>)}
     </AbsoluteFill>
   );

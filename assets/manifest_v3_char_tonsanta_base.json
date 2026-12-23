@@ -1,0 +1,11 @@
+[
+ {
+  "id": "char_v3/tonsanta_cap_a",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "assets/raw/props/santa_hat_left.png"
+  ],
+  "prompt": "The FIRST reference picture is a character; the SECOND shows a hat. Draw the SAME person as the first picture, not a new one: identical face, eyes, eyebrows, mouth, skin, hair colour, body, uniform, pose, framing and art style. The ONLY change: he wears the hat from the second picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. Keep the glasses exactly as they are. Head faces the viewer straight on. FULL body from the top of the hat to the shoes, with space above the hat. No text."
+ }
+]

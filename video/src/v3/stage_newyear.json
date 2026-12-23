@@ -1,0 +1,141 @@
+{
+ "skins": {
+  "non": "nonsanta",
+  "ton": "tonsanta",
+  "fa": "fasanta",
+  "may": "maysanta"
+ },
+ "music": "audio/v3/music_xmas_a.mp3",
+ "sfx": {
+  "whoosh": "jingle",
+  "pop": "chime",
+  "tick": "twinkle"
+ },
+ "scenes": {
+  "1": {
+   "bg": "xmas_gate",
+   "props": [
+    {
+     "model3d": "gift",
+     "x": 540,
+     "y": 590,
+     "w": 300,
+     "at": 18.0,
+     "label": "ขอบคุณทุกคน"
+    }
+   ]
+  },
+  "2": {
+   "bg": "xmas_roadside",
+   "points": [
+    "ขับเร็ว",
+    "ดื่มแล้วขับ"
+   ]
+  },
+  "3": {
+   "card": true,
+   "props": [
+    {
+     "src": "props/ex_party_card.png",
+     "x": 540,
+     "y": 1110,
+     "w": 840,
+     "at": 0.3
+    }
+   ]
+  },
+  "4": {
+   "bg": "xmas_gate",
+   "points": [
+    "เบรก",
+    "ยาง",
+    "ที่ปัดน้ำฝน",
+    "น้ำมันเครื่อง"
+   ]
+  },
+  "5": {
+   "card": true,
+   "props": [
+    {
+     "src": "props/ex_sleepy_card.png",
+     "x": 540,
+     "y": 1110,
+     "w": 840,
+     "at": 0.3
+    }
+   ]
+  },
+  "6": {
+   "bg": "xmas_roadside",
+   "points": [
+    "ไม่ขับเร็ว",
+    "ดื่มไม่ขับ",
+    "คาดเข็มขัด",
+    "หมวกกันน็อก",
+    "ไม่ใช้มือถือ"
+   ]
+  },
+  "7": {
+   "card": true,
+   "props": [
+    {
+     "src": "props/ex_crash_card.png",
+     "x": 540,
+     "y": 1110,
+     "w": 840,
+     "at": 0.3
+    }
+   ]
+  },
+  "8": {
+   "bg": "xmas_roadside",
+   "props": [
+    {
+     "model3d": "phone",
+     "x": 540,
+     "y": 650,
+     "w": 300,
+     "at": 1.0,
+     "label": "โทร 1669"
+    }
+   ]
+  },
+  "9": {
+   "bg": "xmas_roadside",
+   "card": true,
+   "cast": [],
+   "points": [
+    "1669 เจ็บป่วยฉุกเฉิน",
+    "191 เหตุด่วนเหตุร้าย",
+    "1193 ตำรวจทางหลวง",
+    "1586 กรมทางหลวง",
+    "199 ไฟไหม้"
+   ]
+  },
+  "10": {
+   "bg": "xmas_gate",
+   "cast": [
+    "non",
+    "ton",
+    "fa",
+    "may"
+   ],
+   "props": [
+    {
+     "model3d": "xmasTree",
+     "x": 540,
+     "y": 600,
+     "w": 320,
+     "at": 0.5
+    },
+    {
+     "model3d": "gift",
+     "x": 860,
+     "y": 620,
+     "w": 240,
+     "at": 14.43
+    }
+   ]
+  }
+ }
+}

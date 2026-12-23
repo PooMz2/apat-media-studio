@@ -1,0 +1,20 @@
+[
+ {
+  "id": "props/ex_party",
+  "kind": "prop",
+  "refs": [],
+  "prompt": "A small round illustration card for a cartoon safety video: a New Year party table at night with two glasses of beer and a set of car keys beside them, a big clear red prohibition circle-and-slash over the car keys. Festive warm lights and a little Christmas decoration in the background. Same soft painted anime look, warm golden light, saturated colours. No people, no text, no letters."
+ },
+ {
+  "id": "props/ex_sleepy",
+  "kind": "prop",
+  "refs": [],
+  "prompt": "A small round illustration card for a cartoon safety video: a family car parked safely in a bright, well-lit Thai roadside gas station rest stop at night, a crescent moon and stars above, a small sleepy 'zzz' cloud shape above the car roof (shapes only, no letters). Calm and safe mood. Same soft painted anime look, saturated colours. No people visible, no text, no letters."
+ },
+ {
+  "id": "props/ex_crash",
+  "kind": "prop",
+  "refs": [],
+  "prompt": "A small round illustration card for a cartoon safety video: a minor road accident at dusk on the side of a Thai highway, one car with a crumpled front bumper stopped on the shoulder next to a guard rail, its hazard lights flashing, an orange warning triangle placed on the road behind it, a few small pieces of debris. Not gory, no fire. Same soft painted anime look, saturated colours. No people visible, no text, no letters."
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "bg/ex_party_a",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A New Year party scene at night seen close up: on a wooden table with Christmas string lights and a small decorated tree, several frosty beer glasses and a bottle, and right beside them a set of car keys; through the big window behind, a parked car waits outside in the falling snow under a street lamp. Warm golden party glow inside against a cold blue night outside, a feeling of temptation and tension. Vertical 9:16 cinematic illustration in the same soft painted anime style as the references, dramatic lighting, strong depth, saturated colours. The main subject sits in the MIDDLE band of the picture (between 30% and 65% from the top); the top quarter is calm sky or wall and the bottom third is calm dark ground, for text overlays. No people visible, no faces, no text, no letters, no logos, no number plates with characters."
+ },
+ {
+  "id": "bg/ex_party_b",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A New Year party scene at night seen close up: on a wooden table with Christmas string lights and a small decorated tree, several frosty beer glasses and a bottle, and right beside them a set of car keys; through the big window behind, a parked car waits outside in the falling snow under a street lamp. Warm golden party glow inside against a cold blue night outside, a feeling of temptation and tension. Vertical 9:16 cinematic illustration in the same soft painted anime style as the references, dramatic lighting, strong depth, saturated colours. The main subject sits in the MIDDLE band of the picture (between 30% and 65% from the top); the top quarter is calm sky or wall and the bottom third is calm dark ground, for text overlays. No people visible, no faces, no text, no letters, no logos, no number plates with characters. A clearly different composition from the first option."
+ },
+ {
+  "id": "bg/ex_sleepy_a",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A long dark highway at 2 a.m. seen from just behind and above a single family car driving alone, its headlights cutting into the night, long empty road stretching ahead, light snow falling, tired heavy mood, and ahead on the right a brightly lit gas station rest stop glowing warm as a safe place to stop. Deep blue and purple night, warm orange glow of the rest stop. Vertical 9:16 cinematic illustration in the same soft painted anime style as the references, dramatic lighting, strong depth, saturated colours. The main subject sits in the MIDDLE band of the picture (between 30% and 65% from the top); the top quarter is calm sky or wall and the bottom third is calm dark ground, for text overlays. No people visible, no faces, no text, no letters, no logos, no number plates with characters."
+ },
+ {
+  "id": "bg/ex_sleepy_b",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A long dark highway at 2 a.m. seen from just behind and above a single family car driving alone, its headlights cutting into the night, long empty road stretching ahead, light snow falling, tired heavy mood, and ahead on the right a brightly lit gas station rest stop glowing warm as a safe place to stop. Deep blue and purple night, warm orange glow of the rest stop. Vertical 9:16 cinematic illustration in the same soft painted anime style as the references, dramatic lighting, strong depth, saturated colours. The main subject sits in the MIDDLE band of the picture (between 30% and 65% from the top); the top quarter is calm sky or wall and the bottom third is calm dark ground, for text overlays. No people visible, no faces, no text, no letters, no logos, no number plates with characters. A clearly different composition from the first option."
+ },
+ {
+  "id": "bg/ex_crash_a",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A roadside accident at dusk on a Thai highway, dramatic and tense but not gory: a car with a crumpled front stopped against the guard rail on the shoulder, hazard lights flashing orange, a red warning triangle on the road behind it, scattered small debris, a little steam rising from the bonnet, flashing red and blue emergency light glow coming from far down the road, light snow falling. No fire, no blood. Vertical 9:16 cinematic illustration in the same soft painted anime style as the references, dramatic lighting, strong depth, saturated colours. The main subject sits in the MIDDLE band of the picture (between 30% and 65% from the top); the top quarter is calm sky or wall and the bottom third is calm dark ground, for text overlays. No people visible, no faces, no text, no letters, no logos, no number plates with characters."
+ },
+ {
+  "id": "bg/ex_crash_b",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A roadside accident at dusk on a Thai highway, dramatic and tense but not gory: a car with a crumpled front stopped against the guard rail on the shoulder, hazard lights flashing orange, a red warning triangle on the road behind it, scattered small debris, a little steam rising from the bonnet, flashing red and blue emergency light glow coming from far down the road, light snow falling. No fire, no blood. Vertical 9:16 cinematic illustration in the same soft painted anime style as the references, dramatic lighting, strong depth, saturated colours. The main subject sits in the MIDDLE band of the picture (between 30% and 65% from the top); the top quarter is calm sky or wall and the bottom third is calm dark ground, for text overlays. No people visible, no faces, no text, no letters, no logos, no number plates with characters. A clearly different composition from the first option."
+ }
+]

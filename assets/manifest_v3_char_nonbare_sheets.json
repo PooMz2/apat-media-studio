@@ -1,0 +1,110 @@
+[
+ {
+  "id": "char_v3/nonbare_explain_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_explain_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_explainL_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_explainL_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_point_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_point_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_think_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_think_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_thumbs_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_thumbs_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_surprise_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_surprise_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_cheer_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_cheer_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_hips_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_hips_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_wave_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_wave_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_realize_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_realize_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_walk_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_walk2_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/nonbare_turn_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/nonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/non_turn_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short black hair with a little volume on top, neatly combed). No glasses, exactly as in the reference. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ }
+]

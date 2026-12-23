@@ -1,8 +1,9 @@
 import React from 'react';
 import * as THREE from 'three';
+import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {
-  Accent, Along, boltShape, CORAL, extrude, Glass, Glow, Gold, GREEN, Head, lathe, Navy, P, Plastic, poly, puck,
-  Rod, roundRect, Silver, starPts, Tube, useAccent, useGeo, V3, White,
+  Accent, Along, NAVY, boltShape, CORAL, extrude, Glass, Glow, Gold, GOLD, GREEN, Head, lathe, Navy, P, Plastic, poly, puck,
+  Rod, roundRect, Silver, starPts, Tube, useAccent, useGeo, V3, White, WHITE,
 } from './parts';
 
 /**
@@ -953,6 +954,143 @@ const Clipboard: React.FC<ModelProps> = () => {
   );
 };
 
+
+// --- New Year / Christmas set (added 2026-12-23) ---
+// seeded random numbers: the same shapes in every frame and every render
+const rng = (seed: number) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+
+const Satin: React.FC<{c: string; sheen?: number}> = ({c, sheen = 0.6}) => (
+  <meshPhysicalMaterial color={c} roughness={0.38} metalness={0.15} sheen={sheen} sheenColor="#FFF4E0" sheenRoughness={0.4} clearcoat={0.3} envMapIntensity={0.7} />
+);
+const Wrap: React.FC<{c: string}> = ({c}) => <meshStandardMaterial color={c} roughness={0.55} metalness={0} envMapIntensity={0.5} />;
+const WarmGold: React.FC<{glow?: number}> = ({glow = 0.15}) => (
+  <meshStandardMaterial color="#E9B44C" metalness={0.85} roughness={0.28} envMapIntensity={1.3} emissive="#7a4a00" emissiveIntensity={glow} />
+);
+const Snow: React.FC = () => <meshStandardMaterial color="#FFFFFF" roughness={0.95} emissive="#DDE6FF" emissiveIntensity={0.18} />;
+
+/** One wrapped box with a ribbon cross and a two-loop bow. */
+const Present: React.FC<{w: number; h: number; d: number; paper: string; ribbon: 'gold' | string; bow?: number}> = ({w, h, d, paper, ribbon, bow = 1}) => {
+  const box = useGeo(() => extrude(roundRect(w, h, 0.07), d, 0.04, 5));
+  const rw = Math.min(w, d) * 0.17;
+  const bandA = useGeo(() => extrude(roundRect(rw, h + 0.1, 0.02), d + 0.1, 0.015));
+  const bandB = useGeo(() => extrude(roundRect(w + 0.1, h + 0.1, 0.02), rw, 0.015));
+  const loop = useGeo(() => new THREE.TorusGeometry(0.26, 0.08, 18, 44));
+  const tail = useGeo(() => extrude(poly([[-0.08, 0], [0.08, 0], [0.12, -0.42], [0, -0.35], [-0.12, -0.42]]), 0.04, 0.015));
+  const R = () => (ribbon === 'gold' ? <WarmGold glow={0.1} /> : <meshPhysicalMaterial color={ribbon} roughness={0.3} clearcoat={0.6} envMapIntensity={0.6} />);
+  return (
+    <group>
+      <mesh geometry={box}><Wrap c={paper} /></mesh>
+      <mesh geometry={bandA}>{R()}</mesh>
+      <mesh geometry={bandB}>{R()}</mesh>
+      <group position={[0, h / 2 + 0.06, 0]} scale={bow}>
+        {[-1, 1].map((k) => <group key={k} position={[0.22 * k, 0.14, 0]} rotation={[0.5, 0.25 * k, 0.6 * k]} scale={[1, 0.62, 0.8]}><mesh geometry={loop}>{R()}</mesh></group>)}
+        {[-1, 1].map((k) => <mesh key={`t${k}`} geometry={tail} position={[0.06 * k, 0.02, 0.12]} rotation={[-1.1, 0, 0.5 * k]}>{R()}</mesh>)}
+        <mesh position={[0, 0.06, 0]} scale={[0.11, 0.09, 0.1]}><sphereGeometry args={[1, 20, 14]} />{R()}</mesh>
+      </group>
+    </group>
+  );
+};
+
+const Gift: React.FC<ModelProps> = ({t}) => {
+  const sway = 0.16 * Math.sin(t * 1.2);
+  return (
+    <group position={[0, -0.2, 0]} rotation={[0.42, -0.45 + sway, 0]}>
+      <group position={[-0.32, 0, -0.2]}><Present w={1.6} h={1.15} d={1.3} paper="#7A0A1E" ribbon="gold" bow={1.2} /></group>
+      <group position={[0.8, -0.3, 0.75]} rotation={[0, 0.6, 0]}><Present w={0.85} h={0.56} d={0.75} paper="#0A4A2A" ribbon="#B0102A" bow={0.7} /></group>
+    </group>
+  );
+};
+
+const XmasTree: React.FC<ModelProps> = ({t}) => {
+  const Y0 = -1.05, Y1 = 1.2;
+  const env = (y: number) => 1.18 * Math.pow(Math.max(0, (Y1 - y) / (Y1 - Y0)), 0.95) * (0.92 + 0.08 * Math.cos((y - Y0) * 9));
+  const {needles, snow, core} = useGeo(() => {
+    const r = rng(7), nd: THREE.BufferGeometry[] = [], sn: THREE.BufferGeometry[] = [];
+    const tuft = new THREE.ConeGeometry(1, 1, 7, 1); tuft.translate(0, 0.5, 0);
+    const N = 520, col = new THREE.Color(), m = new THREE.Matrix4(), q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0);
+    for (let i = 0; i < N; i++) {
+      const u = Math.pow(i / N, 0.85), y = Y0 + u * (Y1 - Y0 - 0.1), a = i * 2.39996, R = env(y);
+      const len = 0.22 + 0.2 * (R / 1.18) + 0.06 * r(), rad = len * (0.32 + 0.08 * r());
+      const out = new THREE.Vector3(Math.sin(a), -0.35 - 0.2 * r(), Math.cos(a)).normalize();
+      q.setFromUnitVectors(up, out);
+      const at = new THREE.Vector3(Math.sin(a) * R * 0.62, y, Math.cos(a) * R * 0.62);
+      m.compose(at, q, new THREE.Vector3(rad, len, rad));
+      const g = tuft.clone().applyMatrix4(m);
+      col.setHSL(0.36 + 0.03 * r(), 0.6 + 0.2 * r(), 0.07 + 0.06 * r() + 0.03 * u);
+      const cs = new Float32Array(g.attributes.position.count * 3).map((_, k) => [col.r, col.g, col.b][k % 3]);
+      g.setAttribute('color', new THREE.BufferAttribute(cs, 3)); nd.push(g);
+      if (r() < 0.2 && R > 0.25) {   // snow resting on the upper side of the branch
+        const s = new THREE.SphereGeometry(1, 8, 6);
+        s.applyMatrix4(new THREE.Matrix4().compose(at.clone().add(out.clone().multiplyScalar(len * 0.55)).add(new THREE.Vector3(0, rad * 0.55, 0)), new THREE.Quaternion(), new THREE.Vector3(rad * 0.7, rad * 0.28, rad * 0.7)));
+        sn.push(s);
+      }
+    }
+    const c = new THREE.ConeGeometry(1.0, Y1 - Y0, 32); c.translate(0, (Y0 + Y1) / 2, 0);
+    return {needles: mergeGeometries(nd), snow: mergeGeometries(sn), core: c};
+  });
+  const pick = (seed: number, n: number, lift: number) => { const r = rng(seed); return Array.from({length: n}, (_, i) => {
+    const y = Y0 + 0.15 + r() * (Y1 - Y0 - 0.45), a = -1.4 + r() * 2.8, R = env(y) * 0.82 + lift;
+    return {p: [Math.sin(a) * R, y, Math.cos(a) * R] as V3, i};
+  }); };
+  const lights = useGeo(() => pick(11, 46, 0.06));
+  const balls = useGeo(() => pick(23, 16, 0.1));
+  const star = useGeo(() => extrude(poly(starPts(0.3, 0.13)), 0.08, 0.05));
+  const sway = 0.12 * Math.sin(t * 1.0);
+  return (
+    <group position={[0, -0.05, 0]} rotation={[0.1, sway, 0]}>
+      <mesh position={[0, -1.32, 0]}><cylinderGeometry args={[0.36, 0.3, 0.42, 32]} /><meshStandardMaterial color="#7A1020" roughness={0.6} /></mesh>
+      <mesh position={[0, -1.15, 0]}><cylinderGeometry args={[0.38, 0.38, 0.06, 32]} /><WarmGold /></mesh>
+      <mesh geometry={core}><meshStandardMaterial color="#0B3F22" roughness={0.9} /></mesh>
+      <mesh geometry={needles}><meshStandardMaterial vertexColors roughness={0.85} envMapIntensity={0.25} /></mesh>
+      <mesh geometry={snow}><Snow /></mesh>
+      {lights.map(({p, i}) => { const on = 0.5 + 0.5 * Math.sin(t * 3 + i * 2.3);
+        return <mesh key={i} position={p} scale={0.035 + 0.012 * on}><sphereGeometry args={[1, 10, 8]} /><Glow c={i % 5 === 0 ? '#FFF6E0' : i % 3 ? '#FFC65A' : '#FF9A3C'} opacity={0.4 + 0.6 * on} /></mesh>; })}
+      {balls.map(({p, i}) => <mesh key={i} position={p} scale={0.075 + (i % 3) * 0.015}><sphereGeometry args={[1, 24, 18]} />
+        {i % 3 === 1 ? <WarmGold glow={0.1} /> : <meshPhysicalMaterial color={i % 3 ? '#B5122B' : '#D21F35'} roughness={0.12} metalness={0.3} clearcoat={1} clearcoatRoughness={0.05} envMapIntensity={1.2} />}</mesh>)}
+      <group position={[0, Y1 + 0.18, 0]} rotation={[0, 0.5 * Math.sin(t * 0.8), 0]}>
+        <mesh geometry={star} position={[0, 0, -0.04]}><meshStandardMaterial color="#E9A92E" metalness={0.9} roughness={0.22} envMapIntensity={1.3} emissive="#FF9800" emissiveIntensity={0.35 + 0.2 * Math.sin(t * 3)} /></mesh>
+        <mesh scale={0.5 + 0.05 * Math.sin(t * 3)} position={[0, 0, -0.1]}><circleGeometry args={[1, 40]} /><Glow c="#FFD98A" opacity={0.18} /></mesh>
+      </group>
+    </group>
+  );
+};
+
+/** Phone screen drawn once on a canvas: emergency badge, 1669, green call button. */
+const callScreen = () => {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 1024; const g = c.getContext('2d')!;
+  const bg = g.createLinearGradient(0, 0, 0, 1024); bg.addColorStop(0, '#1B2350'); bg.addColorStop(1, '#3A1530'); g.fillStyle = bg; g.fillRect(0, 0, 512, 1024);
+  g.fillStyle = '#E3263A'; g.beginPath(); g.arc(256, 300, 105, 0, Math.PI * 2); g.fill();
+  g.fillStyle = '#FFFFFF'; g.fillRect(226, 230, 60, 140); g.fillRect(186, 270, 140, 60);
+  g.font = 'bold 150px sans-serif'; g.textAlign = 'center'; g.fillText('1669', 256, 560);
+  g.fillStyle = 'rgba(255,255,255,0.55)'; [0, 1, 2].forEach((i) => { g.beginPath(); g.arc(216 + i * 40, 640, 9, 0, Math.PI * 2); g.fill(); });
+  g.fillStyle = '#2FBF5A'; g.beginPath(); g.arc(256, 850, 85, 0, Math.PI * 2); g.fill();
+  g.strokeStyle = '#FFFFFF'; g.lineWidth = 30; g.lineCap = 'round'; g.beginPath(); g.arc(256, 850, 42, Math.PI * 0.85, Math.PI * 1.65); g.stroke();
+  const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 4; return tx;
+};
+
+const Phone: React.FC<ModelProps> = ({t}) => {
+  const body = useGeo(() => extrude(roundRect(1.22, 2.4, 0.24), 0.14, 0.06, 8));
+  const frame = useGeo(() => extrude([roundRect(1.3, 2.48, 0.27)], 0.1, 0.03, 6));
+  const screen = useGeo(() => { const g = new THREE.ShapeGeometry(roundRect(1.1, 2.26, 0.17), 16); const p = g.attributes.position, uv = g.attributes.uv;
+    for (let i = 0; i < p.count; i++) uv.setXY(i, p.getX(i) / 1.1 + 0.5, p.getY(i) / 2.26 + 0.5); return g; });
+  const tex = useGeo(callScreen);
+  const ring = useGeo(() => new THREE.TorusGeometry(0.19, 0.022, 10, 48));
+  const arc = useGeo(() => new THREE.TorusGeometry(1, 0.05, 10, 40, Math.PI / 2.2));
+  const pulse = (t * 0.9) % 1;
+  const shake = 0.06 * Math.sin(t * 22) * Math.max(0, Math.sin(t * 2.2));
+  return (
+    <group position={[0, -0.05, 0]} rotation={[0.06, -0.25 + 0.22 * Math.sin(t * 1.1), shake]}>
+      <mesh geometry={frame} position={[0, 0, -0.1]}><WarmGold glow={0.05} /></mesh>
+      <mesh geometry={body} position={[0, 0, -0.08]}><meshPhysicalMaterial color="#0C0D14" roughness={0.15} clearcoat={1} clearcoatRoughness={0.05} envMapIntensity={1} /></mesh>
+      <mesh geometry={screen} position={[0, 0, 0.125]}><meshBasicMaterial map={tex} toneMapped={false} /></mesh>
+      <mesh position={[0, 1.02, 0.13]}><capsuleGeometry args={[0.035, 0.22, 4, 12]} /><meshBasicMaterial color="#05060B" /></mesh>
+      <mesh geometry={ring} position={[0, -0.75, 0.14]} scale={1 + pulse * 1.1}><Glow c="#5CE07E" opacity={0.85 * (1 - pulse)} /></mesh>
+      {[0, 1, 2].map((i) => { const on = Math.max(0, Math.sin(t * 4 - i * 0.9));
+        return <mesh key={i} geometry={arc} position={[0.48, 1.08, 0.12]} scale={0.3 + i * 0.2}><meshStandardMaterial color="#FFC65A" emissive="#FFB020" emissiveIntensity={0.3 + 0.7 * on} roughness={0.4} /></mesh>; })}
+    </group>
+  );
+};
+
 export const MODELS: Record<string, ModelDef> = {
   bolt: {C: Bolt},
   trophy: {C: Trophy},
@@ -983,6 +1121,9 @@ export const MODELS: Record<string, ModelDef> = {
   coins: {C: Coins, tilt: 0.3},
   clipboard: {C: Clipboard},
   heart: {C: Heart},
+  gift: {C: Gift, tilt: 0.1},
+  xmasTree: {C: XmasTree},
+  phone: {C: Phone},
 };
 
 export const FALLBACK_MODEL = 'star';

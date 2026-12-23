@@ -75,6 +75,7 @@ def build(a):
     import build_action, slice_sheet, stamp_logo, cap_colour
     lk = j(f'{ROOT}/assets/raw/char_v3/{a.who}_looks.json')
     if not lk['glasses']: build_action.NO_GLASSES.add(a.who)
+    if lk.get('hat'): os.environ['MOUTH_FACE'] = '1'   # the figure's top is a hat: find the mouth from the face (tools/mouth_variants.py)
     for p in build_action.NEW_POSES: build_action.BLINK_LIMIT.setdefault((a.who, p), 25)
     level = str(a.level) if lk['cap'] and a.level and int(a.level) != 1 else None
     cwd = os.getcwd(); os.chdir(ROOT)

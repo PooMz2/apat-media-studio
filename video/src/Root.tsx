@@ -35,7 +35,9 @@ import tl_upskill from './v3/timeline_upskill.json';
 import st_upskill from './v3/stage_upskill.json';
 import tl_kaizen from './v3/timeline_kaizen.json';
 import st_kaizen from './v3/stage_kaizen.json';
-const V3: [string, Timeline, Stage][] = [['start', tl_start as Timeline, st_start as Stage], ['growth', tl_growth as Timeline, st_growth as Stage], ['leader', tl_leader as Timeline, st_leader as Stage], ['upskill', tl_upskill as Timeline, st_upskill as Stage], ['kaizen', tl_kaizen as Timeline, st_kaizen as Stage]];
+import tl_newyear from './v3/timeline_newyear.json';
+import st_newyear from './v3/stage_newyear.json';
+const V3: [string, Timeline, Stage][] = [['start', tl_start as Timeline, st_start as Stage], ['growth', tl_growth as Timeline, st_growth as Stage], ['leader', tl_leader as Timeline, st_leader as Stage], ['upskill', tl_upskill as Timeline, st_upskill as Stage], ['kaizen', tl_kaizen as Timeline, st_kaizen as Stage], ['newyear', tl_newyear as Timeline, st_newyear as Stage]];
 const Broken: React.FC<{problems: string[]}> = ({problems}) => {
   throw new Error(`Invalid spec:\n${problems.join('\n')}`);
 };

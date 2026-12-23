@@ -1,0 +1,110 @@
+[
+ {
+  "id": "char_v3/fasanta_explain_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_explain_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_explainL_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_explainL_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_point_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_point_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_think_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_think_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_thumbs_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_thumbs_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_surprise_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_surprise_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_cheer_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_cheer_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_hips_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_hips_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_wave_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_wave_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_realize_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_realize_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_walk_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_walk_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/fasanta_turn_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/fasanta_cap.png",
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/bare_unscaled/fabare_turn_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character with no hat. The FIRST reference picture shows the SAME character wearing a hat. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: the character wears the hat exactly as in the FIRST picture. a classic cartoon Santa hat like the second picture: soft red velvet cone, thick fluffy cream-white fur band, white fluffy pompom at the tip. It is worn snugly and pulled down on the head: the band hugs the round head just above the eyebrows and over the tops of the ears, the hair at the sides and back shows below the band, the soft top flops backward and to the viewer's LEFT, behind the head. The hat has the same soft cartoon shading and light as the character. In side views the hat is seen from the side: the band goes around the head at a slight angle, the floppy top falls backward behind the head (toward the back of the head, never over the face or forward). The hat moves with the head in every frame. Keep the glasses exactly as they are. Hands and arms stay in front of or beside the hat exactly as in the second picture. FULL body from the top of the hat to the shoes in every frame, nothing cut off, feet on the same invisible baseline, generous green space between and above frames. Keep the small blank white chest patch. No text."
+ }
+]

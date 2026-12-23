@@ -2,9 +2,23 @@
 of the same sheet (heads are aligned by slice_sheet). usage: mouth_variants.py <frames_dir> <pose index> <out_dir> <src,src,...> [x0,y0,x1,y1]"""
 import os, sys, numpy as np
 from PIL import Image, ImageFilter, ImageDraw
+def face_top(a, op, top, hgt):
+    """Where the face starts: the first row with skin under any hat (MOUTH_FACE=1, for skins wearing a hat, whose
+    top is the hat and not the head). Skin is warm and light; a red hat and white fur are not."""
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    skin = op & (r > 200) & (g > 140) & (g < 215) & (b > 100) & (b < 185) & (r - b > 45)
+    rows = np.nonzero(skin[top:top + int(hgt * 0.45)].sum(1) > hgt * 0.05)[0]
+    return top + int(rows[0]) if len(rows) else top
 def mouth_box(im):
     a = np.array(im).astype(int); op = a[..., 3] > 200; ys = np.nonzero(op.any(axis=1))[0]; top, hgt = ys.min(), ys.max()-ys.min()
+    if os.environ.get('MOUTH_FACE'):   # measure from the forehead as if there were no hat (head is ~0.2 of the height above it)
+        f = face_top(a, op, top, hgt); hgt = ys.max() - f + int(hgt * 0.05); top = ys.max() - hgt
     head = op[top:top+int(hgt*0.2)]; hx = np.nonzero(head.any(axis=0))[0]; cx = (hx.min()+hx.max())//2
+    if os.environ.get('MOUTH_FACE'):   # a hat tip flopping to one side moves the outline's centre: use the face skin instead
+        r_, g_, b_ = a[..., 0], a[..., 1], a[..., 2]
+        skin = op & (r_ > 200) & (g_ > 140) & (g_ < 215) & (b_ > 100) & (b_ < 185) & (r_ - b_ > 45)
+        band = skin[top+int(hgt*0.12):top+int(hgt*0.18)]; sx = np.nonzero(band.sum(0) > 2)[0]
+        if len(sx): cx = int(np.median(np.nonzero(band)[1]))
     r, g, b = a[..., 0], a[..., 1], a[..., 2]
     red = (r > 140) & (g < 110) & (b < 110) & op      # lips and the inside of the mouth; cheeks are far paler
     red[:top+int(hgt*0.19)] = False; red[top+int(hgt*0.31):] = False; red[:, :cx-int(hgt*0.07)] = False; red[:, cx+int(hgt*0.09):] = False

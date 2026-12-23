@@ -15,7 +15,7 @@ for c in "${@:-${!NAME[*]}}"; do for c in $c; do
   full=../output/V3/APAT-$n-Story-v3.mp4; line=../output/V3-LINE/APAT-$n-v3-LINE.mp4
   cp "$src" "$full"
   npx remotion ffmpeg -v error -y -i "$src" -vf scale=720:1280 -r 30 -c:v libx264 -preset medium -b:v 400k -maxrate 450k -bufsize 900k -pix_fmt yuv420p -c:a aac -b:a 64k -movflags +faststart ../output/web_v3/$c.mp4 < /dev/null
-  npx remotion ffmpeg -v error -y -i "$src" -vf scale=720:1280 -r 30 -c:v libx264 -preset slow -crf 26 -maxrate 1200k -bufsize 2400k -pix_fmt yuv420p -profile:v high -c:a aac -b:a 96k -ac 2 -movflags +faststart "$line" < /dev/null
+  npx remotion ffmpeg -v error -y -i "$src" -vf scale=1080:1920 -r 30 -c:v libx264 -preset slow -crf 20 -maxrate 4M -bufsize 8M -pix_fmt yuv420p -profile:v high -c:a aac -b:a 96k -ac 2 -movflags +faststart "$line" < /dev/null
   if [ -d "$SHARE" ]; then
     mkdir -p "$SHARE/V3" "$SHARE/V3-LINE"
     for p in "$full:V3" "$line:V3-LINE"; do f=${p%%:*}; d="$SHARE/${p##*:}/$(basename "$f")"; cp "$f" "$d" && [ "$(sha256sum < "$f")" = "$(sha256sum < "$d")" ] && echo "$c: share copy ok ${p##*:}" || echo "$c: SHARE COPY FAILED ${p##*:}"; done

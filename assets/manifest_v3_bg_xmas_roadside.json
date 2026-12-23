@@ -1,0 +1,22 @@
+[
+ {
+  "id": "bg/xmas_roadside_a",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A roadside rest stop on the way home at early evening in the New Year holiday: in the foreground a wide, clean paved pedestrian area with a low guard rail behind it, and behind the rail a quiet two-lane road with white lane markings and warm street lamps, small Thai houses with Christmas string lights further back, gentle snow falling and snow along the roadside, purple and teal twilight sky with warm orange glow, empty with no people, no cars and no text or signs. The foreground pavement is where people stand, safely off the road The floor line sits about 75% down the picture so standing cartoon characters fit in front of it. It is in Thailand, tidy and safe, imagined with festive snow."
+ },
+ {
+  "id": "bg/xmas_roadside_b",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "A roadside rest stop on the way home at early evening in the New Year holiday: in the foreground a wide, clean paved pedestrian area with a low guard rail behind it, and behind the rail a quiet two-lane road with white lane markings and warm street lamps, small Thai houses with Christmas string lights further back, gentle snow falling and snow along the roadside, purple and teal twilight sky with warm orange glow, empty with no people, no cars and no text or signs. The foreground pavement is where people stand, safely off the road. A clearly different composition from the first option. The floor line sits about 75% down the picture so standing cartoon characters fit in front of it. It is in Thailand, tidy and safe, imagined with festive snow."
+ }
+]

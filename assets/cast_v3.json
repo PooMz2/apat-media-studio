@@ -7,6 +7,7 @@
   "growth":  {"non": 3, "ton": 6, "fa": 4, "may": 4},
   "leader":  {"non": 6, "ton": 7, "fa": 4, "may": 4},
   "upskill": {"non": 1, "ton": 6, "fa": 4, "may": 4},
-  "kaizen":  {"non": 1, "ton": 6, "fa": 4, "may": 4}
+  "kaizen":  {"non": 1, "ton": 6, "fa": 4, "may": 4},
+  "newyear": {"non": 1, "ton": 6, "fa": 4, "may": 4}
  }
 }

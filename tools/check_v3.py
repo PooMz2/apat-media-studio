@@ -3,6 +3,8 @@
   art     every frame of a pose set has the same cap colour, and a blink frame differs from its open-eye frame only at the eyes
   props   every staged prop is an existing picture (src) or a known three.js model (model3d in video/src/hero3d/models.tsx);
           every background exists; every speaker and skin is a registered character (characters.json) whose frames are built
+  mouths  in every talking frame of the skins a clip uses: no logo inside the mouth, and the mouth sits where the pose's own
+          mouth is (a logo stamped on white teeth and a mouth found off the face both happened with hat skins)
   pauses  no pause of PAUSE_LIMIT seconds or more inside a spoken line
   brand   the owner's locked choices (voices, cap colours, art, logo, music, style) are unchanged (tools/brand_lock.py)
   speech  the special names (APAT, Kaizen, Smart Growth) are said as assets/pronounce_check.json requires (--speech, slow the first time)
@@ -67,6 +69,40 @@ def props(clips):
                     if p['model3d'] not in models: bad.append(f'{c} scene {n}: unknown 3D model "{p["model3d"]}" (known: {", ".join(sorted(models))})')
                 elif not p.get('src') or not os.path.exists(f'{ROOT}/video/public/assets/{p["src"]}'): bad.append(f'{c} scene {n}: prop picture missing: {p.get("src")}')
     return bad
+def mouths(clips):
+    import mouth_variants
+    skins = set(); bad = []
+    for c in clips:
+        st = f'{ROOT}/video/src/v3/stage_{c}.json'; tl = f'{ROOT}/video/src/v3/timeline_{c}.json'
+        if not (os.path.exists(st) and os.path.exists(tl)): continue
+        sk = json.load(open(st, encoding='utf-8')).get('skins', {})
+        skins |= {sk.get(l['who'], l['who']) for s in json.load(open(tl, encoding='utf-8'))['scenes'] for l in s['lines'] if l['who'] != 'narrator'}
+    for skin in sorted(skins):
+        lk = f'{ROOT}/assets/raw/char_v3/{skin}_looks.json'
+        hat = os.path.exists(lk) and json.load(open(lk, encoding='utf-8')).get('hat')
+        old = os.environ.pop('MOUTH_FACE', None)
+        if hat: os.environ['MOUTH_FACE'] = '1'
+        try:
+            for d in sorted(glob.glob(f'{A}talk_*_{skin}/')):
+                pose = d.replace(A + 'talk_', A)
+                try: ref = mouth_variants.mouth_box(Image.open(pose + '3.png').convert('RGBA'))
+                except Exception: continue
+                if ref[2] - ref[0] < 8: continue   # a thin closed mouth is too faint to measure: nothing to compare with
+                rx = (ref[0] + ref[2]) / 2; ry = (ref[1] + ref[3]) / 2
+                for f in sorted(glob.glob(d + '[0-9].png')):
+                    im = Image.open(f).convert('RGBA'); a = np.array(im).astype(int); name = f.replace(A, '')
+                    try: b = mouth_variants.mouth_box(im)
+                    except Exception: b = None
+                    boxes = [(int(rx) - 30, int(ry) - 16, int(rx) + 30, int(ry) + 16)] + ([(b[0] - 8, b[1] - 5, b[2] + 9, b[3] + 6)] if b is not None else [])
+                    def logo(x0, y0, x1, y1):
+                        reg = a[max(0, y0):y1, max(0, x0):x1]; return ((reg[..., 2] > 150) & (reg[..., 0] < 90) & (reg[..., 3] > 200)).sum() > 6
+                    if any(logo(*q) for q in boxes): bad.append(f'logo inside the mouth: {name}'); continue
+                    if b is None or b[2] - b[0] < 8: continue
+                    if abs((b[0] + b[2]) / 2 - rx) > 14 or abs((b[1] + b[3]) / 2 - ry) > 14: bad.append(f'mouth off its place: {name}')
+        finally:
+            os.environ.pop('MOUTH_FACE', None)
+            if old is not None: os.environ['MOUTH_FACE'] = old
+    return bad
 def pauses(clips):
     bad = []
     for c in clips:
@@ -93,7 +129,7 @@ def jumps(clips):
 if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('--')]; clips = args or list(CLIPS)
     import brand_lock
-    bad = rules() + art() + brand_lock.check() + props(clips) + pauses(clips) + (jumps(clips) if '--video' in sys.argv else [])
+    bad = rules() + art() + brand_lock.check() + props(clips) + mouths(clips) + pauses(clips) + (jumps(clips) if '--video' in sys.argv else [])
     if '--speech' in sys.argv:
         import speech_check; bad += speech_check.run(clips)[0]
     for b in bad: print('FAIL', b)

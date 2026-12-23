@@ -47,7 +47,12 @@ def run(src, out):
     cap = blob(white, 0.0, 0.16, 0.06, lambda m: (near_cap & ndi.binary_dilation(m, iterations=3) & ~m).sum() > 0.5*(ndi.binary_dilation(m, iterations=3) & ~m).sum())
     if cap is not None: im, q = stamp(im, cap, 0.07); print(' cap label', q)
     else: print(' no cap label')
-    chest = blob(white, 0.30, 0.50, 0.03, lambda m: True)
+    # the chest patch sits on the light-blue shirt; white teeth (ringed by lips and skin) can fall in the same band on a
+    # figure wearing a hat, or when a hand hides the real patch, so a blob counts only when the shirt surrounds it
+    shirt = (a[..., 2] > a[..., 0] + 25) & op
+    def on_shirt(m):
+        ring = ndi.binary_dilation(m, iterations=4) & ~m; return (shirt & ring).sum() > 0.5 * ring.sum()
+    chest = blob(white, 0.30, 0.50, 0.03, on_shirt)
     if chest is not None: im, q = stamp(im, chest, 0.06); print(' chest patch', q)
     else: print(' no chest patch')
     im.save(out)

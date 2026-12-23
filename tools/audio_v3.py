@@ -52,16 +52,22 @@ def run(clip):
     with ThreadPoolExecutor(3) as ex: files = list(ex.map(rec, range(len(flat))))
     t = INTRO; scenes = []; prev = None
     for k, (s, i, l) in enumerate(flat):
-        x = clean(decode(files[k]), mix); name = f"{s['n']:02d}_{i}.wav"
+        x = clean(decode(files[k]), mix)
+        # "with_prev": true makes a line start together with the line before it (several people saying it at once);
+        # every voice of such a group is turned down so the sum is about as loud as one voice
+        group = l.get('with_prev') or (k + 1 < len(flat) and flat[k + 1][1] and flat[k + 1][2].get('with_prev'))
+        if group: x = x * 0.5
+        name = f"{s['n']:02d}_{i}.wav"
         with wave.open(f'{pub}/{name}', 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
         if i == 0:
             if prev is not None: t += gap['chapter_change'] if prev[0]['chapter'] != s['chapter'] else gap['scene_change']
             if scenes: scenes[-1]['end'] = round(t, 3)
             scenes.append({'n': s['n'], 'chapter': s['chapter'], 'heading': s['heading'], 'sub': s['sub'], 'start': round(t, 3) if scenes else 0.0, 'lines': []})
             t += SCENE_LEAD if len(scenes) > 1 else 0.35   # time for the scene change and for people to walk in before the first line
+        elif l.get('with_prev'): t = scenes[-1]['lines'][-1]['start']
         else: t += gap['to_narrator'] if l['who'] == 'narrator' and prev[2]['who'] != 'narrator' else (gap['same_speaker'] if l['who'] == prev[2]['who'] else gap['speaker_change'])
         d = len(x) / SR; scenes[-1]['lines'].append({'who': l['who'], 'text': l['text'], 'mood': l.get('mood', ''), **({'action': l['action']} if l.get('action') else {}), 'file': f'audio/v3/{clip}/{name}', 'start': round(t, 3), 'end': round(t + d, 3), 'mouth': mouths(x)})
-        t += d; prev = (s, i, l)
+        t = max(t + d, *(x['end'] for x in scenes[-1]['lines'])); prev = (s, i, l)
     scenes[0]['start'] = INTRO - 0.3; scenes[-1]['end'] = round(t + 0.8, 3)
     tl = {'id': clip, 'title': script['title'], 'tagline': script['tagline'], 'intro': INTRO, 'outroStart': scenes[-1]['end'], 'dur': round(scenes[-1]['end'] + OUTRO, 3), 'mouthHz': MOUTH_HZ, 'scenes': scenes}
     os.makedirs(f'{ROOT}/video/src/v3', exist_ok=True); json.dump(tl, open(f'{ROOT}/video/src/v3/timeline_{clip}.json', 'w'), ensure_ascii=False)

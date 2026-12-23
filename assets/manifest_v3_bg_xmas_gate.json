@@ -1,0 +1,22 @@
+[
+ {
+  "id": "bg/xmas_gate_a",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "Front yard of the factory building at early evening on Christmas, beautiful soft snow falling and a thin layer of white snow on the ground and roof edges, warm string lights and a decorated Christmas tree near the entrance, gift boxes under the tree, glowing windows, warm orange lights against a purple and teal twilight sky, empty with no people and no text or signs The floor line sits about 75% down the picture so standing cartoon characters fit in front of it. It is a real Thai precision-parts factory: tidy, safe, modern."
+ },
+ {
+  "id": "bg/xmas_gate_b",
+  "kind": "bg",
+  "refs": [
+   "bg_cnc.jpg",
+   "bg_training.jpg",
+   "bg_bench_fan.jpg"
+  ],
+  "prompt": "Front yard of the factory building at early evening on Christmas, beautiful soft snow falling and a thin layer of white snow on the ground and roof edges, warm string lights and a decorated Christmas tree near the entrance, gift boxes under the tree, glowing windows, warm orange lights against a purple and teal twilight sky, empty with no people and no text or signs. A clearly different composition from the first option. The floor line sits about 75% down the picture so standing cartoon characters fit in front of it. It is a real Thai precision-parts factory: tidy, safe, modern."
+ }
+]

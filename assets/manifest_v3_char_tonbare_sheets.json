@@ -1,0 +1,110 @@
+[
+ {
+  "id": "char_v3/tonbare_explain_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_explain_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_explainL_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_explainL_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_point_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_point_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_think_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_think_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_thumbs_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_thumbs_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_surprise_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_surprise_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_cheer_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_cheer_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_hips_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_hips_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_wave_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_wave_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_realize_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_realize_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_walk_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_walk_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ },
+ {
+  "id": "char_v3/tonbare_turn_sheet",
+  "kind": "sheet",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/tonbare_cap.png",
+   "/home/administrator/Documents/KAIZEN/video/public/assets/char_v3/ton_turn_sheet.png"
+  ],
+  "prompt": "The SECOND reference picture is a finished animation sprite sheet of this character wearing a cap. The FIRST reference picture shows the SAME character without the cap. Redraw the SECOND picture frame by frame, identical in every way (same number of frames, layout, order, poses, arms, hands, fingers, legs, mouths, eyebrows, head direction, frame size, spacing, colours and art style), with ONE change: no cap, the head and hair drawn exactly as in the FIRST picture (his short neat black hair, combed, a mature team lead). Keep the glasses exactly as they are. Side views stay side views and front views stay front views; in side views draw the hair from the side. FULL body from head to shoes in every frame, same height, feet on the same invisible baseline, generous green space between frames. Keep the small blank white chest patch. No text."
+ }
+]

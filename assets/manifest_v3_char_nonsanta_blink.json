@@ -1,0 +1,58 @@
+[
+ {
+  "id": "char_v3/nonsanta_explain_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/nonsanta_explain/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: same head direction, same pose, same arms and hands, same clothes, same colours, same proportions, same size, same mouth, same eyebrows in the same place. No glasses, exactly as in the reference: do not add glasses. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (no eyeball, no iris, no white showing), sitting exactly where the eye was. Keep the labels as plain white rectangles. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/nonsanta_think_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/nonsanta_think/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: same head direction, same pose, same arms and hands, same clothes, same colours, same proportions, same size, same mouth, same eyebrows in the same place. No glasses, exactly as in the reference: do not add glasses. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (no eyeball, no iris, no white showing), sitting exactly where the eye was. Keep the labels as plain white rectangles. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/nonsanta_surprise_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/nonsanta_surprise/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: same head direction, same pose, same arms and hands, same clothes, same colours, same proportions, same size, same mouth, same eyebrows in the same place. No glasses, exactly as in the reference: do not add glasses. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (no eyeball, no iris, no white showing), sitting exactly where the eye was. Keep the labels as plain white rectangles. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/nonsanta_cheer_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/nonsanta_cheer/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: same head direction, same pose, same arms and hands, same clothes, same colours, same proportions, same size, same mouth, same eyebrows in the same place. No glasses, exactly as in the reference: do not add glasses. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (no eyeball, no iris, no white showing), sitting exactly where the eye was. Keep the labels as plain white rectangles. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/nonsanta_hips_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/nonsanta_hips/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: same head direction, same pose, same arms and hands, same clothes, same colours, same proportions, same size, same mouth, same eyebrows in the same place. No glasses, exactly as in the reference: do not add glasses. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (no eyeball, no iris, no white showing), sitting exactly where the eye was. Keep the labels as plain white rectangles. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/nonsanta_wave_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/nonsanta_wave/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: same head direction, same pose, same arms and hands, same clothes, same colours, same proportions, same size, same mouth, same eyebrows in the same place. No glasses, exactly as in the reference: do not add glasses. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (no eyeball, no iris, no white showing), sitting exactly where the eye was. Keep the labels as plain white rectangles. FULL body from head to shoes. No other change."
+ },
+ {
+  "id": "char_v3/nonsanta_realize_blink",
+  "kind": "char",
+  "refs": [
+   "/home/administrator/Documents/KAIZEN/assets/raw/char_v3/_blinkref/nonsanta_realize/3.png"
+  ],
+  "prompt": "This is a small retouch, not a new drawing. Copy the reference picture pixel for pixel: same head direction, same pose, same arms and hands, same clothes, same colours, same proportions, same size, same mouth, same eyebrows in the same place. No glasses, exactly as in the reference: do not add glasses. The ONLY change: both EYES ARE CLOSED in a natural blink. Each closed eye is one simple, gently curved dark line (no eyeball, no iris, no white showing), sitting exactly where the eye was. Keep the labels as plain white rectangles. FULL body from head to shoes. No other change."
+ }
+]
